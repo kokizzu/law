@@ -2,7 +2,7 @@
 
 **17 December 2026** · **202 countries and jurisdictions** · **7 terms** · **131 complete comparisons** · **71 incomplete**
 
-[Term totals](#term-totals) · [Country lists](#recap-by-term) · [Continents](#coverage-by-continent) · [Complete research](#complete-research) · [Incomplete research](#incomplete-research) · [Sources and limits](#sources-and-limits)
+[Term totals](#term-totals) · [Worked examples](#worked-examples) · [Country lists](#recap-by-term) · [Continents](#coverage-by-continent) · [Complete research](#complete-research) · [Incomplete research](#incomplete-research) · [Sources and limits](#sources-and-limits)
 
 **Read the rate together with the tax base.** A top rate applies to the top slice under a progressive schedule. For example, Indonesia’s 35% rate begins above IDR 5 billion in annual taxable income. A 35% headline does not imply a 35% bill on gross pay.
 
@@ -2930,6 +2930,41 @@ Revised schedule above AUD 14,000. Older editions show different lower bands.
 **Still open** — Resident income scope, Income period, Personal filing, Payment method or deadline.
 
 [tuvalu-legislation.tv](<https://tuvalu-legislation.tv/cms/images/LEGISLATION/PRINCIPAL/1992/1992-0005/1992-0005_2.pdf#page=121>) · [finance.gov.tv](<https://finance.gov.tv/wp-content/uploads/2022/05/Income-Tax-Act.pdf#page=116>)
+
+[Back to totals](#term-totals)
+
+## Worked examples
+
+These examples start with **annual taxable or chargeable income after deductions and allowances**. Each uses local currency. They show base income tax before credits, rebates, withholding and separate levies. The income amounts are illustrative and have no common exchange-rate or purchasing-power basis.
+
+| Resident schedule | Taxable income | Marginal rate at this income | Base income tax | Tax ÷ taxable income |
+| --- | ---: | ---: | ---: | ---: |
+| [Indonesia](#country-id) · 2026 | IDR 120,000,000 | 15% | IDR 12,000,000 | 10.00% |
+| [Singapore](#country-sg) · YA 2026 | SGD 100,000 | 11.5% | SGD 5,650 | 5.65% |
+| [Japan](#country-jp) · 2026 | JPY 5,000,000 | 20% | JPY 572,500 | 11.45% |
+| [Australia](#country-au) · 2026–27 | AUD 100,000 | 30% | AUD 20,520 | 20.52% |
+
+### How Indonesia’s brackets work
+
+[Article 17 rates from the Directorate General of Taxes](<https://www.pajak.go.id/gambar/publikasi/RvF19KarrOVldHC0SwCDa8gij3ONAeXn4z73uTQvKBYk6jgleDveAf1oCvmU0EKsfJzirUGyHdJvyIdmUXr8S4qXsYyxBeKfH5qRR34_LAiL?n=FAQ+SPT+Tahunan+Dokter+20261203.pdf#page=24>) apply to the portion within each band. Start with net income and subtract the applicable personal allowance to obtain the taxable base. These examples already use that base.
+
+| Portion of annual taxable income, IDR | Rate | Tax on this slice at IDR 120 million | Tax on this slice at IDR 6 billion |
+| --- | ---: | ---: | ---: |
+| First 60 million | 5% | 3,000,000 | 3,000,000 |
+| Above 60 million through 250 million | 15% | 9,000,000 | 28,500,000 |
+| Above 250 million through 500 million | 25% | 0 | 62,500,000 |
+| Above 500 million through 5 billion | 30% | 0 | 1,350,000,000 |
+| Above 5 billion | 35% | 0 | 350,000,000 |
+| **Total income tax, IDR** | | **12,000,000** | **1,794,000,000** |
+| **Share of taxable income** | | **10.00%** | **29.90%** |
+
+At IDR 6 billion, only the last IDR 1 billion enters the 35% band. To estimate the balance due at filing, account for eligible tax credits and amounts already withheld or paid.
+
+### How the other examples work
+
+- **Singapore** — Under the [IRAS resident schedule](<https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates>), the first SGD 80,000 produces SGD 3,350 in tax. The next SGD 20,000 adds SGD 2,300 at 11.5%. YA means year of assessment.
+- **Japan** — The [National Tax Agency’s quick calculation](<https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm>) gives JPY 5,000,000 × 20% − JPY 427,500. The subtraction accounts for the lower brackets. The calculation excludes the reconstruction surtax and local inhabitant tax.
+- **Australia** — For a full-year resident entitled to the full tax-free threshold, the [ATO’s 2026–27 schedule](<https://www.ato.gov.au/tax-rates-and-codes/tax-rates-australian-residents>) gives AUD 4,020 on the first AUD 45,000, plus 30% of the next AUD 55,000. Medicare charges are separate.
 
 [Back to totals](#term-totals)
 
