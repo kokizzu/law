@@ -1,29 +1,29 @@
 # Marriage and divorce worldwide
 
-**17 December 2026** · **202 jurisdictions** · **7 terms** · **16 covered across all terms** · **186 partial**
+**17 December 2026** · **202 jurisdictions** · **7 terms** · **40 covered across all terms** · **162 partial**
 
-[Totals](#term-totals) · [Country lists](#recap-by-term) · [Regional tables](#coverage-by-continent) · [Sources](#sources-and-limits) · [Income tax](IncTax.md) · [Adult video laws](PonLaw.md)
+[Totals](#term-totals) · [Key exceptions](#exceptions-at-a-glance) · [Country lists](#recap-by-term) · [Regional tables](#coverage-by-continent) · [Sources](#sources-and-limits) · [Income tax](IncTax.md) · [Adult video laws](PonLaw.md)
 
-**Who gets the house and where will the child live?** In [Indonesia](#country-id), the Islamic-law starting point is half of joint assets for each spouse. That does not make inherited property part of the pool. In [Singapore](#country-sg), the court distinguishes decisions about a child’s future from day-to-day care. A parent can share one role without sharing the other equally.
+**What gets divided, and who makes decisions for the child?** In [Indonesia](#country-id), the Islamic-law starting point is half of joint assets for each spouse. An inheritance ordinarily stays with the spouse who received it. In [Singapore](#country-sg), the court distinguishes decisions about a child’s future from day-to-day care. A parent can share one role without sharing the other equally.
 
 **How to read the tables**
 
 - **∗** marks a particular legal route or an exception. Read the country note before applying the figure.
 - **‡** marks preliminary evidence, an older review or a comparison that needs a local check. **?** means unresolved. Neither symbol means permission or prohibition.
-- **Age** uses years, with women first when the ages differ. **Wives** and **husbands** count simultaneous spouses. Domestic marriage laws, religious or customary regimes and recognition of marriages contracted abroad can differ.
+- **Age** uses years, with women first when the ages differ. **Wives** and **husbands** count simultaneous spouses. “Plural” gives no numerical cap. Domestic marriage laws, religious or customary regimes and recognition of marriages contracted abroad can differ.
 - Select a country in a recap or table to see its qualifications and sources. The same 202 entries appear once per term.
 
 ## Term totals
 
 | Term | Sourced within scope | Preliminary ‡ | Unresolved | Total |
 | --- | :---: | :---: | :---: | :---: |
-| [Marriage age](#term-1) | 40 | 157 | 5 | 202 |
-| [Maximum wives](#term-2) | 34 | 156 | 12 | 202 |
-| [Maximum husbands](#term-3) | 33 | 108 | 61 | 202 |
-| [Divorce route](#term-4) | 20 | 84 | 98 | 202 |
-| [Property division](#term-5) | 18 | 1 | 183 | 202 |
-| [Children after separation](#term-6) | 19 | 0 | 183 | 202 |
-| [Child support duration](#term-7) | 19 | 0 | 183 | 202 |
+| [Marriage age](#term-1) | 52 | 145 | 5 | 202 |
+| [Maximum wives](#term-2) | 46 | 144 | 12 | 202 |
+| [Maximum husbands](#term-3) | 45 | 102 | 55 | 202 |
+| [Divorce route](#term-4) | 57 | 53 | 92 | 202 |
+| [Property division](#term-5) | 47 | 10 | 145 | 202 |
+| [Children after separation](#term-6) | 54 | 4 | 144 | 202 |
+| [Child support duration](#term-7) | 58 | 2 | 142 | 202 |
 
 ## Coverage by continent
 
@@ -31,17 +31,45 @@
 
 | Region | Covered | Partial | Total |
 | --- | :---: | :---: | :---: |
-| [Africa](#africa) | 1 | 54 | 55 |
-| [Asia](#asia) | 9 | 42 | 51 |
-| [Europe](#europe) | 1 | 44 | 45 |
+| [Africa](#africa) | 2 | 53 | 55 |
+| [Asia](#asia) | 12 | 39 | 51 |
+| [Europe](#europe) | 17 | 28 | 45 |
 | [North America](#north-america) | 2 | 21 | 23 |
-| [South America](#south-america) | 1 | 11 | 12 |
+| [South America](#south-america) | 5 | 7 | 12 |
 | [Oceania](#oceania) | 2 | 14 | 16 |
-| **World** | 16 | 186 | 202 |
+| **World** | 40 | 162 | 202 |
+
+## Exceptions at a glance
+
+These examples draw on the linked country notes. Each country appears once per term in the [recaps](#recap-by-term), even when several local laws apply.
+
+### When more than one wife is possible
+
+| Jurisdiction | Which marriages qualify? |
+| --- | --- |
+| [Indonesia](#country-id) | The KHI ceiling is four. A court must authorize a further marriage and consider the grounds, means, fairness and consent rules. |
+| [Malaysia](#country-my) | The four-wife figure concerns Muslim marriages with Syariah Court approval. Civil marriage under Act 164 is monogamous. |
+| [Philippines](#country-ph) | PD 1083 requires exceptional circumstances, equal treatment and a formal procedure for a further Muslim marriage. |
+| [Singapore](#country-sg) | A separate application to the Kadi is needed for a polygynous Muslim marriage. |
+| [Senegal](#country-sn) | The recorded marital option can impose monogamy or a lower limit than four. |
+| [Kenya](#country-ke) | Customary and Islamic marriages can be polygamous. Civil, Christian and Hindu marriages are monogamous. |
+
+### When support can continue after majority
+
+| Jurisdiction | Ordinary rule | What can extend it? |
+| --- | --- | --- |
+| [Indonesia](#country-id) | Marriage or independence | KHI uses 21 as a self-care benchmark. Do not infer a general end at 18. |
+| [Australia](#country-au) | 18 | An application before 18 can carry a school student to the end of that school year. Adult maintenance is a separate claim. |
+| [Ireland](#country-ie) | 18 | Full-time study to 23 or a qualifying disability. |
+| [Malaysia](#country-my) | 18 under Act 164 | Further education, training or disability. |
+| [Portugal](#country-pt) | 18 | An existing award can continue during qualifying education to 25. |
+| [Chile](#country-cl) | 21 | Qualifying studies to 28, or other grounds such as incapacity. |
+| [Singapore](#country-sg) | 21 | Education, disability, national service or other special circumstances. |
+| [South Africa](#country-za) | Self-support | Turning 18 alone does not establish self-sufficiency. |
 
 ## Recap by term
 
-The lists group similar answers, including preliminary entries. A ‡ beside a country carries the same meaning as in the regional table.
+The lists group similar answers, including preliminary entries. The ∗ and ‡ next to country links carry the same meanings as in the regional tables.
 
 <a id="term-1"></a>
 
@@ -49,17 +77,17 @@ The lists group similar answers, including preliminary entries. A ‡ beside a c
 
 What age does the cited regime generally use? One number applies to both sexes. A pair is female / male. Where the reference uses age without parental consent, the notes identify known lower thresholds. A number alone cannot establish that an earlier marriage is legal or impossible.
 
-**18 (152)** — [Albania](#country-al)‡, [Andorra](#country-ad)‡, [Angola](#country-ao)‡, [Antigua and Barbuda](#country-ag)‡, [Argentina](#country-ar)‡, [Armenia](#country-am)‡, [Australia](#country-au), [Austria](#country-at), [Azerbaijan](#country-az)‡, [Bahamas](#country-bs)‡, [Bahrain](#country-bh)‡, [Barbados](#country-bb)‡, [Belarus](#country-by)‡, [Belgium](#country-be), [Belize](#country-bz)‡, [Benin](#country-bj)‡, [Bhutan](#country-bt)‡, [Bolivia](#country-bo)‡, [Bosnia and Herzegovina](#country-ba)‡, [Botswana](#country-bw)‡, [Brazil](#country-br), [Bulgaria](#country-bg)‡, [Burkina Faso](#country-bf), [Cabo Verde](#country-cv)‡, [Cambodia](#country-kh)‡, [Central African Republic](#country-cf)‡, [Chad](#country-td)‡, [Chile](#country-cl)‡, [Colombia](#country-co)‡, [Comoros](#country-km)‡, [Costa Rica](#country-cr)‡, [Côte d’Ivoire](#country-ci)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Cyprus](#country-cy)‡, [Czechia](#country-cz)‡, [Denmark](#country-dk), [Djibouti](#country-dj)‡, [Dominica](#country-dm)‡, [Dominican Republic](#country-do)‡, [DR Congo](#country-cd)‡, [Ecuador](#country-ec)‡, [Egypt](#country-eg)‡, [El Salvador](#country-sv)‡, [Equatorial Guinea](#country-gq)‡, [Eritrea](#country-er)‡, [Estonia](#country-ee)‡, [Ethiopia](#country-et)‡, [Fiji](#country-fj)‡, [Finland](#country-fi), [France](#country-fr), [Gabon](#country-ga)‡, [Georgia](#country-ge)‡, [Germany](#country-de), [Ghana](#country-gh)‡, [Greece](#country-gr)‡, [Grenada](#country-gd)‡, [Guatemala](#country-gt)‡, [Guinea](#country-gn)‡, [Guinea-Bissau](#country-gw)‡, [Guyana](#country-gy)‡, [Honduras](#country-hn)‡, [Hungary](#country-hu)‡, [Iceland](#country-is)‡, [Ireland](#country-ie)‡, [Israel](#country-il)‡, [Italy](#country-it), [Jamaica](#country-jm)‡, [Japan](#country-jp), [Jordan](#country-jo)‡, [Kazakhstan](#country-kz)‡, [Kenya](#country-ke), [Kosovo](#country-xk), [Kuwait](#country-kw)‡, [Kyrgyzstan](#country-kg)‡, [Laos](#country-la)‡, [Latvia](#country-lv)‡, [Liberia](#country-lr)‡, [Liechtenstein](#country-li)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Madagascar](#country-mg)‡, [Malawi](#country-mw)‡, [Maldives](#country-mv)‡, [Malta](#country-mt)‡, [Marshall Islands](#country-mh)‡, [Mauritania](#country-mr)‡, [Mauritius](#country-mu)‡, [Mexico](#country-mx)‡, [Micronesia (Federated States)](#country-fm)‡, [Moldova](#country-md)‡, [Monaco](#country-mc), [Mongolia](#country-mn)‡, [Montenegro](#country-me)‡, [Morocco](#country-ma), [Mozambique](#country-mz)‡, [Myanmar](#country-mm)‡, [Nauru](#country-nr)‡, [Netherlands](#country-nl), [New Zealand](#country-nz), [Nicaragua](#country-ni)‡, [Niue](#country-nu)‡, [North Macedonia](#country-mk)‡, [Norway](#country-no)‡, [Oman](#country-om)‡, [Panama](#country-pa)‡, [Paraguay](#country-py)‡, [Peru](#country-pe)‡, [Philippines](#country-ph), [Poland](#country-pl), [Portugal](#country-pt), [Romania](#country-ro)‡, [Russia](#country-ru)‡, [Saint Kitts and Nevis](#country-kn)‡, [Saint Lucia](#country-lc)‡, [Saint Vincent and the Grenadines](#country-vc)‡, [San Marino](#country-sm)‡, [São Tomé and Príncipe](#country-st)‡, [Saudi Arabia](#country-sa), [Serbia](#country-rs)‡, [Seychelles](#country-sc), [Sierra Leone](#country-sl)‡, [Singapore](#country-sg), [Slovakia](#country-sk)‡, [Slovenia](#country-si)‡, [Somalia](#country-so)‡, [South Africa](#country-za)‡, [South Korea](#country-kr), [Spain](#country-es)‡, [Sri Lanka](#country-lk)‡, [Suriname](#country-sr)‡, [Sweden](#country-se), [Switzerland](#country-ch), [Syria](#country-sy)‡, [Taiwan](#country-tw), [Tajikistan](#country-tj)‡, [Thailand](#country-th), [The Gambia](#country-gm)‡, [Togo](#country-tg)‡, [Tonga](#country-to)‡, [Trinidad and Tobago](#country-tt)‡, [Tunisia](#country-tn)‡, [Türkiye](#country-tr)‡, [Turkmenistan](#country-tm)‡, [Uganda](#country-ug)‡, [Ukraine](#country-ua)‡, [United Arab Emirates](#country-ae)‡, [Uruguay](#country-uy), [Uzbekistan](#country-uz)‡, [Venezuela](#country-ve)‡, [Zambia](#country-zm)‡, [Zimbabwe](#country-zw)‡
+**18 (153)** — [Albania](#country-al)‡, [Andorra](#country-ad)‡, [Angola](#country-ao)‡, [Antigua and Barbuda](#country-ag)‡, [Argentina](#country-ar), [Armenia](#country-am)‡, [Australia](#country-au), [Austria](#country-at), [Azerbaijan](#country-az)‡, [Bahamas](#country-bs)‡, [Bahrain](#country-bh)‡, [Barbados](#country-bb)‡, [Belarus](#country-by)‡, [Belgium](#country-be), [Belize](#country-bz)‡, [Benin](#country-bj)‡, [Bhutan](#country-bt)‡, [Bolivia](#country-bo)‡, [Bosnia and Herzegovina](#country-ba)‡, [Botswana](#country-bw)‡, [Brazil](#country-br), [Bulgaria](#country-bg)‡, [Burkina Faso](#country-bf), [Cabo Verde](#country-cv)‡, [Cambodia](#country-kh)‡, [Central African Republic](#country-cf)‡, [Chad](#country-td)‡, [Chile](#country-cl), [Colombia](#country-co), [Comoros](#country-km)‡, [Costa Rica](#country-cr)‡, [Côte d’Ivoire](#country-ci)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Cyprus](#country-cy)‡, [Czechia](#country-cz), [Denmark](#country-dk), [Djibouti](#country-dj)‡, [Dominica](#country-dm)‡, [Dominican Republic](#country-do)‡, [DR Congo](#country-cd)‡, [Ecuador](#country-ec)‡, [Egypt](#country-eg)‡, [El Salvador](#country-sv)‡, [Equatorial Guinea](#country-gq)‡, [Eritrea](#country-er)‡, [Estonia](#country-ee), [Ethiopia](#country-et)‡, [Fiji](#country-fj)‡, [Finland](#country-fi), [France](#country-fr), [Gabon](#country-ga)‡, [Georgia](#country-ge)‡, [Germany](#country-de), [Ghana](#country-gh)‡, [Greece](#country-gr)‡, [Grenada](#country-gd)‡, [Guatemala](#country-gt)‡, [Guinea](#country-gn)‡, [Guinea-Bissau](#country-gw)‡, [Guyana](#country-gy)‡, [Honduras](#country-hn)‡, [Hungary](#country-hu)‡, [Iceland](#country-is)‡, [Ireland](#country-ie), [Israel](#country-il)‡, [Italy](#country-it), [Jamaica](#country-jm)‡, [Japan](#country-jp), [Jordan](#country-jo)‡, [Kazakhstan](#country-kz)‡, [Kenya](#country-ke), [Kosovo](#country-xk), [Kuwait](#country-kw)‡, [Kyrgyzstan](#country-kg)‡, [Laos](#country-la)‡, [Latvia](#country-lv)‡, [Liberia](#country-lr)‡, [Liechtenstein](#country-li)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Madagascar](#country-mg)‡, [Malawi](#country-mw)‡, [Maldives](#country-mv)‡, [Malta](#country-mt)‡, [Marshall Islands](#country-mh)‡, [Mauritania](#country-mr)‡, [Mauritius](#country-mu)‡, [Mexico](#country-mx)‡, [Micronesia (Federated States)](#country-fm)‡, [Moldova](#country-md)‡, [Monaco](#country-mc), [Mongolia](#country-mn)‡, [Montenegro](#country-me)‡, [Morocco](#country-ma), [Mozambique](#country-mz)‡, [Myanmar](#country-mm)‡, [Nauru](#country-nr)‡, [Netherlands](#country-nl), [New Zealand](#country-nz), [Nicaragua](#country-ni)‡, [Niue](#country-nu)‡, [North Macedonia](#country-mk)‡, [Norway](#country-no)‡, [Oman](#country-om), [Panama](#country-pa)‡, [Paraguay](#country-py)‡, [Peru](#country-pe), [Philippines](#country-ph), [Poland](#country-pl), [Portugal](#country-pt), [Romania](#country-ro)‡, [Russia](#country-ru)‡, [Saint Kitts and Nevis](#country-kn)‡, [Saint Lucia](#country-lc)‡, [Saint Vincent and the Grenadines](#country-vc)‡, [San Marino](#country-sm)‡, [São Tomé and Príncipe](#country-st)‡, [Saudi Arabia](#country-sa), [Serbia](#country-rs)‡, [Seychelles](#country-sc), [Sierra Leone](#country-sl)‡, [Singapore](#country-sg), [Slovakia](#country-sk)‡, [Slovenia](#country-si)‡, [Somalia](#country-so)‡, [South Africa](#country-za)∗, [South Korea](#country-kr), [Spain](#country-es), [Sri Lanka](#country-lk)‡, [Suriname](#country-sr)‡, [Sweden](#country-se), [Switzerland](#country-ch), [Syria](#country-sy)‡, [Taiwan](#country-tw), [Tajikistan](#country-tj)‡, [Tanzania](#country-tz), [Thailand](#country-th), [The Gambia](#country-gm)‡, [Togo](#country-tg)‡, [Tonga](#country-to)‡, [Trinidad and Tobago](#country-tt)‡, [Tunisia](#country-tn)‡, [Türkiye](#country-tr)‡, [Turkmenistan](#country-tm)‡, [Uganda](#country-ug)‡, [Ukraine](#country-ua)‡, [United Arab Emirates](#country-ae)‡, [Uruguay](#country-uy), [Uzbekistan](#country-uz)‡, [Venezuela](#country-ve)‡, [Zambia](#country-zm)‡, [Zimbabwe](#country-zw)‡
 
 **Varies (12)** — [Brunei](#country-bn)‡, [Iraq](#country-iq)‡, [Lebanon](#country-lb)‡, [Libya](#country-ly)‡, [Namibia](#country-na)‡, [Nigeria](#country-ng)‡, [Pakistan](#country-pk)‡, [Palestine](#country-ps)‡, [Papua New Guinea](#country-pg)‡, [Sudan](#country-sd)‡, [United Kingdom](#country-gb), [United States](#country-us)
 
-**16 / 18 (6)** — [Eswatini](#country-sz)‡, [Lesotho](#country-ls)‡, [Mali](#country-ml)‡, [Palau](#country-pw)‡, [Qatar](#country-qa)‡, [Senegal](#country-sn)‡
+**16 / 18 (6)** — [Eswatini](#country-sz)‡, [Lesotho](#country-ls)‡, [Mali](#country-ml)‡, [Palau](#country-pw)‡, [Qatar](#country-qa), [Senegal](#country-sn)‡
 
 **21 (5)** — [Kiribati](#country-ki)‡, [Rwanda](#country-rw)‡, [Samoa](#country-ws)‡, [Tuvalu](#country-tv)‡, [Vanuatu](#country-vu)‡
 
-**15 / 18 (4)** — [Cameroon](#country-cm)‡, [Haiti](#country-ht)‡, [Niger](#country-ne)‡, [Tanzania](#country-tz)‡
-
 **18 / 21 (4)** — [Bangladesh](#country-bd)‡, [Burundi](#country-bi)‡, [India](#country-in), [Republic of the Congo](#country-cg)‡
+
+**15 / 18 (3)** — [Cameroon](#country-cm)‡, [Haiti](#country-ht)‡, [Niger](#country-ne)‡
 
 **16 (3)** — [Cook Islands](#country-ck), [Hong Kong](#country-hk), [Macao](#country-mo)‡
 
@@ -67,7 +95,7 @@ What age does the cited regime generally use? One number applies to both sexes. 
 
 **13 / 15 (1)** — [Iran](#country-ir)‡
 
-**14 / 16∗ (1)** — [Holy See (Vatican City)](#country-va)
+**14 / 16 (1)** — [Holy See (Vatican City)](#country-va)∗
 
 **16 federal (1)** — [Canada](#country-ca)
 
@@ -93,13 +121,13 @@ What age does the cited regime generally use? One number applies to both sexes. 
 
 How many wives can a man have at the same time? A conditional cap applies only under the specified regime. “Plural” means an additional marriage is reported but an exact ceiling was not established.
 
-**1 (126)** — [Albania](#country-al)‡, [Andorra](#country-ad)‡, [Angola](#country-ao)‡, [Antigua and Barbuda](#country-ag)‡, [Argentina](#country-ar)‡, [Armenia](#country-am)‡, [Australia](#country-au), [Austria](#country-at), [Azerbaijan](#country-az)‡, [Bahamas](#country-bs)‡, [Barbados](#country-bb)‡, [Belarus](#country-by)‡, [Belgium](#country-be), [Belize](#country-bz)‡, [Benin](#country-bj)‡, [Bolivia](#country-bo)‡, [Bosnia and Herzegovina](#country-ba)‡, [Brazil](#country-br), [Bulgaria](#country-bg)‡, [Burundi](#country-bi)‡, [Cabo Verde](#country-cv)‡, [Cambodia](#country-kh)‡, [Canada](#country-ca), [Chile](#country-cl)‡, [China (mainland)](#country-cn), [Colombia](#country-co)‡, [Costa Rica](#country-cr)‡, [Côte d’Ivoire](#country-ci)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Cyprus](#country-cy)‡, [Czechia](#country-cz)‡, [Denmark](#country-dk), [Dominica](#country-dm)‡, [Dominican Republic](#country-do)‡, [DR Congo](#country-cd)‡, [Ecuador](#country-ec)‡, [El Salvador](#country-sv)‡, [Estonia](#country-ee)‡, [Fiji](#country-fj)‡, [Finland](#country-fi), [France](#country-fr), [Georgia](#country-ge)‡, [Germany](#country-de), [Greece](#country-gr)‡, [Grenada](#country-gd)‡, [Guatemala](#country-gt)‡, [Guyana](#country-gy)‡, [Haiti](#country-ht)‡, [Holy See (Vatican City)](#country-va), [Honduras](#country-hn)‡, [Hong Kong](#country-hk), [Hungary](#country-hu)‡, [Iceland](#country-is)‡, [Ireland](#country-ie)‡, [Israel](#country-il)‡, [Italy](#country-it), [Jamaica](#country-jm)‡, [Japan](#country-jp), [Kazakhstan](#country-kz)‡, [Kiribati](#country-ki)‡, [Kyrgyzstan](#country-kg)‡, [Laos](#country-la)‡, [Latvia](#country-lv)‡, [Liechtenstein](#country-li)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Madagascar](#country-mg)‡, [Malta](#country-mt)‡, [Marshall Islands](#country-mh)‡, [Mauritius](#country-mu)‡, [Mexico](#country-mx)‡, [Micronesia (Federated States)](#country-fm)‡, [Moldova](#country-md)‡, [Monaco](#country-mc)‡, [Mongolia](#country-mn)‡, [Montenegro](#country-me)‡, [Mozambique](#country-mz)‡, [Myanmar](#country-mm)‡, [Nauru](#country-nr)‡, [Nepal](#country-np)‡, [Netherlands](#country-nl), [New Zealand](#country-nz), [Nicaragua](#country-ni)‡, [North Macedonia](#country-mk)‡, [Norway](#country-no)‡, [Palau](#country-pw)‡, [Panama](#country-pa)‡, [Paraguay](#country-py)‡, [Peru](#country-pe)‡, [Poland](#country-pl), [Portugal](#country-pt)‡, [Romania](#country-ro)‡, [Russia](#country-ru)‡, [Rwanda](#country-rw)‡, [Saint Kitts and Nevis](#country-kn)‡, [Saint Lucia](#country-lc)‡, [Saint Vincent and the Grenadines](#country-vc)‡, [Samoa](#country-ws)‡, [San Marino](#country-sm)‡, [São Tomé and Príncipe](#country-st)‡, [Serbia](#country-rs)‡, [Seychelles](#country-sc)‡, [Slovakia](#country-sk)‡, [Slovenia](#country-si)‡, [South Korea](#country-kr), [Spain](#country-es), [Suriname](#country-sr)‡, [Sweden](#country-se), [Switzerland](#country-ch), [Taiwan](#country-tw), [Tajikistan](#country-tj)‡, [Timor-Leste](#country-tl)‡, [Tonga](#country-to)‡, [Trinidad and Tobago](#country-tt)‡, [Tunisia](#country-tn)‡, [Türkiye](#country-tr)‡, [Tuvalu](#country-tv)‡, [Ukraine](#country-ua)‡, [United Kingdom](#country-gb), [United States](#country-us), [Uruguay](#country-uy)‡, [Uzbekistan](#country-uz)‡, [Vanuatu](#country-vu)‡, [Venezuela](#country-ve)‡, [Vietnam](#country-vn)
+**1 (126)** — [Albania](#country-al)‡, [Andorra](#country-ad)‡, [Angola](#country-ao)‡, [Antigua and Barbuda](#country-ag)‡, [Argentina](#country-ar), [Armenia](#country-am)‡, [Australia](#country-au), [Austria](#country-at), [Azerbaijan](#country-az)‡, [Bahamas](#country-bs)‡, [Barbados](#country-bb)‡, [Belarus](#country-by)‡, [Belgium](#country-be), [Belize](#country-bz)‡, [Benin](#country-bj)‡, [Bolivia](#country-bo)‡, [Bosnia and Herzegovina](#country-ba)‡, [Brazil](#country-br), [Bulgaria](#country-bg)‡, [Burundi](#country-bi)‡, [Cabo Verde](#country-cv)‡, [Cambodia](#country-kh)‡, [Canada](#country-ca), [Chile](#country-cl), [China (mainland)](#country-cn), [Colombia](#country-co), [Costa Rica](#country-cr)‡, [Côte d’Ivoire](#country-ci)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Cyprus](#country-cy)‡, [Czechia](#country-cz), [Denmark](#country-dk), [Dominica](#country-dm)‡, [Dominican Republic](#country-do)‡, [DR Congo](#country-cd)‡, [Ecuador](#country-ec)‡, [El Salvador](#country-sv)‡, [Estonia](#country-ee), [Fiji](#country-fj)‡, [Finland](#country-fi), [France](#country-fr), [Georgia](#country-ge)‡, [Germany](#country-de), [Greece](#country-gr)‡, [Grenada](#country-gd)‡, [Guatemala](#country-gt)‡, [Guyana](#country-gy)‡, [Haiti](#country-ht)‡, [Holy See (Vatican City)](#country-va), [Honduras](#country-hn)‡, [Hong Kong](#country-hk), [Hungary](#country-hu)‡, [Iceland](#country-is)‡, [Ireland](#country-ie), [Israel](#country-il)‡, [Italy](#country-it), [Jamaica](#country-jm)‡, [Japan](#country-jp), [Kazakhstan](#country-kz)‡, [Kiribati](#country-ki)‡, [Kyrgyzstan](#country-kg)‡, [Laos](#country-la)‡, [Latvia](#country-lv)‡, [Liechtenstein](#country-li)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Madagascar](#country-mg)‡, [Malta](#country-mt)‡, [Marshall Islands](#country-mh)‡, [Mauritius](#country-mu)‡, [Mexico](#country-mx)‡, [Micronesia (Federated States)](#country-fm)‡, [Moldova](#country-md)‡, [Monaco](#country-mc)‡, [Mongolia](#country-mn)‡, [Montenegro](#country-me)‡, [Mozambique](#country-mz)‡, [Myanmar](#country-mm)‡, [Nauru](#country-nr)‡, [Nepal](#country-np)‡, [Netherlands](#country-nl), [New Zealand](#country-nz), [Nicaragua](#country-ni)‡, [North Macedonia](#country-mk)‡, [Norway](#country-no)‡, [Palau](#country-pw)‡, [Panama](#country-pa)‡, [Paraguay](#country-py)‡, [Peru](#country-pe), [Poland](#country-pl), [Portugal](#country-pt), [Romania](#country-ro)‡, [Russia](#country-ru)‡, [Rwanda](#country-rw)‡, [Saint Kitts and Nevis](#country-kn)‡, [Saint Lucia](#country-lc)‡, [Saint Vincent and the Grenadines](#country-vc)‡, [Samoa](#country-ws)‡, [San Marino](#country-sm)‡, [São Tomé and Príncipe](#country-st)‡, [Serbia](#country-rs)‡, [Seychelles](#country-sc)‡, [Slovakia](#country-sk)‡, [Slovenia](#country-si)‡, [South Korea](#country-kr), [Spain](#country-es), [Suriname](#country-sr)‡, [Sweden](#country-se), [Switzerland](#country-ch), [Taiwan](#country-tw), [Tajikistan](#country-tj)‡, [Timor-Leste](#country-tl)‡, [Tonga](#country-to)‡, [Trinidad and Tobago](#country-tt)‡, [Tunisia](#country-tn)‡, [Türkiye](#country-tr)‡, [Tuvalu](#country-tv)‡, [Ukraine](#country-ua)‡, [United Kingdom](#country-gb), [United States](#country-us), [Uruguay](#country-uy)‡, [Uzbekistan](#country-uz)‡, [Vanuatu](#country-vu)‡, [Venezuela](#country-ve)‡, [Vietnam](#country-vn)
 
-**Plural (36)** — [Afghanistan](#country-af)‡, [Bahrain](#country-bh)‡, [Bangladesh](#country-bd)‡, [Brunei](#country-bn)‡, [Burkina Faso](#country-bf)‡, [Cameroon](#country-cm)‡, [Central African Republic](#country-cf)‡, [Chad](#country-td)‡, [Comoros](#country-km)‡, [Djibouti](#country-dj)‡, [Gabon](#country-ga)‡, [Guinea](#country-gn)‡, [Iran](#country-ir)‡, [Jordan](#country-jo)‡, [Kenya](#country-ke), [Lebanon](#country-lb)‡, [Libya](#country-ly)‡, [Maldives](#country-mv)‡, [Mali](#country-ml)‡, [Mauritania](#country-mr)‡, [Morocco](#country-ma)‡, [Niger](#country-ne)‡, [Oman](#country-om)‡, [Pakistan](#country-pk)‡, [Palestine](#country-ps)‡, [Qatar](#country-qa)‡, [Republic of the Congo](#country-cg)‡, [Somalia](#country-so)‡, [South Africa](#country-za), [South Sudan](#country-ss)‡, [Sudan](#country-sd)‡, [Syria](#country-sy)‡, [Tanzania](#country-tz)‡, [The Gambia](#country-gm)‡, [Togo](#country-tg)‡, [Yemen](#country-ye)‡
+**Plural (30)** — [Afghanistan](#country-af)‡, [Bahrain](#country-bh)‡, [Bangladesh](#country-bd)‡, [Brunei](#country-bn)‡, [Burkina Faso](#country-bf)‡, [Cameroon](#country-cm)‡, [Central African Republic](#country-cf)‡, [Chad](#country-td)‡, [Comoros](#country-km)‡, [Djibouti](#country-dj)‡, [Gabon](#country-ga)‡, [Guinea](#country-gn)‡, [Iran](#country-ir)‡, [Jordan](#country-jo)‡, [Kenya](#country-ke), [Lebanon](#country-lb)‡, [Libya](#country-ly)‡, [Mauritania](#country-mr)‡, [Morocco](#country-ma)‡, [Niger](#country-ne)‡, [Palestine](#country-ps)‡, [Republic of the Congo](#country-cg)‡, [Somalia](#country-so)‡, [South Africa](#country-za), [South Sudan](#country-ss)‡, [Sudan](#country-sd)‡, [Tanzania](#country-tz)‡, [The Gambia](#country-gm)‡, [Togo](#country-tg)‡, [Yemen](#country-ye)‡
+
+**4 (18)** — [Algeria](#country-dz)∗‡, [Egypt](#country-eg)∗‡, [India](#country-in)∗‡, [Indonesia](#country-id)∗, [Iraq](#country-iq)∗‡, [Kuwait](#country-kw)∗‡, [Malaysia](#country-my)∗, [Maldives](#country-mv)∗‡, [Mali](#country-ml)∗, [Oman](#country-om)∗, [Pakistan](#country-pk)∗‡, [Philippines](#country-ph)∗, [Qatar](#country-qa)∗, [Saudi Arabia](#country-sa)∗, [Senegal](#country-sn)∗, [Singapore](#country-sg)∗, [Syria](#country-sy)∗‡, [United Arab Emirates](#country-ae)∗
 
 **Varies (15)** — [Botswana](#country-bw)‡, [Eswatini](#country-sz)‡, [Ghana](#country-gh)‡, [Lesotho](#country-ls)‡, [Liberia](#country-lr)‡, [Malawi](#country-mw)‡, [Namibia](#country-na)‡, [Nigeria](#country-ng)‡, [Papua New Guinea](#country-pg)‡, [Sierra Leone](#country-sl)‡, [Solomon Islands](#country-sb)‡, [Sri Lanka](#country-lk)‡, [Uganda](#country-ug)‡, [Zambia](#country-zm)‡, [Zimbabwe](#country-zw)‡
-
-**4∗ (12)** — [Algeria](#country-dz)‡, [Egypt](#country-eg)‡, [India](#country-in)‡, [Indonesia](#country-id), [Iraq](#country-iq)‡, [Kuwait](#country-kw)‡, [Malaysia](#country-my), [Philippines](#country-ph), [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Singapore](#country-sg), [United Arab Emirates](#country-ae)‡
 
 **1 civil (1)** — [Thailand](#country-th)
 
@@ -113,11 +141,11 @@ How many wives can a man have at the same time? A conditional cap applies only u
 
 How many husbands can a woman have at the same time? A rule allowing a husband another wife says nothing by itself about a wife taking another husband. Single-spouse estimates marked ‡ use general monogamy classifications and require a separate local check.
 
-**1 (140)** — [Albania](#country-al)‡, [Algeria](#country-dz)‡, [Andorra](#country-ad)‡, [Angola](#country-ao)‡, [Antigua and Barbuda](#country-ag)‡, [Argentina](#country-ar)‡, [Armenia](#country-am)‡, [Australia](#country-au), [Austria](#country-at), [Azerbaijan](#country-az)‡, [Bahamas](#country-bs)‡, [Barbados](#country-bb)‡, [Belarus](#country-by)‡, [Belgium](#country-be), [Belize](#country-bz)‡, [Benin](#country-bj)‡, [Bolivia](#country-bo)‡, [Bosnia and Herzegovina](#country-ba)‡, [Brazil](#country-br), [Bulgaria](#country-bg)‡, [Burundi](#country-bi)‡, [Cabo Verde](#country-cv)‡, [Cambodia](#country-kh)‡, [Canada](#country-ca), [Chile](#country-cl)‡, [China (mainland)](#country-cn), [Colombia](#country-co)‡, [Costa Rica](#country-cr)‡, [Côte d’Ivoire](#country-ci)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Cyprus](#country-cy)‡, [Czechia](#country-cz)‡, [Denmark](#country-dk), [Dominica](#country-dm)‡, [Dominican Republic](#country-do)‡, [DR Congo](#country-cd)‡, [Ecuador](#country-ec)‡, [Egypt](#country-eg)‡, [El Salvador](#country-sv)‡, [Estonia](#country-ee)‡, [Fiji](#country-fj)‡, [Finland](#country-fi), [France](#country-fr), [Georgia](#country-ge)‡, [Germany](#country-de), [Greece](#country-gr)‡, [Grenada](#country-gd)‡, [Guatemala](#country-gt)‡, [Guyana](#country-gy)‡, [Haiti](#country-ht)‡, [Holy See (Vatican City)](#country-va), [Honduras](#country-hn)‡, [Hong Kong](#country-hk), [Hungary](#country-hu)‡, [Iceland](#country-is)‡, [India](#country-in)‡, [Indonesia](#country-id), [Iraq](#country-iq)‡, [Ireland](#country-ie)‡, [Israel](#country-il)‡, [Italy](#country-it), [Jamaica](#country-jm)‡, [Japan](#country-jp), [Kazakhstan](#country-kz)‡, [Kenya](#country-ke), [Kiribati](#country-ki)‡, [Kuwait](#country-kw)‡, [Kyrgyzstan](#country-kg)‡, [Laos](#country-la)‡, [Latvia](#country-lv)‡, [Liechtenstein](#country-li)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Madagascar](#country-mg)‡, [Malaysia](#country-my), [Malta](#country-mt)‡, [Marshall Islands](#country-mh)‡, [Mauritius](#country-mu)‡, [Mexico](#country-mx)‡, [Micronesia (Federated States)](#country-fm)‡, [Moldova](#country-md)‡, [Monaco](#country-mc)‡, [Mongolia](#country-mn)‡, [Montenegro](#country-me)‡, [Mozambique](#country-mz)‡, [Myanmar](#country-mm)‡, [Nauru](#country-nr)‡, [Nepal](#country-np)‡, [Netherlands](#country-nl), [New Zealand](#country-nz), [Nicaragua](#country-ni)‡, [North Macedonia](#country-mk)‡, [Norway](#country-no)‡, [Palau](#country-pw)‡, [Panama](#country-pa)‡, [Paraguay](#country-py)‡, [Peru](#country-pe)‡, [Philippines](#country-ph), [Poland](#country-pl), [Portugal](#country-pt)‡, [Romania](#country-ro)‡, [Russia](#country-ru)‡, [Rwanda](#country-rw)‡, [Saint Kitts and Nevis](#country-kn)‡, [Saint Lucia](#country-lc)‡, [Saint Vincent and the Grenadines](#country-vc)‡, [Samoa](#country-ws)‡, [San Marino](#country-sm)‡, [São Tomé and Príncipe](#country-st)‡, [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Serbia](#country-rs)‡, [Seychelles](#country-sc)‡, [Singapore](#country-sg), [Slovakia](#country-sk)‡, [Slovenia](#country-si)‡, [South Africa](#country-za)‡, [South Korea](#country-kr), [Spain](#country-es), [Suriname](#country-sr)‡, [Sweden](#country-se), [Switzerland](#country-ch), [Taiwan](#country-tw), [Tajikistan](#country-tj)‡, [Timor-Leste](#country-tl)‡, [Tonga](#country-to)‡, [Trinidad and Tobago](#country-tt)‡, [Tunisia](#country-tn)‡, [Türkiye](#country-tr)‡, [Tuvalu](#country-tv)‡, [Ukraine](#country-ua)‡, [United Arab Emirates](#country-ae)‡, [United Kingdom](#country-gb), [United States](#country-us), [Uruguay](#country-uy)‡, [Uzbekistan](#country-uz)‡, [Vanuatu](#country-vu)‡, [Venezuela](#country-ve)‡, [Vietnam](#country-vn)
+**1 (146)** — [Albania](#country-al)‡, [Algeria](#country-dz)‡, [Andorra](#country-ad)‡, [Angola](#country-ao)‡, [Antigua and Barbuda](#country-ag)‡, [Argentina](#country-ar), [Armenia](#country-am)‡, [Australia](#country-au), [Austria](#country-at), [Azerbaijan](#country-az)‡, [Bahamas](#country-bs)‡, [Barbados](#country-bb)‡, [Belarus](#country-by)‡, [Belgium](#country-be), [Belize](#country-bz)‡, [Benin](#country-bj)‡, [Bolivia](#country-bo)‡, [Bosnia and Herzegovina](#country-ba)‡, [Brazil](#country-br), [Bulgaria](#country-bg)‡, [Burundi](#country-bi)‡, [Cabo Verde](#country-cv)‡, [Cambodia](#country-kh)‡, [Canada](#country-ca), [Chile](#country-cl), [China (mainland)](#country-cn), [Colombia](#country-co), [Costa Rica](#country-cr)‡, [Côte d’Ivoire](#country-ci)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Cyprus](#country-cy)‡, [Czechia](#country-cz), [Denmark](#country-dk), [Dominica](#country-dm)‡, [Dominican Republic](#country-do)‡, [DR Congo](#country-cd)‡, [Ecuador](#country-ec)‡, [Egypt](#country-eg)‡, [El Salvador](#country-sv)‡, [Estonia](#country-ee), [Fiji](#country-fj)‡, [Finland](#country-fi), [France](#country-fr), [Georgia](#country-ge)‡, [Germany](#country-de), [Greece](#country-gr)‡, [Grenada](#country-gd)‡, [Guatemala](#country-gt)‡, [Guyana](#country-gy)‡, [Haiti](#country-ht)‡, [Holy See (Vatican City)](#country-va), [Honduras](#country-hn)‡, [Hong Kong](#country-hk), [Hungary](#country-hu)‡, [Iceland](#country-is)‡, [India](#country-in)‡, [Indonesia](#country-id), [Iraq](#country-iq)‡, [Ireland](#country-ie), [Israel](#country-il)‡, [Italy](#country-it), [Jamaica](#country-jm)‡, [Japan](#country-jp), [Kazakhstan](#country-kz)‡, [Kenya](#country-ke), [Kiribati](#country-ki)‡, [Kuwait](#country-kw)‡, [Kyrgyzstan](#country-kg)‡, [Laos](#country-la)‡, [Latvia](#country-lv)‡, [Liechtenstein](#country-li)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Madagascar](#country-mg)‡, [Malaysia](#country-my), [Maldives](#country-mv)‡, [Mali](#country-ml)‡, [Malta](#country-mt)‡, [Marshall Islands](#country-mh)‡, [Mauritius](#country-mu)‡, [Mexico](#country-mx)‡, [Micronesia (Federated States)](#country-fm)‡, [Moldova](#country-md)‡, [Monaco](#country-mc)‡, [Mongolia](#country-mn)‡, [Montenegro](#country-me)‡, [Mozambique](#country-mz)‡, [Myanmar](#country-mm)‡, [Nauru](#country-nr)‡, [Nepal](#country-np)‡, [Netherlands](#country-nl), [New Zealand](#country-nz), [Nicaragua](#country-ni)‡, [North Macedonia](#country-mk)‡, [Norway](#country-no)‡, [Oman](#country-om)∗, [Pakistan](#country-pk)‡, [Palau](#country-pw)‡, [Panama](#country-pa)‡, [Paraguay](#country-py)‡, [Peru](#country-pe), [Philippines](#country-ph), [Poland](#country-pl), [Portugal](#country-pt), [Qatar](#country-qa)∗, [Romania](#country-ro)‡, [Russia](#country-ru)‡, [Rwanda](#country-rw)‡, [Saint Kitts and Nevis](#country-kn)‡, [Saint Lucia](#country-lc)‡, [Saint Vincent and the Grenadines](#country-vc)‡, [Samoa](#country-ws)‡, [San Marino](#country-sm)‡, [São Tomé and Príncipe](#country-st)‡, [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Serbia](#country-rs)‡, [Seychelles](#country-sc)‡, [Singapore](#country-sg), [Slovakia](#country-sk)‡, [Slovenia](#country-si)‡, [South Africa](#country-za)∗, [South Korea](#country-kr), [Spain](#country-es), [Suriname](#country-sr)‡, [Sweden](#country-se), [Switzerland](#country-ch), [Syria](#country-sy)‡, [Taiwan](#country-tw), [Tajikistan](#country-tj)‡, [Timor-Leste](#country-tl)‡, [Tonga](#country-to)‡, [Trinidad and Tobago](#country-tt)‡, [Tunisia](#country-tn)‡, [Türkiye](#country-tr)‡, [Tuvalu](#country-tv)‡, [Ukraine](#country-ua)‡, [United Arab Emirates](#country-ae)∗, [United Kingdom](#country-gb), [United States](#country-us), [Uruguay](#country-uy)‡, [Uzbekistan](#country-uz)‡, [Vanuatu](#country-vu)‡, [Venezuela](#country-ve)‡, [Vietnam](#country-vn)
 
 **1 civil (1)** — [Thailand](#country-th)
 
-**Unresolved (61)** — [Afghanistan](#country-af), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Bhutan](#country-bt), [Botswana](#country-bw), [Brunei](#country-bn), [Burkina Faso](#country-bf), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Djibouti](#country-dj), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Eswatini](#country-sz), [Ethiopia](#country-et), [Gabon](#country-ga), [Ghana](#country-gh), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Iran](#country-ir), [Jordan](#country-jo), [Kosovo](#country-xk), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Macao](#country-mo), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Mauritania](#country-mr), [Morocco](#country-ma), [Namibia](#country-na), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [Oman](#country-om), [Pakistan](#country-pk), [Palestine](#country-ps), [Papua New Guinea](#country-pg), [Qatar](#country-qa), [Republic of the Congo](#country-cg), [Sierra Leone](#country-sl), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Syria](#country-sy), [Tanzania](#country-tz), [The Gambia](#country-gm), [Togo](#country-tg), [Turkmenistan](#country-tm), [Uganda](#country-ug), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
+**Unresolved (55)** — [Afghanistan](#country-af), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Bhutan](#country-bt), [Botswana](#country-bw), [Brunei](#country-bn), [Burkina Faso](#country-bf), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Djibouti](#country-dj), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Eswatini](#country-sz), [Ethiopia](#country-et), [Gabon](#country-ga), [Ghana](#country-gh), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Iran](#country-ir), [Jordan](#country-jo), [Kosovo](#country-xk), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Macao](#country-mo), [Malawi](#country-mw), [Mauritania](#country-mr), [Morocco](#country-ma), [Namibia](#country-na), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [Palestine](#country-ps), [Papua New Guinea](#country-pg), [Republic of the Congo](#country-cg), [Sierra Leone](#country-sl), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Tanzania](#country-tz), [The Gambia](#country-gm), [Togo](#country-tg), [Turkmenistan](#country-tm), [Uganda](#country-ug), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
 
 [Back to totals](#term-totals)
 
@@ -127,29 +155,29 @@ How many husbands can a woman have at the same time? A rule allowing a husband a
 
 Which route can end a valid marriage? A listed route can be one of several. “Agreement” includes mutual applications that may still require court or registry approval. “Grounds” includes a reported fault-based petition. “Available” indicates that only the existence of divorce has been recorded. A decree of nullity, a separation order and recognition of a foreign divorce have different effects.
 
-**Agreement (43)** — [Angola](#country-ao)‡, [Bulgaria](#country-bg)‡, [Burkina Faso](#country-bf)‡, [Cambodia](#country-kh)‡, [China (mainland)](#country-cn), [Colombia](#country-co)‡, [Croatia](#country-hr)‡, [Cuba](#country-cu)‡, [Czechia](#country-cz)‡, [Denmark](#country-dk)‡, [Ecuador](#country-ec)‡, [Estonia](#country-ee)‡, [Ethiopia](#country-et)‡, [Finland](#country-fi)‡, [France](#country-fr)‡, [Greece](#country-gr)‡, [Guatemala](#country-gt)‡, [Hungary](#country-hu)‡, [Israel](#country-il)‡, [Japan](#country-jp), [Latvia](#country-lv)‡, [Lithuania](#country-lt)‡, [Luxembourg](#country-lu)‡, [Mali](#country-ml)‡, [Mexico](#country-mx)‡, [Nepal](#country-np)‡, [Netherlands](#country-nl)‡, [North Macedonia](#country-mk)‡, [Pakistan](#country-pk)‡, [Panama](#country-pa)‡, [Peru](#country-pe)‡, [Portugal](#country-pt)‡, [Romania](#country-ro)‡, [Saudi Arabia](#country-sa)‡, [Slovenia](#country-si)‡, [South Korea](#country-kr), [Spain](#country-es)‡, [Sweden](#country-se)‡, [Switzerland](#country-ch)‡, [Taiwan](#country-tw)‡, [Thailand](#country-th), [Timor-Leste](#country-tl)‡, [Türkiye](#country-tr)‡
+**Grounds (31)** — [Bahamas](#country-bs)‡, [Bolivia](#country-bo)‡, [Burundi](#country-bi)‡, [Cameroon](#country-cm)‡, [DR Congo](#country-cd)‡, [Eritrea](#country-er)‡, [Eswatini](#country-sz)‡, [Gabon](#country-ga)‡, [Ghana](#country-gh)‡, [Guyana](#country-gy)‡, [Honduras](#country-hn)‡, [Iceland](#country-is)‡, [Jamaica](#country-jm)‡, [Kenya](#country-ke), [Liberia](#country-lr)‡, [Madagascar](#country-mg)‡, [Mozambique](#country-mz)‡, [Namibia](#country-na)‡, [Nigeria](#country-ng)‡, [North Korea](#country-kp)‡, [Paraguay](#country-py)‡, [Rwanda](#country-rw)‡, [Sierra Leone](#country-sl)‡, [Sri Lanka](#country-lk)‡, [Suriname](#country-sr)‡, [Tanzania](#country-tz)‡, [Uganda](#country-ug)‡, [Uruguay](#country-uy)‡, [Venezuela](#country-ve)‡, [Zambia](#country-zm)‡, [Zimbabwe](#country-zw)‡
 
-**Grounds (37)** — [Austria](#country-at)‡, [Bahamas](#country-bs)‡, [Bolivia](#country-bo)‡, [Burundi](#country-bi)‡, [Cameroon](#country-cm)‡, [Chile](#country-cl)‡, [DR Congo](#country-cd)‡, [Eritrea](#country-er)‡, [Eswatini](#country-sz)‡, [Gabon](#country-ga)‡, [Ghana](#country-gh)‡, [Guyana](#country-gy)‡, [Honduras](#country-hn)‡, [Iceland](#country-is)‡, [Ireland](#country-ie)‡, [Italy](#country-it)‡, [Jamaica](#country-jm)‡, [Kenya](#country-ke), [Liberia](#country-lr)‡, [Madagascar](#country-mg)‡, [Mozambique](#country-mz)‡, [Namibia](#country-na)‡, [Nigeria](#country-ng)‡, [North Korea](#country-kp)‡, [Norway](#country-no)‡, [Paraguay](#country-py)‡, [Poland](#country-pl)‡, [Rwanda](#country-rw)‡, [Sierra Leone](#country-sl)‡, [Sri Lanka](#country-lk)‡, [Suriname](#country-sr)‡, [Tanzania](#country-tz)‡, [Uganda](#country-ug)‡, [Uruguay](#country-uy)‡, [Venezuela](#country-ve)‡, [Zambia](#country-zm)‡, [Zimbabwe](#country-zw)‡
+**Agreement (30)** — [Angola](#country-ao)‡, [Austria](#country-at), [Belgium](#country-be), [Bulgaria](#country-bg), [Burkina Faso](#country-bf)‡, [Cambodia](#country-kh)‡, [China (mainland)](#country-cn), [Cuba](#country-cu)‡, [Denmark](#country-dk), [Ecuador](#country-ec)‡, [Estonia](#country-ee), [Ethiopia](#country-et)‡, [France](#country-fr), [Guatemala](#country-gt)‡, [Israel](#country-il)‡, [Japan](#country-jp), [Mali](#country-ml)‡, [Nepal](#country-np)‡, [North Macedonia](#country-mk)‡, [Pakistan](#country-pk)‡, [Panama](#country-pa)‡, [Peru](#country-pe), [Portugal](#country-pt), [Romania](#country-ro), [South Korea](#country-kr), [Switzerland](#country-ch), [Taiwan](#country-tw), [Thailand](#country-th), [Timor-Leste](#country-tl)‡, [Türkiye](#country-tr)‡
 
-**Available (9)** — [Azerbaijan](#country-az)‡, [Belgium](#country-be)‡, [Botswana](#country-bw)‡, [Germany](#country-de)‡, [Laos](#country-la)‡, [Malta](#country-mt)‡, [Mongolia](#country-mn)‡, [Russia](#country-ru)‡, [Slovakia](#country-sk)‡
+**Court (15)** — [Argentina](#country-ar), [Brunei](#country-bn)∗‡, [Croatia](#country-hr), [Czechia](#country-cz), [Egypt](#country-eg)∗‡, [Finland](#country-fi), [India](#country-in)∗, [Indonesia](#country-id), [Lithuania](#country-lt), [Luxembourg](#country-lu), [Malaysia](#country-my)∗, [Morocco](#country-ma), [Slovakia](#country-sk), [Sweden](#country-se), [Vietnam](#country-vn)
 
-**Breakdown (3)** — [Canada](#country-ca), [Singapore](#country-sg), [South Africa](#country-za)
+**Breakdown (11)** — [Canada](#country-ca), [Germany](#country-de), [Greece](#country-gr), [Hong Kong](#country-hk), [Hungary](#country-hu), [Netherlands](#country-nl), [Poland](#country-pl), [Singapore](#country-sg), [Slovenia](#country-si), [South Africa](#country-za), [United Kingdom](#country-gb)∗
 
-**Court (3)** — [Argentina](#country-ar), [Indonesia](#country-id), [Vietnam](#country-vn)
+**Available (6)** — [Azerbaijan](#country-az)‡, [Botswana](#country-bw)‡, [Laos](#country-la)‡, [Malta](#country-mt)‡, [Mongolia](#country-mn)‡, [Russia](#country-ru)‡
 
-**Court∗ (2)** — [India](#country-in), [Malaysia](#country-my)
+**Separation (6)** — [Australia](#country-au), [Chile](#country-cl), [Ireland](#country-ie), [Italy](#country-it), [New Zealand](#country-nz), [Norway](#country-no)
+
+**No fault (4)** — [Brazil](#country-br), [Mexico](#country-mx), [Spain](#country-es), [United States](#country-us)∗
+
+**Several routes (3)** — [Oman](#country-om), [Qatar](#country-qa), [Saudi Arabia](#country-sa)
 
 **Restricted (2)** — [Holy See (Vatican City)](#country-va), [Philippines](#country-ph)
 
-**Separation (2)** — [Australia](#country-au), [New Zealand](#country-nz)
+**Court or notary (1)** — [Latvia](#country-lv)
 
-**Breakdown∗ (1)** — [United Kingdom](#country-gb)
+**Unilateral (1)** — [Colombia](#country-co)
 
-**No fault (1)** — [Brazil](#country-br)
-
-**No fault∗ (1)** — [United States](#country-us)
-
-**Unresolved (98)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bosnia and Herzegovina](#country-ba), [Brunei](#country-bn), [Cabo Verde](#country-cv), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Cyprus](#country-cy), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [Egypt](#country-eg), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Fiji](#country-fj), [Georgia](#country-ge), [Grenada](#country-gd), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Haiti](#country-ht), [Hong Kong](#country-hk), [Iran](#country-ir), [Iraq](#country-iq), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Lebanon](#country-lb), [Lesotho](#country-ls), [Libya](#country-ly), [Liechtenstein](#country-li), [Macao](#country-mo), [Malawi](#country-mw), [Maldives](#country-mv), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Montenegro](#country-me), [Morocco](#country-ma), [Myanmar](#country-mm), [Nauru](#country-nr), [Nicaragua](#country-ni), [Niger](#country-ne), [Niue](#country-nu), [Oman](#country-om), [Palau](#country-pw), [Palestine](#country-ps), [Papua New Guinea](#country-pg), [Qatar](#country-qa), [Republic of the Congo](#country-cg), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sudan](#country-sd), [Syria](#country-sy), [Tajikistan](#country-tj), [The Gambia](#country-gm), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Ukraine](#country-ua), [United Arab Emirates](#country-ae), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Western Sahara](#country-eh), [Yemen](#country-ye)
+**Unresolved (92)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bosnia and Herzegovina](#country-ba), [Cabo Verde](#country-cv), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Cyprus](#country-cy), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Fiji](#country-fj), [Georgia](#country-ge), [Grenada](#country-gd), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Haiti](#country-ht), [Iran](#country-ir), [Iraq](#country-iq), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Lebanon](#country-lb), [Lesotho](#country-ls), [Libya](#country-ly), [Liechtenstein](#country-li), [Macao](#country-mo), [Malawi](#country-mw), [Maldives](#country-mv), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Montenegro](#country-me), [Myanmar](#country-mm), [Nauru](#country-nr), [Nicaragua](#country-ni), [Niger](#country-ne), [Niue](#country-nu), [Palau](#country-pw), [Palestine](#country-ps), [Papua New Guinea](#country-pg), [Republic of the Congo](#country-cg), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sudan](#country-sd), [Syria](#country-sy), [Tajikistan](#country-tj), [The Gambia](#country-gm), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Ukraine](#country-ua), [United Arab Emirates](#country-ae), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Western Sahara](#country-eh), [Yemen](#country-ye)
 
 [Back to totals](#term-totals)
 
@@ -159,25 +187,27 @@ Which route can end a valid marriage? A listed route can be one of several. “A
 
 What happens without an agreement changing the ordinary rule? The category describes a starting point. A share of joint property or of net gains is different from a share of everything either spouse owns.
 
-**Joint pool (5)** — [Argentina](#country-ar), [Brazil](#country-br), [China (mainland)](#country-cn), [Thailand](#country-th), [Vietnam](#country-vn)
+**Joint pool (29)** — [Argentina](#country-ar), [Belgium](#country-be), [Brazil](#country-br), [Bulgaria](#country-bg)‡, [China (mainland)](#country-cn), [Colombia](#country-co), [Croatia](#country-hr), [Czechia](#country-cz), [Denmark](#country-dk), [France](#country-fr), [Hungary](#country-hu)‡, [Indonesia](#country-id)∗, [Italy](#country-it), [Latvia](#country-lv)‡, [Luxembourg](#country-lu)‡, [Malta](#country-mt)‡, [Netherlands](#country-nl), [Norway](#country-no), [Peru](#country-pe), [Philippines](#country-ph)∗, [Poland](#country-pl), [Portugal](#country-pt), [Russia](#country-ru), [Slovenia](#country-si), [Sweden](#country-se), [Thailand](#country-th), [Ukraine](#country-ua), [United States](#country-us)∗, [Vietnam](#country-vn)
+
+**Fair division (6)** — [Australia](#country-au), [Hong Kong](#country-hk), [Ireland](#country-ie), [Malaysia](#country-my)∗, [Singapore](#country-sg), [United Kingdom](#country-gb)∗
+
+**Gains (5)** — [Cyprus](#country-cy), [Finland](#country-fi), [Germany](#country-de), [Switzerland](#country-ch), [Taiwan](#country-tw)
 
 **Contributions (3)** — [Japan](#country-jp), [Kenya](#country-ke), [South Korea](#country-kr)
 
-**Joint pool∗ (3)** — [Indonesia](#country-id), [Philippines](#country-ph), [United States](#country-us)
+**Depends on regime (3)** — [Chile](#country-cl), [Estonia](#country-ee), [South Africa](#country-za)
 
-**Fair division (2)** — [Australia](#country-au), [Singapore](#country-sg)
+**Regional (3)** — [Canada](#country-ca), [Mexico](#country-mx)‡, [Spain](#country-es)
 
-**Fair division∗ (2)** — [Malaysia](#country-my), [United Kingdom](#country-gb)
+**Separate property (3)** — [Egypt](#country-eg)‡, [Morocco](#country-ma), [Oman](#country-om)‡
 
-**Depends on regime (1)** — [South Africa](#country-za)
-
-**Regional (1)** — [Canada](#country-ca)
+**Title and claims (3)** — [India](#country-in)∗‡, [Pakistan](#country-pk)∗‡, [Qatar](#country-qa)
 
 **Relationship pool (1)** — [New Zealand](#country-nz)
 
-**Title and claims∗ (1)** — [India](#country-in)‡
+**Selected assets (1)** — [Austria](#country-at)
 
-**Unresolved (183)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Angola](#country-ao), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Austria](#country-at), [Azerbaijan](#country-az), [Bahamas](#country-bs), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belgium](#country-be), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bolivia](#country-bo), [Bosnia and Herzegovina](#country-ba), [Botswana](#country-bw), [Brunei](#country-bn), [Bulgaria](#country-bg), [Burkina Faso](#country-bf), [Burundi](#country-bi), [Cabo Verde](#country-cv), [Cambodia](#country-kh), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Chile](#country-cl), [Colombia](#country-co), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Croatia](#country-hr), [Cuba](#country-cu), [Cyprus](#country-cy), [Czechia](#country-cz), [Denmark](#country-dk), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [DR Congo](#country-cd), [Ecuador](#country-ec), [Egypt](#country-eg), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Estonia](#country-ee), [Eswatini](#country-sz), [Ethiopia](#country-et), [Fiji](#country-fj), [Finland](#country-fi), [France](#country-fr), [Gabon](#country-ga), [Georgia](#country-ge), [Germany](#country-de), [Ghana](#country-gh), [Greece](#country-gr), [Grenada](#country-gd), [Guatemala](#country-gt), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Guyana](#country-gy), [Haiti](#country-ht), [Holy See (Vatican City)](#country-va), [Honduras](#country-hn), [Hong Kong](#country-hk), [Hungary](#country-hu), [Iceland](#country-is), [Iran](#country-ir), [Iraq](#country-iq), [Ireland](#country-ie), [Israel](#country-il), [Italy](#country-it), [Jamaica](#country-jm), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Laos](#country-la), [Latvia](#country-lv), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Liechtenstein](#country-li), [Lithuania](#country-lt), [Luxembourg](#country-lu), [Macao](#country-mo), [Madagascar](#country-mg), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Malta](#country-mt), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Mexico](#country-mx), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Mongolia](#country-mn), [Montenegro](#country-me), [Morocco](#country-ma), [Mozambique](#country-mz), [Myanmar](#country-mm), [Namibia](#country-na), [Nauru](#country-nr), [Nepal](#country-np), [Netherlands](#country-nl), [Nicaragua](#country-ni), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [North Macedonia](#country-mk), [Norway](#country-no), [Oman](#country-om), [Pakistan](#country-pk), [Palau](#country-pw), [Palestine](#country-ps), [Panama](#country-pa), [Papua New Guinea](#country-pg), [Paraguay](#country-py), [Peru](#country-pe), [Poland](#country-pl), [Portugal](#country-pt), [Qatar](#country-qa), [Republic of the Congo](#country-cg), [Romania](#country-ro), [Russia](#country-ru), [Rwanda](#country-rw), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Sierra Leone](#country-sl), [Slovakia](#country-sk), [Slovenia](#country-si), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Spain](#country-es), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Suriname](#country-sr), [Sweden](#country-se), [Switzerland](#country-ch), [Syria](#country-sy), [Taiwan](#country-tw), [Tajikistan](#country-tj), [Tanzania](#country-tz), [The Gambia](#country-gm), [Timor-Leste](#country-tl), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Türkiye](#country-tr), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Uganda](#country-ug), [Ukraine](#country-ua), [United Arab Emirates](#country-ae), [Uruguay](#country-uy), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Venezuela](#country-ve), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
+**Unresolved (145)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Angola](#country-ao), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Azerbaijan](#country-az), [Bahamas](#country-bs), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bolivia](#country-bo), [Bosnia and Herzegovina](#country-ba), [Botswana](#country-bw), [Brunei](#country-bn), [Burkina Faso](#country-bf), [Burundi](#country-bi), [Cabo Verde](#country-cv), [Cambodia](#country-kh), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Cuba](#country-cu), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [DR Congo](#country-cd), [Ecuador](#country-ec), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Eswatini](#country-sz), [Ethiopia](#country-et), [Fiji](#country-fj), [Gabon](#country-ga), [Georgia](#country-ge), [Ghana](#country-gh), [Greece](#country-gr), [Grenada](#country-gd), [Guatemala](#country-gt), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Guyana](#country-gy), [Haiti](#country-ht), [Holy See (Vatican City)](#country-va), [Honduras](#country-hn), [Iceland](#country-is), [Iran](#country-ir), [Iraq](#country-iq), [Israel](#country-il), [Jamaica](#country-jm), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Laos](#country-la), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Liechtenstein](#country-li), [Lithuania](#country-lt), [Macao](#country-mo), [Madagascar](#country-mg), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Mongolia](#country-mn), [Montenegro](#country-me), [Mozambique](#country-mz), [Myanmar](#country-mm), [Namibia](#country-na), [Nauru](#country-nr), [Nepal](#country-np), [Nicaragua](#country-ni), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [North Macedonia](#country-mk), [Palau](#country-pw), [Palestine](#country-ps), [Panama](#country-pa), [Papua New Guinea](#country-pg), [Paraguay](#country-py), [Republic of the Congo](#country-cg), [Romania](#country-ro), [Rwanda](#country-rw), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Sierra Leone](#country-sl), [Slovakia](#country-sk), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Suriname](#country-sr), [Syria](#country-sy), [Tajikistan](#country-tj), [Tanzania](#country-tz), [The Gambia](#country-gm), [Timor-Leste](#country-tl), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Türkiye](#country-tr), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Uganda](#country-ug), [United Arab Emirates](#country-ae), [Uruguay](#country-uy), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Venezuela](#country-ve), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
 
 [Back to totals](#term-totals)
 
@@ -187,25 +217,23 @@ What happens without an agreement changing the ordinary rule? The category descr
 
 Who decides where the child lives and who makes major decisions? Joint responsibility can coexist with one main home. A preference can be displaced, especially when safety is at stake.
 
-**Best interests (5)** — [Australia](#country-au), [Canada](#country-ca), [Kenya](#country-ke), [New Zealand](#country-nz), [South Africa](#country-za)
+**Joint authority (14)** — [Austria](#country-at), [Belgium](#country-be), [Denmark](#country-dk), [France](#country-fr), [Germany](#country-de), [Hungary](#country-hu), [Italy](#country-it), [Latvia](#country-lv), [Luxembourg](#country-lu), [Netherlands](#country-nl), [Portugal](#country-pt), [Romania](#country-ro), [Sweden](#country-se), [Switzerland](#country-ch)
 
-**Age preference∗ (4)** — [India](#country-in), [Indonesia](#country-id), [Malaysia](#country-my), [Philippines](#country-ph)
+**Agreement or court (11)** — [Bulgaria](#country-bg), [Chile](#country-cl), [Croatia](#country-hr), [Czechia](#country-cz), [Greece](#country-gr)‡, [Poland](#country-pl), [Russia](#country-ru), [Slovakia](#country-sk), [Slovenia](#country-si), [South Korea](#country-kr), [Thailand](#country-th)
 
-**Age preference (2)** — [China (mainland)](#country-cn), [Vietnam](#country-vn)
+**Best interests (10)** — [Australia](#country-au), [Canada](#country-ca), [Finland](#country-fi), [Hong Kong](#country-hk), [Ireland](#country-ie), [Kenya](#country-ke), [Mexico](#country-mx), [New Zealand](#country-nz), [South Africa](#country-za), [United Kingdom](#country-gb)∗
 
-**Agreement or court (2)** — [South Korea](#country-kr), [Thailand](#country-th)
+**Age preference (8)** — [Bangladesh](#country-bd)∗‡, [China (mainland)](#country-cn), [Egypt](#country-eg)‡, [India](#country-in)∗, [Indonesia](#country-id)∗, [Malaysia](#country-my)∗, [Philippines](#country-ph)∗, [Vietnam](#country-vn)
 
-**Shared care (2)** — [Argentina](#country-ar), [Brazil](#country-br)
+**Joint or sole (5)** — [Estonia](#country-ee), [Japan](#country-jp), [Spain](#country-es), [Taiwan](#country-tw), [United States](#country-us)∗
 
-**Best interests∗ (1)** — [United Kingdom](#country-gb)
+**Priority order (5)** — [Morocco](#country-ma), [Oman](#country-om), [Qatar](#country-qa), [Saudi Arabia](#country-sa), [United Arab Emirates](#country-ae)‡
 
-**Joint or sole (1)** — [Japan](#country-jp)
-
-**Joint or sole∗ (1)** — [United States](#country-us)
+**Shared care (4)** — [Argentina](#country-ar), [Brazil](#country-br), [Colombia](#country-co)∗, [Peru](#country-pe)
 
 **Separate roles (1)** — [Singapore](#country-sg)
 
-**Unresolved (183)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Angola](#country-ao), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Austria](#country-at), [Azerbaijan](#country-az), [Bahamas](#country-bs), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belgium](#country-be), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bolivia](#country-bo), [Bosnia and Herzegovina](#country-ba), [Botswana](#country-bw), [Brunei](#country-bn), [Bulgaria](#country-bg), [Burkina Faso](#country-bf), [Burundi](#country-bi), [Cabo Verde](#country-cv), [Cambodia](#country-kh), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Chile](#country-cl), [Colombia](#country-co), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Croatia](#country-hr), [Cuba](#country-cu), [Cyprus](#country-cy), [Czechia](#country-cz), [Denmark](#country-dk), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [DR Congo](#country-cd), [Ecuador](#country-ec), [Egypt](#country-eg), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Estonia](#country-ee), [Eswatini](#country-sz), [Ethiopia](#country-et), [Fiji](#country-fj), [Finland](#country-fi), [France](#country-fr), [Gabon](#country-ga), [Georgia](#country-ge), [Germany](#country-de), [Ghana](#country-gh), [Greece](#country-gr), [Grenada](#country-gd), [Guatemala](#country-gt), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Guyana](#country-gy), [Haiti](#country-ht), [Holy See (Vatican City)](#country-va), [Honduras](#country-hn), [Hong Kong](#country-hk), [Hungary](#country-hu), [Iceland](#country-is), [Iran](#country-ir), [Iraq](#country-iq), [Ireland](#country-ie), [Israel](#country-il), [Italy](#country-it), [Jamaica](#country-jm), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Laos](#country-la), [Latvia](#country-lv), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Liechtenstein](#country-li), [Lithuania](#country-lt), [Luxembourg](#country-lu), [Macao](#country-mo), [Madagascar](#country-mg), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Malta](#country-mt), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Mexico](#country-mx), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Mongolia](#country-mn), [Montenegro](#country-me), [Morocco](#country-ma), [Mozambique](#country-mz), [Myanmar](#country-mm), [Namibia](#country-na), [Nauru](#country-nr), [Nepal](#country-np), [Netherlands](#country-nl), [Nicaragua](#country-ni), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [North Macedonia](#country-mk), [Norway](#country-no), [Oman](#country-om), [Pakistan](#country-pk), [Palau](#country-pw), [Palestine](#country-ps), [Panama](#country-pa), [Papua New Guinea](#country-pg), [Paraguay](#country-py), [Peru](#country-pe), [Poland](#country-pl), [Portugal](#country-pt), [Qatar](#country-qa), [Republic of the Congo](#country-cg), [Romania](#country-ro), [Russia](#country-ru), [Rwanda](#country-rw), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Sierra Leone](#country-sl), [Slovakia](#country-sk), [Slovenia](#country-si), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Spain](#country-es), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Suriname](#country-sr), [Sweden](#country-se), [Switzerland](#country-ch), [Syria](#country-sy), [Taiwan](#country-tw), [Tajikistan](#country-tj), [Tanzania](#country-tz), [The Gambia](#country-gm), [Timor-Leste](#country-tl), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Türkiye](#country-tr), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Uganda](#country-ug), [Ukraine](#country-ua), [United Arab Emirates](#country-ae), [Uruguay](#country-uy), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Venezuela](#country-ve), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
+**Unresolved (144)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Angola](#country-ao), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Azerbaijan](#country-az), [Bahamas](#country-bs), [Bahrain](#country-bh), [Barbados](#country-bb), [Belarus](#country-by), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bolivia](#country-bo), [Bosnia and Herzegovina](#country-ba), [Botswana](#country-bw), [Brunei](#country-bn), [Burkina Faso](#country-bf), [Burundi](#country-bi), [Cabo Verde](#country-cv), [Cambodia](#country-kh), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Cuba](#country-cu), [Cyprus](#country-cy), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [DR Congo](#country-cd), [Ecuador](#country-ec), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Eswatini](#country-sz), [Ethiopia](#country-et), [Fiji](#country-fj), [Gabon](#country-ga), [Georgia](#country-ge), [Ghana](#country-gh), [Grenada](#country-gd), [Guatemala](#country-gt), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Guyana](#country-gy), [Haiti](#country-ht), [Holy See (Vatican City)](#country-va), [Honduras](#country-hn), [Iceland](#country-is), [Iran](#country-ir), [Iraq](#country-iq), [Israel](#country-il), [Jamaica](#country-jm), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Laos](#country-la), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Liechtenstein](#country-li), [Lithuania](#country-lt), [Macao](#country-mo), [Madagascar](#country-mg), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Malta](#country-mt), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Mongolia](#country-mn), [Montenegro](#country-me), [Mozambique](#country-mz), [Myanmar](#country-mm), [Namibia](#country-na), [Nauru](#country-nr), [Nepal](#country-np), [Nicaragua](#country-ni), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [North Macedonia](#country-mk), [Norway](#country-no), [Pakistan](#country-pk), [Palau](#country-pw), [Palestine](#country-ps), [Panama](#country-pa), [Papua New Guinea](#country-pg), [Paraguay](#country-py), [Republic of the Congo](#country-cg), [Rwanda](#country-rw), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Sierra Leone](#country-sl), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Suriname](#country-sr), [Syria](#country-sy), [Tajikistan](#country-tj), [Tanzania](#country-tz), [The Gambia](#country-gm), [Timor-Leste](#country-tl), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Türkiye](#country-tr), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Uganda](#country-ug), [Ukraine](#country-ua), [Uruguay](#country-uy), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Venezuela](#country-ve), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
 
 [Back to totals](#term-totals)
 
@@ -215,15 +243,17 @@ Who decides where the child lives and who makes major decisions? Joint responsib
 
 When can a child stop qualifying? Numbers give the ordinary age or the specified scheme’s limit. Read the linked note for education, disability, earlier independence, orders and other exceptions. The end of current payments does not cancel arrears.
 
-**18 (6)** — [Australia](#country-au), [China (mainland)](#country-cn), [Kenya](#country-ke), [Malaysia](#country-my), [New Zealand](#country-nz), [Vietnam](#country-vn)
+**18 (32)** — [Australia](#country-au), [Belgium](#country-be), [Bulgaria](#country-bg), [China (mainland)](#country-cn), [Colombia](#country-co), [Croatia](#country-hr)∗, [Cyprus](#country-cy), [Denmark](#country-dk), [Estonia](#country-ee), [Finland](#country-fi), [Hong Kong](#country-hk), [Hungary](#country-hu), [India](#country-in)∗, [Ireland](#country-ie), [Kenya](#country-ke), [Lithuania](#country-lt), [Malaysia](#country-my), [Malta](#country-mt), [Morocco](#country-ma), [New Zealand](#country-nz), [Norway](#country-no), [Peru](#country-pe), [Portugal](#country-pt), [Romania](#country-ro), [Russia](#country-ru), [Slovenia](#country-si), [Sweden](#country-se), [Switzerland](#country-ch), [Taiwan](#country-tw), [Ukraine](#country-ua), [United States](#country-us)∗, [Vietnam](#country-vn)
 
-**18∗ (2)** — [India](#country-in), [United States](#country-us)
+**Independence (12)** — [Austria](#country-at), [Czechia](#country-cz), [France](#country-fr), [Germany](#country-de), [Indonesia](#country-id)∗, [Italy](#country-it), [Japan](#country-jp), [Latvia](#country-lv), [Poland](#country-pl), [Slovakia](#country-sk), [South Africa](#country-za), [Spain](#country-es)
 
-**21 (2)** — [Argentina](#country-ar), [Singapore](#country-sg)
+**Varies (5)** — [Egypt](#country-eg)‡, [Oman](#country-om), [Qatar](#country-qa), [Saudi Arabia](#country-sa), [United Arab Emirates](#country-ae)
 
-**Independence (2)** — [Japan](#country-jp), [South Africa](#country-za)
+**21 (4)** — [Argentina](#country-ar), [Chile](#country-cl), [Netherlands](#country-nl), [Singapore](#country-sg)
 
-**16∗ (1)** — [United Kingdom](#country-gb)
+**Education (2)** — [Mexico](#country-mx)‡, [Philippines](#country-ph)
+
+**16 (1)** — [United Kingdom](#country-gb)∗
 
 **18 or 19 (1)** — [Canada](#country-ca)
 
@@ -233,27 +263,23 @@ When can a child stop qualifying? Numbers give the ordinary age or the specified
 
 **Court review (1)** — [Brazil](#country-br)
 
-**Education (1)** — [Philippines](#country-ph)
-
-**Independence∗ (1)** — [Indonesia](#country-id)
-
-**Unresolved (183)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Angola](#country-ao), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Austria](#country-at), [Azerbaijan](#country-az), [Bahamas](#country-bs), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belgium](#country-be), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bolivia](#country-bo), [Bosnia and Herzegovina](#country-ba), [Botswana](#country-bw), [Brunei](#country-bn), [Bulgaria](#country-bg), [Burkina Faso](#country-bf), [Burundi](#country-bi), [Cabo Verde](#country-cv), [Cambodia](#country-kh), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Chile](#country-cl), [Colombia](#country-co), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Croatia](#country-hr), [Cuba](#country-cu), [Cyprus](#country-cy), [Czechia](#country-cz), [Denmark](#country-dk), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [DR Congo](#country-cd), [Ecuador](#country-ec), [Egypt](#country-eg), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Estonia](#country-ee), [Eswatini](#country-sz), [Ethiopia](#country-et), [Fiji](#country-fj), [Finland](#country-fi), [France](#country-fr), [Gabon](#country-ga), [Georgia](#country-ge), [Germany](#country-de), [Ghana](#country-gh), [Greece](#country-gr), [Grenada](#country-gd), [Guatemala](#country-gt), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Guyana](#country-gy), [Haiti](#country-ht), [Holy See (Vatican City)](#country-va), [Honduras](#country-hn), [Hong Kong](#country-hk), [Hungary](#country-hu), [Iceland](#country-is), [Iran](#country-ir), [Iraq](#country-iq), [Ireland](#country-ie), [Israel](#country-il), [Italy](#country-it), [Jamaica](#country-jm), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Laos](#country-la), [Latvia](#country-lv), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Liechtenstein](#country-li), [Lithuania](#country-lt), [Luxembourg](#country-lu), [Macao](#country-mo), [Madagascar](#country-mg), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Malta](#country-mt), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Mexico](#country-mx), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Mongolia](#country-mn), [Montenegro](#country-me), [Morocco](#country-ma), [Mozambique](#country-mz), [Myanmar](#country-mm), [Namibia](#country-na), [Nauru](#country-nr), [Nepal](#country-np), [Netherlands](#country-nl), [Nicaragua](#country-ni), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [North Macedonia](#country-mk), [Norway](#country-no), [Oman](#country-om), [Pakistan](#country-pk), [Palau](#country-pw), [Palestine](#country-ps), [Panama](#country-pa), [Papua New Guinea](#country-pg), [Paraguay](#country-py), [Peru](#country-pe), [Poland](#country-pl), [Portugal](#country-pt), [Qatar](#country-qa), [Republic of the Congo](#country-cg), [Romania](#country-ro), [Russia](#country-ru), [Rwanda](#country-rw), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Saudi Arabia](#country-sa), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Sierra Leone](#country-sl), [Slovakia](#country-sk), [Slovenia](#country-si), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Spain](#country-es), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Suriname](#country-sr), [Sweden](#country-se), [Switzerland](#country-ch), [Syria](#country-sy), [Taiwan](#country-tw), [Tajikistan](#country-tj), [Tanzania](#country-tz), [The Gambia](#country-gm), [Timor-Leste](#country-tl), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Türkiye](#country-tr), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Uganda](#country-ug), [Ukraine](#country-ua), [United Arab Emirates](#country-ae), [Uruguay](#country-uy), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Venezuela](#country-ve), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
+**Unresolved (142)** — [Afghanistan](#country-af), [Albania](#country-al), [Algeria](#country-dz), [Andorra](#country-ad), [Angola](#country-ao), [Antigua and Barbuda](#country-ag), [Armenia](#country-am), [Azerbaijan](#country-az), [Bahamas](#country-bs), [Bahrain](#country-bh), [Bangladesh](#country-bd), [Barbados](#country-bb), [Belarus](#country-by), [Belize](#country-bz), [Benin](#country-bj), [Bhutan](#country-bt), [Bolivia](#country-bo), [Bosnia and Herzegovina](#country-ba), [Botswana](#country-bw), [Brunei](#country-bn), [Burkina Faso](#country-bf), [Burundi](#country-bi), [Cabo Verde](#country-cv), [Cambodia](#country-kh), [Cameroon](#country-cm), [Central African Republic](#country-cf), [Chad](#country-td), [Comoros](#country-km), [Cook Islands](#country-ck), [Costa Rica](#country-cr), [Côte d’Ivoire](#country-ci), [Cuba](#country-cu), [Djibouti](#country-dj), [Dominica](#country-dm), [Dominican Republic](#country-do), [DR Congo](#country-cd), [Ecuador](#country-ec), [El Salvador](#country-sv), [Equatorial Guinea](#country-gq), [Eritrea](#country-er), [Eswatini](#country-sz), [Ethiopia](#country-et), [Fiji](#country-fj), [Gabon](#country-ga), [Georgia](#country-ge), [Ghana](#country-gh), [Greece](#country-gr), [Grenada](#country-gd), [Guatemala](#country-gt), [Guinea](#country-gn), [Guinea-Bissau](#country-gw), [Guyana](#country-gy), [Haiti](#country-ht), [Holy See (Vatican City)](#country-va), [Honduras](#country-hn), [Iceland](#country-is), [Iran](#country-ir), [Iraq](#country-iq), [Israel](#country-il), [Jamaica](#country-jm), [Jordan](#country-jo), [Kazakhstan](#country-kz), [Kiribati](#country-ki), [Kosovo](#country-xk), [Kuwait](#country-kw), [Kyrgyzstan](#country-kg), [Laos](#country-la), [Lebanon](#country-lb), [Lesotho](#country-ls), [Liberia](#country-lr), [Libya](#country-ly), [Liechtenstein](#country-li), [Luxembourg](#country-lu), [Macao](#country-mo), [Madagascar](#country-mg), [Malawi](#country-mw), [Maldives](#country-mv), [Mali](#country-ml), [Marshall Islands](#country-mh), [Mauritania](#country-mr), [Mauritius](#country-mu), [Micronesia (Federated States)](#country-fm), [Moldova](#country-md), [Monaco](#country-mc), [Mongolia](#country-mn), [Montenegro](#country-me), [Mozambique](#country-mz), [Myanmar](#country-mm), [Namibia](#country-na), [Nauru](#country-nr), [Nepal](#country-np), [Nicaragua](#country-ni), [Niger](#country-ne), [Nigeria](#country-ng), [Niue](#country-nu), [North Korea](#country-kp), [North Macedonia](#country-mk), [Pakistan](#country-pk), [Palau](#country-pw), [Palestine](#country-ps), [Panama](#country-pa), [Papua New Guinea](#country-pg), [Paraguay](#country-py), [Republic of the Congo](#country-cg), [Rwanda](#country-rw), [Saint Kitts and Nevis](#country-kn), [Saint Lucia](#country-lc), [Saint Vincent and the Grenadines](#country-vc), [Samoa](#country-ws), [San Marino](#country-sm), [São Tomé and Príncipe](#country-st), [Senegal](#country-sn), [Serbia](#country-rs), [Seychelles](#country-sc), [Sierra Leone](#country-sl), [Solomon Islands](#country-sb), [Somalia](#country-so), [South Sudan](#country-ss), [Sri Lanka](#country-lk), [Sudan](#country-sd), [Suriname](#country-sr), [Syria](#country-sy), [Tajikistan](#country-tj), [Tanzania](#country-tz), [The Gambia](#country-gm), [Timor-Leste](#country-tl), [Togo](#country-tg), [Tonga](#country-to), [Trinidad and Tobago](#country-tt), [Tunisia](#country-tn), [Türkiye](#country-tr), [Turkmenistan](#country-tm), [Tuvalu](#country-tv), [Uganda](#country-ug), [Uruguay](#country-uy), [Uzbekistan](#country-uz), [Vanuatu](#country-vu), [Venezuela](#country-ve), [Western Sahara](#country-eh), [Yemen](#country-ye), [Zambia](#country-zm), [Zimbabwe](#country-zw)
 
 [Back to totals](#term-totals)
 
 ## Africa
 
-### Covered comparisons in Africa (1)
+### Covered comparisons in Africa (2)
 
-| Term | [Kenya](#country-ke) |
-| --- | :---: |
-| [Age (F / M)](#term-1) | 18 |
-| [Wives](#term-2) | Plural |
-| [Husbands](#term-3) | 1 |
-| [Divorce](#term-4) | Grounds |
-| [Assets](#term-5) | Contributions |
-| [Parenting](#term-6) | Best interests |
-| [Support](#term-7) | 18 |
+| Term | [Kenya](#country-ke) | [South Africa](#country-za) |
+| --- | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18∗ |
+| [Wives](#term-2) | Plural | Plural |
+| [Husbands](#term-3) | 1 | 1∗ |
+| [Divorce](#term-4) | Grounds | Breakdown |
+| [Assets](#term-5) | Contributions | Depends on regime |
+| [Parenting](#term-6) | Best interests | Best interests |
+| [Support](#term-7) | 18 | Independence |
 
 <a id="country-ke"></a>
 
@@ -265,11 +291,23 @@ Civil, Christian and Hindu marriage are monogamous. Customary and Islamic marria
 
 Civil marriage grounds include cruelty and irretrievable breakdown. The Matrimonial Property Act apportions ownership by contribution and treats polygamous marriages separately. Courts assess the child’s interests and the statutory custody factors. Education, disability or other special circumstances may justify an application for support beyond 18.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [kenyalaw.org](<https://kenyalaw.org/akn/ke/act/2014/4/eng%402022-12-31/publication#page=11>) · [new.kenyalaw.org](<https://new.kenyalaw.org/akn/ke/act/2014/4/eng%402014-05-09/source#page=9>) · [kenyalaw.org 2](<https://kenyalaw.org/akn/ke/act/2014/4/eng%402022-12-31/publication#page=28>) · [kenyalaw.org 3](<https://kenyalaw.org/akn/ke/act/2013/49>) · [kenyalaw.org 4](<https://kenyalaw.org/akn/ke/act/2022/29/eng%402022-12-31>) · [kenyalaw.org 5](<https://kenyalaw.org/akn/ke/act/2022/29>)
+[Spouse survey](#spouse-survey) · [kenyalaw.org](<https://kenyalaw.org/akn/ke/act/2014/4/eng%402022-12-31/publication#page=11>) · [new.kenyalaw.org](<https://new.kenyalaw.org/akn/ke/act/2014/4/eng%402014-05-09/source#page=9>) · [kenyalaw.org 2](<https://kenyalaw.org/akn/ke/act/2014/4/eng%402022-12-31/publication#page=28>) · [kenyalaw.org 3](<https://kenyalaw.org/akn/ke/act/2013/49>) · [kenyalaw.org 4](<https://kenyalaw.org/akn/ke/act/2022/29/eng%402022-12-31>) · [kenyalaw.org 5](<https://kenyalaw.org/akn/ke/act/2022/29>) · [kenyalaw.org 6](<https://kenyalaw.org/akn/ke/act/2014/4/eng%402022-12-31>)
+
+<a id="country-za"></a>
+
+#### South Africa
+
+**Age (F / M)** 18∗ · **Wives** Plural · **Husbands** 1∗ · **Divorce** Breakdown · **Assets** Depends on regime · **Parenting** Best interests · **Support** Independence
+
+The age and plurality entries cover new customary marriages. The ordinary age is 18. A further customary marriage may require the existing wife’s consent under the applicable custom and a court-approved property arrangement. Civil marriages have different rules.
+
+A court can grant divorce for irretrievable breakdown. Identify community of property, exclusion of community and accrual terms before calculating a share. Parenting rights, residence and contact are assessed in the child’s interests. Support can continue after 18 until the child can support themselves.
+
+[justice.gov.za](<https://www.justice.gov.za/services/getting-married-cusmar-law.html>) · [justice.gov.za 2](<https://www.justice.gov.za/legislation/acts/1979-070.pdf#page=2>) · [justice.gov.za 3](<https://www.justice.gov.za/salrc/projects/0100E/Report-prj100E-MatrimonialPropertyLawReview-20261109.pdf#page=136>) · [justice.gov.za 4](<https://www.justice.gov.za/fmadv/OFA_English-2024.pdf#page=2>) · [justice.gov.za 5](<https://justice.gov.za/vg/mnt-faq.html>) · [justice.gov.za 6](<https://justice.gov.za/services/getting-married-cusmar-law.html>)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
-### Partial comparisons in Africa (54)
+### Partial comparisons in Africa (53)
 
 | Term | [Algeria](#country-dz) | [Angola](#country-ao) | [Benin](#country-bj) | [Botswana](#country-bw) | [Burkina Faso](#country-bf) |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -296,10 +334,10 @@ Civil marriage grounds include cruelty and irretrievable breakdown. The Matrimon
 | [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
 | [Wives](#term-2) | Plural ‡ | 1 ‡ | Plural ‡ | 1 ‡ | 4∗ ‡ |
 | [Husbands](#term-3) | ? | 1 ‡ | ? | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | ? | ? | ? | Grounds ‡ | ? |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Divorce](#term-4) | ? | ? | ? | Grounds ‡ | Court∗ ‡ |
+| [Assets](#term-5) | ? | ? | ? | ? | Separate property ‡ |
+| [Parenting](#term-6) | ? | ? | ? | ? | Age preference ‡ |
+| [Support](#term-7) | ? | ? | ? | ? | Varies ‡ |
 
 | Term | [Equatorial Guinea](#country-gq) | [Eritrea](#country-er) | [Eswatini](#country-sz) | [Ethiopia](#country-et) | [Gabon](#country-ga) |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -324,8 +362,8 @@ Civil marriage grounds include cruelty and irretrievable breakdown. The Matrimon
 | Term | [Libya](#country-ly) | [Madagascar](#country-mg) | [Malawi](#country-mw) | [Mali](#country-ml) | [Mauritania](#country-mr) |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | [Age (F / M)](#term-1) | Varies ‡ | 18 ‡ | 18 ‡ | 16 / 18 ‡ | 18 ‡ |
-| [Wives](#term-2) | Plural ‡ | 1 ‡ | Varies ‡ | Plural ‡ | Plural ‡ |
-| [Husbands](#term-3) | ? | 1 ‡ | ? | ? | ? |
+| [Wives](#term-2) | Plural ‡ | 1 ‡ | Varies ‡ | 4∗ | Plural ‡ |
+| [Husbands](#term-3) | ? | 1 ‡ | ? | 1 ‡ | ? |
 | [Divorce](#term-4) | ? | Grounds ‡ | ? | Agreement ‡ | ? |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
@@ -336,10 +374,10 @@ Civil marriage grounds include cruelty and irretrievable breakdown. The Matrimon
 | [Age (F / M)](#term-1) | 18 ‡ | 18 | 18 ‡ | Varies ‡ | 15 / 18 ‡ |
 | [Wives](#term-2) | 1 ‡ | Plural ‡ | 1 ‡ | Varies ‡ | Plural ‡ |
 | [Husbands](#term-3) | 1 ‡ | ? | 1 ‡ | ? | ? |
-| [Divorce](#term-4) | ? | ? | Grounds ‡ | Grounds ‡ | ? |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Divorce](#term-4) | ? | Court | Grounds ‡ | Grounds ‡ | ? |
+| [Assets](#term-5) | ? | Separate property | ? | ? | ? |
+| [Parenting](#term-6) | ? | Priority order | ? | ? | ? |
+| [Support](#term-7) | ? | 18 | ? | ? | ? |
 
 | Term | [Nigeria](#country-ng) | [Republic of the Congo](#country-cg) | [Rwanda](#country-rw) | [São Tomé and Príncipe](#country-st) | [Senegal](#country-sn) |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -351,35 +389,35 @@ Civil marriage grounds include cruelty and irretrievable breakdown. The Matrimon
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
-| Term | [Seychelles](#country-sc) | [Sierra Leone](#country-sl) | [Somalia](#country-so) | [South Africa](#country-za) | [South Sudan](#country-ss) |
+| Term | [Seychelles](#country-sc) | [Sierra Leone](#country-sl) | [Somalia](#country-so) | [South Sudan](#country-ss) | [Sudan](#country-sd) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 | 18 ‡ | 18 ‡ | 18 ‡ | ? |
-| [Wives](#term-2) | 1 ‡ | Varies ‡ | Plural ‡ | Plural | Plural ‡ |
-| [Husbands](#term-3) | 1 ‡ | ? | ? | 1 ‡ | ? |
-| [Divorce](#term-4) | ? | Grounds ‡ | ? | Breakdown | ? |
-| [Assets](#term-5) | ? | ? | ? | Depends on regime | ? |
-| [Parenting](#term-6) | ? | ? | ? | Best interests | ? |
-| [Support](#term-7) | ? | ? | ? | Independence | ? |
-
-| Term | [Sudan](#country-sd) | [Tanzania](#country-tz) | [The Gambia](#country-gm) | [Togo](#country-tg) | [Tunisia](#country-tn) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | Varies ‡ | 15 / 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
-| [Wives](#term-2) | Plural ‡ | Plural ‡ | Plural ‡ | Plural ‡ | 1 ‡ |
-| [Husbands](#term-3) | ? | ? | ? | ? | 1 ‡ |
+| [Age (F / M)](#term-1) | 18 | 18 ‡ | 18 ‡ | ? | Varies ‡ |
+| [Wives](#term-2) | 1 ‡ | Varies ‡ | Plural ‡ | Plural ‡ | Plural ‡ |
+| [Husbands](#term-3) | 1 ‡ | ? | ? | ? | ? |
 | [Divorce](#term-4) | ? | Grounds ‡ | ? | ? | ? |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
-| Term | [Uganda](#country-ug) | [Western Sahara](#country-eh) | [Zambia](#country-zm) | [Zimbabwe](#country-zw) |
-| --- | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | ? | 18 ‡ | 18 ‡ |
-| [Wives](#term-2) | Varies ‡ | ? | Varies ‡ | Varies ‡ |
-| [Husbands](#term-3) | ? | ? | ? | ? |
-| [Divorce](#term-4) | Grounds ‡ | ? | Grounds ‡ | Grounds ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? |
+| Term | [Tanzania](#country-tz) | [The Gambia](#country-gm) | [Togo](#country-tg) | [Tunisia](#country-tn) | [Uganda](#country-ug) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | Plural ‡ | Plural ‡ | Plural ‡ | 1 ‡ | Varies ‡ |
+| [Husbands](#term-3) | ? | ? | ? | 1 ‡ | ? |
+| [Divorce](#term-4) | Grounds ‡ | ? | ? | ? | Grounds ‡ |
+| [Assets](#term-5) | ? | ? | ? | ? | ? |
+| [Parenting](#term-6) | ? | ? | ? | ? | ? |
+| [Support](#term-7) | ? | ? | ? | ? | ? |
+
+| Term | [Western Sahara](#country-eh) | [Zambia](#country-zm) | [Zimbabwe](#country-zw) |
+| --- | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | ? | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | ? | Varies ‡ | Varies ‡ |
+| [Husbands](#term-3) | ? | ? | ? |
+| [Divorce](#term-4) | ? | Grounds ‡ | Grounds ‡ |
+| [Assets](#term-5) | ? | ? | ? |
+| [Parenting](#term-6) | ? | ? | ? |
+| [Support](#term-7) | ? | ? | ? |
 
 <a id="country-dz"></a>
 
@@ -415,6 +453,8 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Available ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
 <a id="country-bf"></a>
@@ -423,7 +463,7 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 18 · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-The revised code sets 18 for both sexes. A judge may grant an exception from 16. Older tables still show different ages.
+The revised code sets 18 for both sexes. A judge may grant an exception from 16. Older tables still show different ages. The numerical cap remains open.
 
 [sig.gov.bf](<https://www.sig.gov.bf/fileadmin/user_upload/MPSR2_AN3.pdf#page=25>) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
@@ -453,7 +493,7 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 15 / 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-The index distinguishes women and men. Another survey lists 21 without parental consent. Check current civil registration law.
+The index distinguishes women and men. Another survey lists 21 without parental consent. Check current civil registration law. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
@@ -472,6 +512,8 @@ The child-marriage index reports an exception without a stated age floor. Its co
 #### Chad
 
 **Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+
+The comparative survey reports a route to a further marriage. The exact cap, eligibility and permission requirements still need confirmation.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -515,11 +557,13 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 #### Egypt
 
-**Age (F / M)** 18 ‡ · **Wives** 4∗ ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 4∗ ‡ · **Husbands** 1 ‡ · **Divorce** Court∗ ‡ · **Assets** Separate property ‡ · **Parenting** Age preference ‡ · **Support** Varies ‡
 
 The age refers to registration. The Muslim route permits additional wives with notification rules. Other personal laws differ.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Egypt-Overview-Table-2022-1.pdf#page=23>)
+The Muslim-law review describes a court-ordered khulʿ divorce at the wife’s request and distinguishes spousal financial rights from asset sharing. Custody priority generally starts with the mother to 15. Child maintenance depends on resources. A son may qualify beyond 15 if unable to earn and a daughter until marriage or sufficient earnings. Review the applicable personal law and later amendments.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Egypt-Overview-Table-2022-1.pdf#page=23>) · [musawah.org 2](<https://www.musawah.org/wp-content/uploads/2019/03/Egypt-Overview-Table-2022-1.pdf#page=30>) · [musawah.org 3](<https://www.musawah.org/wp-content/uploads/2019/03/Egypt-Overview-Table-2022-1.pdf#page=41>) · [musawah.org 4](<https://www.musawah.org/wp-content/uploads/2019/03/Egypt-Overview-Table-2022-1.pdf#page=44>) · [campaignforjustice.musawah.org](<https://campaignforjustice.musawah.org/wp-content/uploads/2023/05/Egypt-Overview-Table-2022-1-1.pdf#page=42>)
 
 <a id="country-gq"></a>
 
@@ -567,7 +611,7 @@ Check the relevant regional or religious law. National and customary description
 
 **Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-The legal treatment of women in plural unions is disputed in the secondary sources. No figure is assigned for husbands.
+The legal treatment of women in plural unions is disputed in the secondary sources. No figure is assigned for husbands. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Plural marriage](#plural-marriage) · [Divorce survey](#divorce-survey)
 
@@ -576,6 +620,8 @@ The legal treatment of women in plural unions is disputed in the secondary sourc
 #### Ghana
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
 
 [Age index](#age-index) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
@@ -615,6 +661,8 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
 <a id="country-ly"></a>
@@ -623,7 +671,7 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** Varies ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-Regional differences and judicial permissions require separate checks.
+Regional differences and judicial permissions require separate checks. The numerical cap remains open.
 
 [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -643,17 +691,19 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age index](#age-index) · [Spouse survey](#spouse-survey)
 
 <a id="country-ml"></a>
 
 #### Mali
 
-**Age (F / M)** 16 / 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 16 / 18 ‡ · **Wives** 4∗ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-Both age surveys list a possible exception at 15. Check the required consent or order.
+The family code distinguishes a monogamous option from polygyny. A fifth simultaneous marriage is prohibited.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey) · [sgg-mali.ml](<https://www.sgg-mali.ml/codes/mali-code-2011-personnes-famille-2.pdf#page=57>)
 
 <a id="country-mr"></a>
 
@@ -677,11 +727,13 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 #### Morocco
 
-**Age (F / M)** 18 · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Court · **Assets** Separate property · **Parenting** Priority order · **Support** 18
 
 Court authorization requires exceptional objective reasons and sufficient means. A contractual bar can prevent polygyny. Judges can authorize underage marriage.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Morocco-Overview-Table-2022.pdf#page=21>) · [musawah.org 2](<https://www.musawah.org/wp-content/uploads/2019/03/Morocco-Overview-Table.pdf#page=4>)
+The court can grant divorce for persistent discord after reconciliation fails. Each spouse has a separate estate. An agreement or evidence of work and contributions may support a claim. Custody priority starts with the mother, then the father, then the maternal grandmother. Art. 198 extends support for study to 25, with separate protections for daughters lacking resources or spousal support and children unable to earn because of disability.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Morocco-Overview-Table-2022.pdf#page=21>) · [musawah.org 2](<https://www.musawah.org/wp-content/uploads/2019/03/Morocco-Overview-Table.pdf#page=4>) · [adala.justice.gov.ma](<https://adala.justice.gov.ma/api/uploads/2024/12/12/DAHIR%20N%C2%B0%201-04-22%20PORTANT%20PROMULGATION%20DE%20LA%20LOI.PDF-1734012188728.pdf#page=40>) · [adala.justice.gov.ma 2](<https://adala.justice.gov.ma/api/uploads/2024/12/12/DAHIR%20N%C2%B0%201-04-22%20PORTANT%20PROMULGATION%20DE%20LA%20LOI.PDF-1734012188728.pdf#page=25>) · [adala.justice.gov.ma 3](<https://adala.justice.gov.ma/api/uploads/2024/12/12/DAHIR%20N%C2%B0%201-04-22%20PORTANT%20PROMULGATION%20DE%20LA%20LOI.PDF-1734012188728.pdf#page=58>) · [adala.justice.gov.ma 4](<https://adala.justice.gov.ma/api/uploads/2024/12/12/DAHIR%20N%C2%B0%201-04-22%20PORTANT%20PROMULGATION%20DE%20LA%20LOI.PDF-1734012188728.pdf#page=65>)
 
 <a id="country-mz"></a>
 
@@ -773,6 +825,8 @@ The civil registration service gives 18 for both sexes.
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
 <a id="country-so"></a>
@@ -785,25 +839,13 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
-<a id="country-za"></a>
-
-#### South Africa
-
-**Age (F / M)** 18 ‡ · **Wives** Plural · **Husbands** 1 ‡ · **Divorce** Breakdown · **Assets** Depends on regime · **Parenting** Best interests · **Support** Independence
-
-Civil and customary marriage have different requirements. Further customary marriages engage property and applicable customary-consent rules. Check the route before using any age exception.
-
-A court can grant divorce for irretrievable breakdown. Identify community of property, exclusion of community and accrual terms before calculating a share. Parenting rights, residence and contact are assessed in the child’s interests. Support can continue after 18 until the child can support themselves.
-
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [justice.gov.za](<https://www.justice.gov.za/services/getting-married-cusmar-law.html>) · [justice.gov.za 2](<https://www.justice.gov.za/legislation/acts/1979-070.pdf#page=2>) · [justice.gov.za 3](<https://www.justice.gov.za/salrc/projects/0100E/Report-prj100E-MatrimonialPropertyLawReview-20261109.pdf#page=136>) · [justice.gov.za 4](<https://www.justice.gov.za/fmadv/OFA_English-2024.pdf#page=2>) · [justice.gov.za 5](<https://justice.gov.za/vg/mnt-faq.html>)
-
 <a id="country-ss"></a>
 
 #### South Sudan
 
 **Age (F / M)** ? · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-The two age surveys disagree about the existence of a general minimum.
+The two age surveys disagree about the existence of a general minimum. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -813,7 +855,7 @@ The two age surveys disagree about the existence of a general minimum.
 
 **Age (F / M)** Varies ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-The cited materials distinguish religious regimes and exceptions. A single figure would be misleading.
+The cited materials distinguish religious regimes and exceptions. A single figure would be misleading. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -821,11 +863,11 @@ The cited materials distinguish religious regimes and exceptions. A single figur
 
 #### Tanzania
 
-**Age (F / M)** 15 / 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-These are the older statutory figures in the surveys. Constitutional judgments make reliance on the lower age especially risky.
+For mainland Tanzania, the judiciary confirms that the Gyumi ruling bars marriage below 18 despite conflicting printed provisions. Check Zanzibar separately.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey) · [oag.go.tz](<https://www.oag.go.tz/uploads/documents/en-1772715599-THE%20LAW%20OF%20MARRIAGE%20ACT.pdf%201.pdf#page=12>) · [media.tanzlii.org](<https://media.tanzlii.org/media/judgment/262749/source_file/attorney-general-vs-rebeca-z-gyumi-2019-tzca-348-23-october-2019.pdf#page=1>) · [emaktaba.judiciary.go.tz](<https://emaktaba.judiciary.go.tz/judgements/cmx761b06000d851dr8ggoi8t>) · [media.tanzlii.org 2](<https://media.tanzlii.org/media/generic_document/379338/source_file/bc5dbf5bf8bf5625/Attorney_General_vs_Rebeca_Z._Gyumi_Civil_Appeal_204_of_2017_2019_TZCA_348_23_October_2019_Case_summary_EN.pdf#page=1>)
 
 <a id="country-gm"></a>
 
@@ -843,7 +885,7 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-Both age surveys list a possible exception at 16. Check the required consent or order.
+Both age surveys list a possible exception at 16. Check the required consent or order. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -863,6 +905,8 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
 <a id="country-eh"></a>
@@ -879,6 +923,8 @@ Identify the governing authority, place of registration and personal law first. 
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
 <a id="country-zw"></a>
@@ -887,33 +933,45 @@ Identify the governing authority, place of registration and personal law first. 
 
 **Age (F / M)** 18 ‡ · **Wives** Varies ‡ · **Husbands** ? · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
+The spouse survey reports different rules for civil and customary or religious marriage. Verify the route and the legal effect of a further union.
+
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
 ## Asia
 
-### Covered comparisons in Asia (9)
+### Covered comparisons in Asia (12)
 
-| Term | [China (mainland)](#country-cn) | [Indonesia](#country-id) | [Japan](#country-jp) | [Malaysia](#country-my) | [Philippines](#country-ph) |
+| Term | [China (mainland)](#country-cn) | [Hong Kong](#country-hk) | [Indonesia](#country-id) | [Japan](#country-jp) | [Malaysia](#country-my) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 20 / 22 | 19 | 18 | 18 civil | 18 |
-| [Wives](#term-2) | 1 | 4∗ | 1 | 4∗ | 4∗ |
+| [Age (F / M)](#term-1) | 20 / 22 | 16 | 19 | 18 | 18 civil |
+| [Wives](#term-2) | 1 | 1 | 4∗ | 1 | 4∗ |
 | [Husbands](#term-3) | 1 | 1 | 1 | 1 | 1 |
-| [Divorce](#term-4) | Agreement | Court | Agreement | Court∗ | Restricted |
-| [Assets](#term-5) | Joint pool | Joint pool∗ | Contributions | Fair division∗ | Joint pool∗ |
-| [Parenting](#term-6) | Age preference | Age preference∗ | Joint or sole | Age preference∗ | Age preference∗ |
-| [Support](#term-7) | 18 | Independence∗ | Independence | 18 | Education |
+| [Divorce](#term-4) | Agreement | Breakdown | Court | Agreement | Court∗ |
+| [Assets](#term-5) | Joint pool | Fair division | Joint pool∗ | Contributions | Fair division∗ |
+| [Parenting](#term-6) | Age preference | Best interests | Age preference∗ | Joint or sole | Age preference∗ |
+| [Support](#term-7) | 18 | 18 | Independence∗ | Independence | 18 |
 
-| Term | [Singapore](#country-sg) | [South Korea](#country-kr) | [Thailand](#country-th) | [Vietnam](#country-vn) |
-| --- | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 | 18 | 18 | 18 / 20 |
-| [Wives](#term-2) | 4∗ | 1 | 1 civil | 1 |
-| [Husbands](#term-3) | 1 | 1 | 1 civil | 1 |
-| [Divorce](#term-4) | Breakdown | Agreement | Agreement | Court |
-| [Assets](#term-5) | Fair division | Contributions | Joint pool | Joint pool |
-| [Parenting](#term-6) | Separate roles | Agreement or court | Agreement or court | Age preference |
-| [Support](#term-7) | 21 | 19 | 20 | 18 |
+| Term | [Philippines](#country-ph) | [Qatar](#country-qa) | [Singapore](#country-sg) | [South Korea](#country-kr) | [Taiwan](#country-tw) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 16 / 18 | 18 | 18 | 18 |
+| [Wives](#term-2) | 4∗ | 4∗ | 4∗ | 1 | 1 |
+| [Husbands](#term-3) | 1 | 1∗ | 1 | 1 | 1 |
+| [Divorce](#term-4) | Restricted | Several routes | Breakdown | Agreement | Agreement |
+| [Assets](#term-5) | Joint pool∗ | Title and claims | Fair division | Contributions | Gains |
+| [Parenting](#term-6) | Age preference∗ | Priority order | Separate roles | Agreement or court | Joint or sole |
+| [Support](#term-7) | Education | Varies | 21 | 19 | 18 |
+
+| Term | [Thailand](#country-th) | [Vietnam](#country-vn) |
+| --- | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 / 20 |
+| [Wives](#term-2) | 1 civil | 1 |
+| [Husbands](#term-3) | 1 civil | 1 |
+| [Divorce](#term-4) | Agreement | Court |
+| [Assets](#term-5) | Joint pool | Joint pool |
+| [Parenting](#term-6) | Agreement or court | Age preference |
+| [Support](#term-7) | 20 | 18 |
 
 <a id="country-cn"></a>
 
@@ -927,6 +985,18 @@ Registration by agreement and court divorce are distinct. If division talks fail
 
 [stats.gov.cn](<https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html>) · [urumqi.gov.cn](<https://www.urumqi.gov.cn/wlmqs/c119165/202209/7e762bd5d0e241909fbc49e08f33afdd/files/20230208123317914.pdf#page=186>) · [court.gov.cn](<https://www.court.gov.cn/zixun/xiangqing/282071.html>)
 
+<a id="country-hk"></a>
+
+#### Hong Kong
+
+**Age (F / M)** 16 · **Wives** 1 · **Husbands** 1 · **Divorce** Breakdown · **Assets** Fair division · **Parenting** Best interests · **Support** 18
+
+The Marriage Ordinance requires monogamy. Consent is generally required below 21. Historical unions need separate review.
+
+A court requires irretrievable breakdown. Equal sharing is a reference point subject to reasons for departure, including needs. Welfare governs custody. A maintenance order can extend for study, training or special circumstances such as disability.
+
+[immd.gov.hk](<https://www.immd.gov.hk/eng/marriage/Registration_of_a_Marriage.html>) · [legco.gov.hk](<https://www.legco.gov.hk/yr2025/english/counmtg/hansard/cm20250212-translate-e.pdf#page=186>) · [judiciary.hk](<https://www.judiciary.hk/doc/en/court_services_facilities/divorce_202106.pdf#page=17>) · [clic.org.hk](<https://clic.org.hk/en/topics/familyMatrimonialAndCohabitation/divorce/financialMatters/guidelines_on_division_of_matrimonial_finance>) · [clic.org.hk 2](<https://clic.org.hk/en/topics/familyMatrimonialAndCohabitation/all>) · [clic.org.hk 3](<https://clic.org.hk/en/topics/familyMatrimonialAndCohabitation/divorce/childrenMatters/maintenance>)
+
 <a id="country-id"></a>
 
 #### Indonesia
@@ -935,9 +1005,9 @@ Registration by agreement and court divorce are distinct. If division talks fail
 
 Under 21 generally requires parental permission. Below 19 a court dispensation requires very urgent reasons and evidence. The Marriage Act starts from monogamy. Under the Islamic Law Compilation (KHI), a husband needs Religious Court permission, a statutory ground, financial ability and fair treatment. Existing wives’ consent is ordinarily required, with statutory exceptions.
 
-A court must try reconciliation and find sufficient grounds. Acquisitions during marriage generally form the joint pool. Premarital assets, gifts and inheritances ordinarily stay separate. Article 37 sends division to the applicable law. KHI art. 97 starts at half each unless agreed otherwise. Under art. 105 the mother ordinarily cares for a child under 12, and an older child may choose. Welfare can change the outcome. Both parents remain responsible. Marriage Act art. 45 continues support until marriage or independence. KHI art. 156 uses 21 as the usual self-care benchmark for the father’s support duty, subject to his means.
+A court must try reconciliation and find sufficient grounds. Acquisitions during marriage generally form the joint pool. Premarital assets, gifts and inheritances ordinarily stay separate. Article 37 leaves the division to the law governing the couple. KHI art. 97 starts at half each unless agreed otherwise. Under art. 105 the mother ordinarily cares for a child under 12, and an older child may choose. Welfare can change the outcome. Both parents remain responsible. Marriage Act art. 45 continues support until marriage or independence. KHI art. 156 uses 21 as the usual self-care benchmark for the father’s support duty, subject to his means.
 
-[peraturan.go.id](<https://www.peraturan.go.id/files/uu0011974.pdf#page=14>) · [setkab.go.id](<https://setkab.go.id/uu-sudah-diteken-presiden-usia-minimal-perkawinan-kini-19-tahun-untuk-pria-dan-wanita/>) · [pa-watampone.go.id](<https://pa-watampone.go.id/images/hasilriset/risetskripsiasnidar.pdf#page=30>) · [berkas.dpr.go.id](<https://berkas.dpr.go.id/jdih/document/uu/742.pdf#page=15>) · [berkas.dpr.go.id 2](<https://berkas.dpr.go.id/jdih/document/uu/742.pdf#page=17>) · [jdih.mahkamahagung.go.id](<https://jdih.mahkamahagung.go.id/download-file-satker/putusan-pengadilan-agama-probolinggo-nomor-124pdtg2024paprob#page=88>) · [jdih.mahkamahagung.go.id 2](<https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/kaidah-hukum-aspek-kepentingan-terbaik-anak-dalam-sengketa-01i>) · [jdih.mahkamahagung.go.id 3](<https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2024/2024PA3533128-Pdt.G-2024-PA.Prob.pdf#page=15>) · [jdih.mahkamahagung.go.id 4](<https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2024/2024PA3533560-Pdt.G-2024-PA.Prob.pdf#page=53>)
+[peraturan.go.id](<https://www.peraturan.go.id/files/uu0011974.pdf#page=14>) · [setkab.go.id](<https://setkab.go.id/uu-sudah-diteken-presiden-usia-minimal-perkawinan-kini-19-tahun-untuk-pria-dan-wanita/>) · [pa-watampone.go.id](<https://pa-watampone.go.id/images/hasilriset/risetskripsiasnidar.pdf#page=30>) · [berkas.dpr.go.id](<https://berkas.dpr.go.id/jdih/document/uu/742.pdf#page=15>) · [berkas.dpr.go.id 2](<https://berkas.dpr.go.id/jdih/document/uu/742.pdf#page=17>) · [jdih.mahkamahagung.go.id](<https://jdih.mahkamahagung.go.id/download-file-satker/putusan-pengadilan-agama-probolinggo-nomor-124pdtg2024paprob#page=88>) · [jdih.mahkamahagung.go.id 2](<https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/kaidah-hukum-aspek-kepentingan-terbaik-anak-dalam-sengketa-01i>) · [jdih.mahkamahagung.go.id 3](<https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2024/2024PA3533128-Pdt.G-2024-PA.Prob.pdf#page=15>) · [jdih.mahkamahagung.go.id 4](<https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2024/2024PA3533560-Pdt.G-2024-PA.Prob.pdf#page=53>) · [marinews.mahkamahagung.go.id](<https://marinews.mahkamahagung.go.id/putusan/shared-parenting-anak-dalam-yurisprudensi-ma-0AO>)
 
 <a id="country-jp"></a>
 
@@ -947,9 +1017,9 @@ A court must try reconciliation and find sufficient grounds. Acquisitions during
 
 The age for both sexes has been 18 since April 2022. Civil Code art. 732 bars bigamy.
 
-Spouses may divorce by agreement. Division looks at assets built through the marriage and the spouses’ contributions. From 1 April 2026 parents may choose joint or sole parental responsibility. If they disagree the court decides, with safety safeguards. Ordinary support focuses on independence. The new interim statutory payment can end earlier on agreement or an order and is limited to age 18.
+Spouses may divorce by agreement. Division looks at assets built through the marriage and the spouses’ contributions, generally presumed equal. Homemaking and childcare count. From 1 April 2026 parents may choose joint or sole parental responsibility. If they disagree the court decides, with safety safeguards. Ordinary support focuses on independence. The new interim statutory payment can end earlier on agreement or an order and is limited to age 18.
 
-[moj.go.jp](<https://www.moj.go.jp/EN/MINJI/minji07_00218.html>) · [Spouse survey](#spouse-survey) · [moj.go.jp 2](<https://www.moj.go.jp/MINJI/minji07_00357.html>) · [moj.go.jp 3](<https://www.moj.go.jp/content/001421487.pdf#page=4>) · [gov-online.go.jp](<https://www.gov-online.go.jp/article/202607/entry-11412.html>) · [moj.go.jp 4](<https://www.moj.go.jp/MINJI/en/1-2-2-2-1.html>) · [chambers.com](<https://chambers.com/practice-guides/guides/family-law-2026/japan>)
+[moj.go.jp](<https://www.moj.go.jp/EN/MINJI/minji07_00218.html>) · [Spouse survey](#spouse-survey) · [moj.go.jp 2](<https://www.moj.go.jp/MINJI/minji07_00357.html>) · [moj.go.jp 3](<https://www.moj.go.jp/content/001421487.pdf#page=4>) · [gov-online.go.jp](<https://www.gov-online.go.jp/article/202607/entry-11412.html>) · [moj.go.jp 4](<https://www.moj.go.jp/MINJI/en/1-2-2-2-1.html>) · [chambers.com](<https://chambers.com/practice-guides/guides/family-law-2026/japan>) · [moj.go.jp 5](<https://www.moj.go.jp/MINJI/en/1-1-1-4-2.html>) · [moj.go.jp 6](<https://www.moj.go.jp/content/001460689.pdf#page=10>)
 
 <a id="country-my"></a>
 
@@ -959,7 +1029,7 @@ Spouses may divorce by agreement. Division looks at assets built through the mar
 
 Non-Muslim civil marriage under Act 164 is monogamous. Consent rules apply below 21 and a girl aged 16–17 may seek a licence. Muslim rules vary by state. The four-wife limit describes the Islamic route, which requires Syariah Court permission.
 
-For non-Muslim civil marriages, Act 164 ss. 76, 88 and 95 govern. Contributions, joint-benefit debts, children’s needs and duration matter in division. Child welfare governs. The preference for the mother below seven is rebuttable. Support can continue for disability or further education or training. Muslim divorce, property and custody depend on the relevant state enactment.
+For non-Muslim civil marriages, the court applies Act 164, including ss. 76, 88 and 95. Contributions, joint-benefit debts, children’s needs and duration matter in division. Child welfare governs. The preference for the mother below seven is rebuttable. Support can continue for disability or further education or training. Muslim divorce, property and custody depend on the relevant state enactment.
 
 [malaysia.gov.my](<https://www.malaysia.gov.my/en/categories/family-institution/marriage-of-muslim-couples/islamic-marriages-requiring-court-approval>) · [malaysia.gov.my 2](<https://www.malaysia.gov.my/en/personas/couples-planning-to-marry/merancang-perkahwinan/types-of-non-muslim-marriage>) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Malaysia-Overview-Table-2022.pdf#page=27>) · [lom.agc.gov.my](<https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1908313_BI/Act%20164%20%28online%202026%29.pdf#page=53>) · [malaysia.gov.my 3](<https://www.malaysia.gov.my/en/personas/pasangan-ingin-bercerai/fasa-selepas-perceraian/tuntutan-dan-hak-selepas-perceraian-bukanislam>) · [lom.agc.gov.my 2](<https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20164.pdf#page=50>) · [lom.agc.gov.my 3](<https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1908313_BI/Act%20164%20%28online%202026%29.pdf#page=61>) · [lom.agc.gov.my 4](<https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1908313_BI/Act%20164%20%28online%202026%29.pdf#page=60>)
 
@@ -975,6 +1045,18 @@ General civil law has no ordinary absolute divorce. Muslim divorce under PD 1083
 
 [pcw.gov.ph](<https://pcw.gov.ph/executive-order-no-209-the-family-code-of-the-philippines/>) · [lawphil.net](<https://www.lawphil.net/statutes/repacts/ra2021/ra_11596_2021.html>) · [lawphil.net 2](<https://lawphil.net/statutes/presdecs/pd1977/pd_1083_1977.html>) · [elibrary.judiciary.gov.ph](<https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/26/54047>) · [lawphil.net 3](<https://lawphil.net/judjuris/juri2018/jul2018/pdf/gr_235498_2018.pdf#page=9>) · [sc.judiciary.gov.ph](<https://sc.judiciary.gov.ph/wp-content/uploads/2025/03/249238.pdf#page=4>) · [lawphil.net 4](<https://lawphil.net/judjuris/juri2021/nov2021/pdf/gr_231619_2021.pdf#page=11>)
 
+<a id="country-qa"></a>
+
+#### Qatar
+
+**Age (F / M)** 16 / 18 · **Wives** 4∗ · **Husbands** 1∗ · **Divorce** Several routes · **Assets** Title and claims · **Parenting** Priority order · **Support** Varies
+
+Family Law art. 17 lists the ages for women and men respectively. Check the guardian and judicial approval rules. The cap counts a wife still within the specified waiting period.
+
+The Family Law distinguishes divorce and khulʿ. Each spouse’s property and proof of contributions to the home matter. Custody priority is with the mother unless the judge determines otherwise in the child’s interests. For a child without property, a daughter generally qualifies until marriage and a son to earning age, with provision for successful continuing education.
+
+[almeezan.qa](<https://www.almeezan.qa/LawArticles.aspx?LawTreeSectionID=8724&language=en&lawId=2558>) · [almeezan.qa 2](<https://www.almeezan.qa/LawArticles.aspx?LawArticleID=36158&LawID=2558&language=en>) · [almeezan.qa 3](<https://www.almeezan.qa/LawArticles.aspx?LawTreeSectionID=8770&language=en&lawId=2558>) · [almeezan.qa 4](<https://www.almeezan.qa/LawView.aspx?LawID=2558&language=en&opt=>) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Qatar-Overview-Table-English.pdf#page=19>) · [almeezan.qa 5](<https://www.almeezan.qa/LawView.aspx?LawID=2558&TYPE=PRINT&language=en&opt=>)
+
 <a id="country-sg"></a>
 
 #### Singapore
@@ -983,9 +1065,9 @@ General civil law has no ordinary absolute divorce. Muslim divorce under PD 1083
 
 Civil marriage is monogamous. Consent is generally needed below 21 and a special process applies below 18. Under Muslim law a man needs a separate application to the Kadi for a further marriage.
 
-Under the Women’s Charter, mutual agreement can establish irretrievable breakdown. The court weighs financial and non-financial contributions in a just and equitable division. Custody covers major decisions, care and control covers daily life, and access concerns contact. Orders beyond 21 can cover education, disability, national service or other special circumstances. Muslim divorce follows a separate procedure.
+Under the Women’s Charter, mutual agreement can establish irretrievable breakdown. The court weighs financial and non-financial contributions in a just and equitable division. Custody covers major decisions. Care and control determines who handles daily life, and access concerns contact. Orders beyond 21 can cover education, disability, national service or other special circumstances. Muslim divorce follows a separate procedure.
 
-[marriage.gov.sg](<https://www.marriage.gov.sg/muslim/marriage-process>) · [marriage.gov.sg 2](<https://www.marriage.gov.sg/civil/marriage-process>) · [marriage.gov.sg 3](<https://www.marriage.gov.sg/Overview_of_Marriage_Process_Oct_2024.pdf#page=3>) · [judiciary.gov.sg](<https://www.judiciary.gov.sg/news-and-resources/news/news-details/justice-teh-hwee-hwee--keynote-address-delivered-at-the-family-conference-2024>) · [judiciary.gov.sg 2](<https://www.judiciary.gov.sg/family/understand-requirements-getting-divorce>) · [judiciary.gov.sg 3](<https://www.judiciary.gov.sg/judgments/FJC-case-highlights/case-highlights-detail/lock-yeng-fun-v-chua-hock-chye-2007-sgca-33>) · [judiciary.gov.sg 4](<https://www.judiciary.gov.sg/docs/default-source/family-docs/case-management-handbook-for-divorce-and-other-related-matters.pdf#page=47>) · [judiciary.gov.sg 5](<https://www.judiciary.gov.sg/family/maintenance/respond-maintenance-application>)
+[marriage.gov.sg](<https://www.marriage.gov.sg/muslim/marriage-process>) · [marriage.gov.sg 2](<https://www.marriage.gov.sg/civil/marriage-process>) · [marriage.gov.sg 3](<https://www.marriage.gov.sg/Overview_of_Marriage_Process_Oct_2024.pdf#page=3>) · [judiciary.gov.sg](<https://www.judiciary.gov.sg/news-and-resources/news/news-details/justice-teh-hwee-hwee--keynote-address-delivered-at-the-family-conference-2024>) · [judiciary.gov.sg 2](<https://www.judiciary.gov.sg/family/understand-requirements-getting-divorce>) · [judiciary.gov.sg 3](<https://www.judiciary.gov.sg/judgments/FJC-case-highlights/case-highlights-detail/lock-yeng-fun-v-chua-hock-chye-2007-sgca-33>) · [judiciary.gov.sg 4](<https://www.judiciary.gov.sg/docs/default-source/family-docs/case-management-handbook-for-divorce-and-other-related-matters.pdf#page=47>) · [judiciary.gov.sg 5](<https://www.judiciary.gov.sg/family/maintenance/respond-maintenance-application>) · [marriage.gov.sg 4](<https://www.marriage.gov.sg/FAQs_on_Civil_Marriages.pdf#page=7>) · [judiciary.gov.sg 6](<https://www.judiciary.gov.sg/docs/default-source/family-docs/2-fjc-casebook---mss.pdf#page=32>)
 
 <a id="country-kr"></a>
 
@@ -999,13 +1081,25 @@ The Family Court can allocate assets built through both parties’ efforts when 
 
 [elaw.klri.re.kr](<https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=45912>) · [elaw.klri.re.kr 2](<https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=29453>) · [elaw.klri.re.kr 3](<https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=45912&key=&type=new>) · [easylaw.go.kr](<https://www.easylaw.go.kr/CSA/template/hwp/csm/233/5-3-1-9/parsed/content.view.html?v=20261126>)
 
+<a id="country-tw"></a>
+
+#### Taiwan
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Gains · **Parenting** Joint or sole · **Support** 18
+
+Civil Code arts. 980 and 985 cover age and bigamy.
+
+Consensual divorce requires a writing signed by at least two witnesses and registration. The statutory property regime generally equalizes the difference between residual net marital assets, subject to exclusions and adjustment. Parents may agree on joint or sole exercise of rights, subject to the child’s interests. Ordinary minor-child support runs to 18. Adult support requires a separate basis.
+
+[mojlaw.moj.gov.tw](<https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL001351&TypeSort=3&lawNumber=980>) · [mojlaw.moj.gov.tw 2](<https://mojlaw.moj.gov.tw/LawContentExtent.aspx?LawNo=985&lsid=fl001351>) · [mojlaw.moj.gov.tw 3](<https://mojlaw.moj.gov.tw/LawContentExtent.aspx?LSID=fl001351&LawNo=1050>) · [mojlaw.moj.gov.tw 4](<https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL001351&TypeSort=3&lawNumber=1030>) · [mojlaw.moj.gov.tw 5](<https://mojlaw.moj.gov.tw/LawContentExtent.aspx?LSID=FL001351&LawNo=1055>) · [judgment.judicial.gov.tw](<https://judgment.judicial.gov.tw/FILES/TPDV/113%2C%E5%A9%9A%2C221%2C20250307%2C1.pdf#page=10>)
+
 <a id="country-th"></a>
 
 #### Thailand
 
 **Age (F / M)** 18 · **Wives** 1 civil · **Husbands** 1 civil · **Divorce** Agreement · **Assets** Joint pool · **Parenting** Agreement or court · **Support** 20
 
-Civil Code ss. 1448 and 1452. A court may permit earlier marriage. The civil rule here does not resolve Muslim family law in the four southern provinces.
+Civil Code ss. 1448 and 1452. A court may permit earlier marriage. Separate Muslim family-law rules may apply in four southern provinces.
 
 Under the Civil and Commercial Code, registered divorce by agreement and judicial divorce are available. Each spouse keeps separate property and marital property is split equally. The spouses agree in writing who exercises parental power on a consensual divorce, subject to a court decision if needed. Adult children unable to earn because of disability can remain eligible.
 
@@ -1021,11 +1115,11 @@ The Law on Marriage and Family uses different ages for women and men. The statut
 
 The court considers contributions and family circumstances when dividing common property. If parents disagree, welfare controls. A child under 36 months ordinarily lives with the mother unless she cannot provide care or a suitable agreement provides otherwise. The child’s views matter from seven. An adult unable to work and without assets for support can still qualify.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [static3.luatvietnam.vn](<https://static3.luatvietnam.vn/uploaded/vietlawfile/2025/9/121_vbhn_vpqh_2025_110925083510.pdf#page=1>) · [hoptacquocte.moj.gov.vn](<https://hoptacquocte.moj.gov.vn/portal-en/tin-tuc/chi-tiet/some-regulations-on-marriage-tdb5z2d1cf.html>) · [moj.gov.vn](<https://moj.gov.vn/tctccl/tintuc/Lists/MotSoKetQuaSanPhamCuaDuAn/Attachments/11/20131123_Tong%20hop%20Bo%20tai%20lieu_EN.pdf#page=90>) · [vbpl.moj.gov.vn](<https://vbpl.moj.gov.vn/bongoaigiao/Pages/vbpq-print.aspx?ItemID=36870>) · [congbobanan.toaan.gov.vn](<https://congbobanan.toaan.gov.vn/5ta1712400t1cvn/2_LAM__TAM.pdf#page=3>)
+[Spouse survey](#spouse-survey) · [static3.luatvietnam.vn](<https://static3.luatvietnam.vn/uploaded/vietlawfile/2025/9/121_vbhn_vpqh_2025_110925083510.pdf#page=1>) · [hoptacquocte.moj.gov.vn](<https://hoptacquocte.moj.gov.vn/portal-en/tin-tuc/chi-tiet/some-regulations-on-marriage-tdb5z2d1cf.html>) · [moj.gov.vn](<https://moj.gov.vn/tctccl/tintuc/Lists/MotSoKetQuaSanPhamCuaDuAn/Attachments/11/20131123_Tong%20hop%20Bo%20tai%20lieu_EN.pdf#page=90>) · [vbpl.moj.gov.vn](<https://vbpl.moj.gov.vn/bongoaigiao/Pages/vbpq-print.aspx?ItemID=36870>) · [congbobanan.toaan.gov.vn](<https://congbobanan.toaan.gov.vn/5ta1712400t1cvn/2_LAM__TAM.pdf#page=3>) · [vbpl.moj.gov.vn 2](<https://vbpl.moj.gov.vn/boyte/Pages/vbpq-toanvan.aspx?ItemID=36870&Keyword=>)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
-### Partial comparisons in Asia (42)
+### Partial comparisons in Asia (39)
 
 | Term | [Afghanistan](#country-af) | [Armenia](#country-am) | [Azerbaijan](#country-az) | [Bahrain](#country-bh) | [Bangladesh](#country-bd) |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -1034,7 +1128,7 @@ The court considers contributions and family circumstances when dividing common 
 | [Husbands](#term-3) | ? | 1 ‡ | 1 ‡ | ? | ? |
 | [Divorce](#term-4) | ? | ? | Available ‡ | ? | ? |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
+| [Parenting](#term-6) | ? | ? | ? | ? | Age preference∗ ‡ |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
 | Term | [Bhutan](#country-bt) | [Brunei](#country-bn) | [Cambodia](#country-kh) | [Cyprus](#country-cy) | [Georgia](#country-ge) |
@@ -1042,80 +1136,70 @@ The court considers contributions and family circumstances when dividing common 
 | [Age (F / M)](#term-1) | 18 ‡ | Varies ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
 | [Wives](#term-2) | ? | Plural ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
 | [Husbands](#term-3) | ? | ? | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | ? | ? | Agreement ‡ | ? | ? |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
+| [Divorce](#term-4) | ? | Court∗ ‡ | Agreement ‡ | ? | ? |
+| [Assets](#term-5) | ? | ? | ? | Gains | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Support](#term-7) | ? | ? | ? | 18 | ? |
 
-| Term | [Hong Kong](#country-hk) | [India](#country-in) | [Iran](#country-ir) | [Iraq](#country-iq) | [Israel](#country-il) |
+| Term | [India](#country-in) | [Iran](#country-ir) | [Iraq](#country-iq) | [Israel](#country-il) | [Jordan](#country-jo) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 16 | 18 / 21 | 13 / 15 ‡ | Varies ‡ | 18 ‡ |
-| [Wives](#term-2) | 1 | 4∗ ‡ | Plural ‡ | 4∗ ‡ | 1 ‡ |
-| [Husbands](#term-3) | 1 | 1 ‡ | ? | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | ? | Court∗ | ? | ? | Agreement ‡ |
-| [Assets](#term-5) | ? | Title and claims∗ ‡ | ? | ? | ? |
-| [Parenting](#term-6) | ? | Age preference∗ | ? | ? | ? |
-| [Support](#term-7) | ? | 18∗ | ? | ? | ? |
+| [Age (F / M)](#term-1) | 18 / 21 | 13 / 15 ‡ | Varies ‡ | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | 4∗ ‡ | Plural ‡ | 4∗ ‡ | 1 ‡ | Plural ‡ |
+| [Husbands](#term-3) | 1 ‡ | ? | 1 ‡ | 1 ‡ | ? |
+| [Divorce](#term-4) | Court∗ | ? | ? | Agreement ‡ | ? |
+| [Assets](#term-5) | Title and claims∗ ‡ | ? | ? | ? | ? |
+| [Parenting](#term-6) | Age preference∗ | ? | ? | ? | ? |
+| [Support](#term-7) | 18∗ | ? | ? | ? | ? |
 
-| Term | [Jordan](#country-jo) | [Kazakhstan](#country-kz) | [Kuwait](#country-kw) | [Kyrgyzstan](#country-kg) | [Laos](#country-la) |
+| Term | [Kazakhstan](#country-kz) | [Kuwait](#country-kw) | [Kyrgyzstan](#country-kg) | [Laos](#country-la) | [Lebanon](#country-lb) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
-| [Wives](#term-2) | Plural ‡ | 1 ‡ | 4∗ ‡ | 1 ‡ | 1 ‡ |
-| [Husbands](#term-3) | ? | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | ? | ? | ? | ? | Available ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
-
-| Term | [Lebanon](#country-lb) | [Macao](#country-mo) | [Maldives](#country-mv) | [Mongolia](#country-mn) | [Myanmar](#country-mm) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | Varies ‡ | 16 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
-| [Wives](#term-2) | Plural ‡ | ? | Plural ‡ | 1 ‡ | 1 ‡ |
-| [Husbands](#term-3) | ? | ? | ? | 1 ‡ | 1 ‡ |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | Varies ‡ |
+| [Wives](#term-2) | 1 ‡ | 4∗ ‡ | 1 ‡ | 1 ‡ | Plural ‡ |
+| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | ? |
 | [Divorce](#term-4) | ? | ? | ? | Available ‡ | ? |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
-| Term | [Nepal](#country-np) | [North Korea](#country-kp) | [Oman](#country-om) | [Pakistan](#country-pk) | [Palestine](#country-ps) |
+| Term | [Macao](#country-mo) | [Maldives](#country-mv) | [Mongolia](#country-mn) | [Myanmar](#country-mm) | [Nepal](#country-np) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 20 ‡ | 17 / 18 ‡ | 18 ‡ | Varies ‡ | Varies ‡ |
-| [Wives](#term-2) | 1 ‡ | ? | Plural ‡ | Plural ‡ | Plural ‡ |
-| [Husbands](#term-3) | 1 ‡ | ? | ? | ? | ? |
-| [Divorce](#term-4) | Agreement ‡ | Grounds ‡ | ? | Agreement ‡ | ? |
+| [Age (F / M)](#term-1) | 16 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 20 ‡ |
+| [Wives](#term-2) | ? | 4∗ ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | ? | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Divorce](#term-4) | ? | ? | Available ‡ | ? | Agreement ‡ |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
-| Term | [Qatar](#country-qa) | [Saudi Arabia](#country-sa) | [Sri Lanka](#country-lk) | [Syria](#country-sy) | [Taiwan](#country-tw) |
+| Term | [North Korea](#country-kp) | [Oman](#country-om) | [Pakistan](#country-pk) | [Palestine](#country-ps) | [Saudi Arabia](#country-sa) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 16 / 18 ‡ | 18 | 18 ‡ | 18 ‡ | 18 |
-| [Wives](#term-2) | Plural ‡ | 4∗ | Varies ‡ | Plural ‡ | 1 |
-| [Husbands](#term-3) | ? | 1 | ? | ? | 1 |
-| [Divorce](#term-4) | ? | Agreement ‡ | Grounds ‡ | ? | Agreement ‡ |
+| [Age (F / M)](#term-1) | 17 / 18 ‡ | 18 | Varies ‡ | Varies ‡ | 18 |
+| [Wives](#term-2) | ? | 4∗ | 4∗ ‡ | Plural ‡ | 4∗ |
+| [Husbands](#term-3) | ? | 1∗ | 1 ‡ | ? | 1 |
+| [Divorce](#term-4) | Grounds ‡ | Several routes | Agreement ‡ | ? | Several routes |
+| [Assets](#term-5) | ? | Separate property ‡ | Title and claims∗ ‡ | ? | ? |
+| [Parenting](#term-6) | ? | Priority order | ? | ? | Priority order |
+| [Support](#term-7) | ? | Varies | ? | ? | Varies |
+
+| Term | [Sri Lanka](#country-lk) | [Syria](#country-sy) | [Tajikistan](#country-tj) | [Timor-Leste](#country-tl) | [Türkiye](#country-tr) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 17 ‡ | 18 ‡ |
+| [Wives](#term-2) | Varies ‡ | 4∗ ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | ? | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Divorce](#term-4) | Grounds ‡ | ? | ? | Agreement ‡ | Agreement ‡ |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
-| Term | [Tajikistan](#country-tj) | [Timor-Leste](#country-tl) | [Türkiye](#country-tr) | [Turkmenistan](#country-tm) | [United Arab Emirates](#country-ae) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 17 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
-| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | ? | 4∗ ‡ |
-| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | ? | 1 ‡ |
-| [Divorce](#term-4) | ? | Agreement ‡ | Agreement ‡ | ? | ? |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
-
-| Term | [Uzbekistan](#country-uz) | [Yemen](#country-ye) |
-| --- | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | ? |
-| [Wives](#term-2) | 1 ‡ | Plural ‡ |
-| [Husbands](#term-3) | 1 ‡ | ? |
-| [Divorce](#term-4) | ? | ? |
-| [Assets](#term-5) | ? | ? |
-| [Parenting](#term-6) | ? | ? |
-| [Support](#term-7) | ? | ? |
+| Term | [Turkmenistan](#country-tm) | [United Arab Emirates](#country-ae) | [Uzbekistan](#country-uz) | [Yemen](#country-ye) |
+| --- | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | ? |
+| [Wives](#term-2) | ? | 4∗ | 1 ‡ | Plural ‡ |
+| [Husbands](#term-3) | ? | 1∗ | 1 ‡ | ? |
+| [Divorce](#term-4) | ? | ? | ? | ? |
+| [Assets](#term-5) | ? | ? | ? | ? |
+| [Parenting](#term-6) | ? | Priority order ‡ | ? | ? |
+| [Support](#term-7) | ? | Varies | ? | ? |
 
 <a id="country-af"></a>
 
@@ -1123,7 +1207,7 @@ The court considers contributions and family circumstances when dividing common 
 
 **Age (F / M)** ? · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-No uniform age was verified under the current authorities. Older statutory ages cannot settle the current position.
+No uniform age was verified under the current authorities. Older statutory ages cannot settle the current position. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -1153,17 +1237,21 @@ The sources disagree on the continued availability of exceptions.
 
 **Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
+The comparative survey reports a route to a further marriage. The exact cap, eligibility and permission requirements still need confirmation.
+
 [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
 <a id="country-bd"></a>
 
 #### Bangladesh
 
-**Age (F / M)** 18 / 21 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 / 21 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** Age preference∗ ‡ · **Support** ?
 
 The statutory ages have a special-circumstances exception. Under the Muslim Family Laws Ordinance a further marriage requires prior written permission from the Arbitration Council.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Bangladesh-Overview-Table.pdf#page=9>)
+The Hanafi account gives maternal physical care priority for a son until seven and a daughter until puberty. Welfare matters and legal guardianship is separate. The cited review predates recent family-court legislation.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Bangladesh-Overview-Table.pdf#page=9>) · [bdnews24.com](<https://bdnews24.com/bangladesh/3147f88678e3>) · [musawah.org 2](<https://www.musawah.org/wp-content/uploads/2019/03/Bangladesh-Overview-Table.pdf#page=15>) · [musawah.org 3](<https://www.musawah.org/wp-content/uploads/2019/03/Bangladesh-Overview-Table.pdf#page=14>)
 
 <a id="country-bt"></a>
 
@@ -1179,11 +1267,13 @@ The surveys disagree on the legal recognition of plural unions. Practice alone c
 
 #### Brunei
 
-**Age (F / M)** Varies ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** Varies ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Court∗ ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
 The applicable marriage statute depends on religion. The sources do not establish one universal floor or cap.
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey)
+For the Islamic route, check the governing order and amendments. A parent’s support obligations can continue while the child lives with the other parent. The cited provision does not establish a universal end age.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [agc.gov.bn](<https://www.agc.gov.bn/AGC%20Images/LOB/Order/IL/Emergency%20%28Islamic%20Family%20Law%29%20Order%2C%201999%20%28S%2012%29.pdf#page=29>) · [agc.gov.bn 2](<https://www.agc.gov.bn/AGC%20Images/LOB/Order/IL/Emergency%20%28Islamic%20Family%20Law%29%20Order%2C%201999%20%28S%2012%29.pdf#page=42>)
 
 <a id="country-kh"></a>
 
@@ -1197,9 +1287,11 @@ The applicable marriage statute depends on religion. The sources do not establis
 
 #### Cyprus
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** Gains · **Parenting** ? · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey)
+A claim against the other spouse’s property increase depends on contribution, presumptively one third unless rebutted. Inability to support oneself because of study, illness or military service can extend eligibility.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [e-justice.europa.eu](<https://e-justice.europa.eu/topics/taking-legal-action/where-and-how/which-countrys-law-applies/cy_en?action=pdf>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/cy_en>)
 
 <a id="country-ge"></a>
 
@@ -1208,16 +1300,6 @@ The applicable marriage statute depends on religion. The sources do not establis
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
-
-<a id="country-hk"></a>
-
-#### Hong Kong
-
-**Age (F / M)** 16 · **Wives** 1 · **Husbands** 1 · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
-
-Marriage Ordinance marriages are monogamous. Consent is generally required below 21. Historical unions need separate review.
-
-[immd.gov.hk](<https://www.immd.gov.hk/eng/marriage/Registration_of_a_Marriage.html>) · [legco.gov.hk](<https://www.legco.gov.hk/yr2025/english/counmtg/hansard/cm20250212-translate-e.pdf#page=186>)
 
 <a id="country-in"></a>
 
@@ -1264,6 +1346,8 @@ The older review describes the 1959 law. Check the applicable personal-status re
 #### Jordan
 
 **Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+
+The comparative survey reports a route to a further marriage. The exact cap, eligibility and permission requirements still need confirmation.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -1331,9 +1415,11 @@ The published minimum is 16. Check authorization below 18 and current civil regi
 
 #### Maldives
 
-**Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 4∗ ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
+The UN review describes a four-wife ceiling and a financial review for a further marriage. Check current administrative requirements.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [maldives.un.org](<https://maldives.un.org/sites/default/files/2020-11/situationofwomenrp_webversion.pdf#page=200>) · [maldives.un.org 2](<https://maldives.un.org/sites/default/files/2020-11/situationofwomenrp_webversion.pdf#page=197>)
 
 <a id="country-mn"></a>
 
@@ -1373,21 +1459,25 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 #### Oman
 
-**Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 · **Wives** 4∗ · **Husbands** 1∗ · **Divorce** Several routes · **Assets** Separate property ‡ · **Parenting** Priority order · **Support** Varies
 
-The child-marriage index reports an exception without a stated age floor. Its conditions need local confirmation.
+The ordinary legal capacity threshold is 18. Check the conditions for court authorization below 18. Article 35 counts a wife still in the relevant waiting period toward the four-wife ceiling.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
+The Personal Status Law distinguishes different forms of divorce. An older state report describes continued ownership of each spouse’s assets. Custody usually starts with the mother subject to eligibility and welfare. For a minor without assets, the father’s duty generally continues to a daughter’s marriage or a son’s usual earning age. Successful ongoing study can extend the latter.
+
+[Spouse survey](#spouse-survey) · [admincourt.gov.om](<https://www.admincourt.gov.om/userupload/laws/%28English%29%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.pdf#page=6>) · [admincourt.gov.om 2](<https://www.admincourt.gov.om/userupload/laws/%28English%29%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.pdf#page=2>) · [admincourt.gov.om 3](<https://www.admincourt.gov.om/userupload/laws/%28English%29%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.pdf#page=3>) · [admincourt.gov.om 4](<https://www.admincourt.gov.om/userupload/laws/%28English%29%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.pdf#page=14>) · [digitallibrary.un.org](<https://digitallibrary.un.org/record/703383/files/CEDAW_C_OMN_1-EN.pdf#page=40>) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/Oman-Overview-Table.pdf#page=15>) · [admincourt.gov.om 5](<https://www.admincourt.gov.om/userupload/laws/%28English%29%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.pdf#page=20>) · [admincourt.gov.om 6](<https://www.admincourt.gov.om/userupload/laws/%28English%29%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%AD%D9%88%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.pdf#page=10>)
 
 <a id="country-pk"></a>
 
 #### Pakistan
 
-**Age (F / M)** Varies ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** Varies ‡ · **Wives** 4∗ ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** Title and claims∗ ‡ · **Parenting** ? · **Support** ?
 
-Age laws vary by province or territory. The figures in older national summaries do not reflect every local amendment.
+Age laws vary by province or territory. The figures in older national summaries do not reflect every local amendment. Under the Muslim Family Laws Ordinance a further marriage requires prior Arbitration Council permission.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The Muslim-law review reports no general right to an equal split. Check title and the marriage contract. A duty of child maintenance alone does not establish a uniform end age.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey) · [fja.gov.pk](<https://www.fja.gov.pk/files/publications/federal_law_journal%28v-iii-issue-i%29.pdf#page=88>) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2022/05/Policy-Paper-1-Making-the-Case-for-Matrimonial-Property-Rights-in-Muslim-Family-Laws.pdf#page=11>) · [campaignforjustice.musawah.org](<https://campaignforjustice.musawah.org/wp-content/uploads/2019/03/Pakistan-Overview-Table-2022.pdf#page=17>)
 
 <a id="country-ps"></a>
 
@@ -1395,17 +1485,7 @@ Age laws vary by province or territory. The figures in older national summaries 
 
 **Age (F / M)** Varies ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-Check territory and personal law separately.
-
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
-
-<a id="country-qa"></a>
-
-#### Qatar
-
-**Age (F / M)** 16 / 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
-
-The child-marriage index reports an exception without a stated age floor. Its conditions need local confirmation.
+Check territory and personal law separately. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -1413,11 +1493,13 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 #### Saudi Arabia
 
-**Age (F / M)** 18 · **Wives** 4∗ · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 · **Wives** 4∗ · **Husbands** 1 · **Divorce** Several routes · **Assets** ? · **Parenting** Priority order · **Support** Varies
 
 The general registration threshold is 18. Courts may authorize exceptions. The rule for multiple wives includes an obligation of equal treatment.
 
-[laws.boe.gov.sa](<https://laws.boe.gov.sa/Files/Download/?attId=e1b4e2e3-46b5-4659-a8f1-b11600da934a#page=4>) · [laws.boe.gov.sa 2](<https://laws.boe.gov.sa/Files/Download/?attId=e1b4e2e3-46b5-4659-a8f1-b11600da934a#page=10>) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/SaudiArabia-Overview-Table-2022.pdf#page=20>) · [Divorce survey](#divorce-survey)
+The Family Law distinguishes divorce, khulʿ and judicial dissolution. Article 127 starts with the mother, then the father, subject to eligibility and the child’s interests. The support rule uses ordinary earning capacity for a son and marriage for a daughter. Check resources separately. The custody age is a different question.
+
+[laws.boe.gov.sa](<https://laws.boe.gov.sa/Files/Download/?attId=e1b4e2e3-46b5-4659-a8f1-b11600da934a#page=4>) · [laws.boe.gov.sa 2](<https://laws.boe.gov.sa/Files/Download/?attId=e1b4e2e3-46b5-4659-a8f1-b11600da934a#page=10>) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/SaudiArabia-Overview-Table-2022.pdf#page=20>) · [misa.gov.sa](<https://misa.gov.sa/app/uploads/2025/07/Family-Law.pdf#page=16>) · [misa.gov.sa 2](<https://misa.gov.sa/app/uploads/2025/07/Family-Law.pdf#page=24>) · [misa.gov.sa 3](<https://misa.gov.sa/app/uploads/2025/07/Family-Law.pdf#page=13>)
 
 <a id="country-lk"></a>
 
@@ -1433,21 +1515,11 @@ The general age does not settle Muslim personal-law marriages.
 
 #### Syria
 
-**Age (F / M)** 18 ‡ · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 4∗ ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-Both age surveys list a possible exception at 15. Check the required consent or order.
+The Personal Status Law account reports up to four wives, subject to conditions. Check current law and applicable community.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
-
-<a id="country-tw"></a>
-
-#### Taiwan
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-Civil Code arts. 980 and 985 cover age and bigamy.
-
-[mojlaw.moj.gov.tw](<https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL001351&TypeSort=3&lawNumber=980>) · [Divorce survey](#divorce-survey)
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [campaignforjustice.musawah.org](<https://campaignforjustice.musawah.org/wp-content/uploads/2023/05/Syria-Overview-Table-2022-1.pdf#page=21>) · [musawah.org](<https://www.musawah.org/country/syria/>)
 
 <a id="country-tj"></a>
 
@@ -1493,11 +1565,13 @@ Both age surveys list a possible exception at 17. Check the required consent or 
 
 #### United Arab Emirates
 
-**Age (F / M)** 18 ‡ · **Wives** 4∗ ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 4∗ · **Husbands** 1∗ · **Divorce** ? · **Assets** ? · **Parenting** Priority order ‡ · **Support** Varies
 
 The figures concern the Muslim route. Civil marriage for non-Muslims has separate rules. Check the 2024 personal status law against older summaries.
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/UAE-Overview-Table-2022.pdf#page=10>) · [uaelegislation.gov.ae](<https://www.uaelegislation.gov.ae/en/legislations/2770/download#page=47>) · [u.ae](<https://u.ae/en/information-and-services/social-affairs/Life-events/marriages>)
+Under the federal personal status route, check the statutory custody priority and child-interest exceptions. Article 106 addresses a child without resources. A daughter is generally supported until marriage or work. For a son, ordinary earning age, continued study and inability to earn can matter. Civil routes differ.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [musawah.org](<https://www.musawah.org/wp-content/uploads/2019/03/UAE-Overview-Table-2022.pdf#page=10>) · [uaelegislation.gov.ae](<https://www.uaelegislation.gov.ae/en/legislations/2770/download#page=47>) · [u.ae](<https://u.ae/en/information-and-services/social-affairs/Life-events/marriages>) · [uaelegislation.gov.ae 2](<https://www.uaelegislation.gov.ae/en/legislations/2770/download#page=17>) · [uaelegislation.gov.ae 3](<https://www.uaelegislation.gov.ae/en/legislations/2770/download#page=48>) · [uaelegislation.gov.ae 4](<https://www.uaelegislation.gov.ae/en/legislations/2770/download#page=43>)
 
 <a id="country-uz"></a>
 
@@ -1515,7 +1589,7 @@ Both age surveys list a possible exception at 17. Check the required consent or 
 
 **Age (F / M)** ? · **Wives** Plural ‡ · **Husbands** ? · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-The sources disagree on a usable minimum. No numeric age is assigned.
+The sources disagree on a usable minimum. No numeric age is assigned. The numerical cap remains open.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -1523,17 +1597,229 @@ The sources disagree on a usable minimum. No numeric age is assigned.
 
 ## Europe
 
-### Covered comparisons in Europe (1)
+### Covered comparisons in Europe (17)
 
-| Term | [United Kingdom](#country-gb) |
-| --- | :---: |
-| [Age (F / M)](#term-1) | Varies |
-| [Wives](#term-2) | 1 |
-| [Husbands](#term-3) | 1 |
-| [Divorce](#term-4) | Breakdown∗ |
-| [Assets](#term-5) | Fair division∗ |
-| [Parenting](#term-6) | Best interests∗ |
-| [Support](#term-7) | 16∗ |
+| Term | [Austria](#country-at) | [Belgium](#country-be) | [Czechia](#country-cz) | [Denmark](#country-dk) | [Estonia](#country-ee) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 | 18 | 18 | 18 |
+| [Wives](#term-2) | 1 | 1 | 1 | 1 | 1 |
+| [Husbands](#term-3) | 1 | 1 | 1 | 1 | 1 |
+| [Divorce](#term-4) | Agreement | Agreement | Court | Agreement | Agreement |
+| [Assets](#term-5) | Selected assets | Joint pool | Joint pool | Joint pool | Depends on regime |
+| [Parenting](#term-6) | Joint authority | Joint authority | Agreement or court | Joint authority | Joint or sole |
+| [Support](#term-7) | Independence | 18 | Independence | 18 | 18 |
+
+| Term | [Finland](#country-fi) | [France](#country-fr) | [Germany](#country-de) | [Ireland](#country-ie) | [Italy](#country-it) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 | 18 | 18 | 18 |
+| [Wives](#term-2) | 1 | 1 | 1 | 1 | 1 |
+| [Husbands](#term-3) | 1 | 1 | 1 | 1 | 1 |
+| [Divorce](#term-4) | Court | Agreement | Breakdown | Separation | Separation |
+| [Assets](#term-5) | Gains | Joint pool | Gains | Fair division | Joint pool |
+| [Parenting](#term-6) | Best interests | Joint authority | Joint authority | Best interests | Joint authority |
+| [Support](#term-7) | 18 | Independence | Independence | 18 | Independence |
+
+| Term | [Netherlands](#country-nl) | [Poland](#country-pl) | [Portugal](#country-pt) | [Spain](#country-es) | [Sweden](#country-se) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 | 18 | 18 | 18 |
+| [Wives](#term-2) | 1 | 1 | 1 | 1 | 1 |
+| [Husbands](#term-3) | 1 | 1 | 1 | 1 | 1 |
+| [Divorce](#term-4) | Breakdown | Breakdown | Agreement | No fault | Court |
+| [Assets](#term-5) | Joint pool | Joint pool | Joint pool | Regional | Joint pool |
+| [Parenting](#term-6) | Joint authority | Agreement or court | Joint authority | Joint or sole | Joint authority |
+| [Support](#term-7) | 21 | Independence | 18 | Independence | 18 |
+
+| Term | [Switzerland](#country-ch) | [United Kingdom](#country-gb) |
+| --- | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | Varies |
+| [Wives](#term-2) | 1 | 1 |
+| [Husbands](#term-3) | 1 | 1 |
+| [Divorce](#term-4) | Agreement | Breakdown∗ |
+| [Assets](#term-5) | Gains | Fair division∗ |
+| [Parenting](#term-6) | Joint authority | Best interests∗ |
+| [Support](#term-7) | 18 | 16∗ |
+
+<a id="country-at"></a>
+
+#### Austria
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Selected assets · **Parenting** Joint authority · **Support** Independence
+
+Current guidance requires both prospective spouses to be adults.
+
+Mutual divorce generally requires six months of separation. Separate ownership during marriage still allows division of matrimonial assets and savings at divorce. Joint custody continues, with arrangements for the child’s main home subject to court review. Support runs until self-sufficiency.
+
+[oesterreich.gv.at](<https://www.oesterreich.gv.at/en/themen/familie_und_partnerschaft/partnerschaft-und-ehe/heirat/3/Seite.070100>) · [Spouse survey](#spouse-survey) · [oesterreich.gv.at 2](<https://www.oesterreich.gv.at/de/themen/familie_und_partnerschaft/partnerschaft-und-ehe/scheidung/6/Seite.100010>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/at_en>) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/at_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/at_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/at_en>)
+
+<a id="country-be"></a>
+
+#### Belgium
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Joint pool · **Parenting** Joint authority · **Support** 18
+
+The family court can grant an age dispensation for serious reasons.
+
+Mutual consent or irretrievable breakdown. Under the statutory regime the common estate is settled separately from each spouse’s own property. Parents usually exercise authority together. The family court can intervene for the child’s welfare. Education or training may extend support.
+
+[belgium.be](<https://www.belgium.be/fr/famille/couple/mariage/conditions>) · [justice.belgium.be](<https://www.justice.belgium.be/fr/themes_et_dossiers/personnes_et_familles/divorce>) · [notaire.be](<https://www.notaire.be/relations-et-vivre-ensemble/le-mariage/le-regime-de-la-communaute>) · [justice.belgium.be 2](<https://justice.belgium.be/sites/default/files/downloads/PUB%20REA%20J_2013_FR.pdf#page=7>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/be_en?BELGIUM=&member=1>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/be_en>)
+
+<a id="country-cz"></a>
+
+#### Czechia
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Court · **Assets** Joint pool · **Parenting** Agreement or court · **Support** Independence
+
+A court can allow marriage from 16 for compelling reasons. A prior union must have ended.
+
+The joint estate must be settled after divorce. The court considers arrangements for minor children and resolves disputes over major decisions. Maintenance depends on the ability to meet one’s own needs and can survive majority.
+
+[Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/cz_en>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/cz_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/cz_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/cz_en>) · [portal.gov.cz](<https://portal.gov.cz/en/informace/impediments-to-marriage-INF-47>) · [portal.gov.cz 2](<https://portal.gov.cz/en/informace/determination-of-the-postdivorce-situation-of-a-minor-child-INF-60>) · [Age table](#age-table)
+
+<a id="country-dk"></a>
+
+#### Denmark
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Joint pool · **Parenting** Joint authority · **Support** 18
+
+Agreement can permit direct divorce. Normally positive net divisible estates are shared equally, subject to separate-property rules. Joint custody ordinarily survives divorce. A separate education contribution may be sought for qualifying students aged 18 to under 24.
+
+[familieretshuset.dk](<https://familieretshuset.dk/familieretshuset/en/your-life-situation/international-marriages/you-are-both-eueea-citizens/marriage-conditions/>) · [familieretshuset.dk 2](<https://familieretshuset.dk/familieretshuset/en/your-life-situation/separation-and-divorce/>) · [familieretshuset.dk 3](<https://familieretshuset.dk/media/vh3hektg/naar-i-skal-giftes-husk-oekonomien.pdf#page=3>) · [familieretshuset.dk 4](<https://familieretshuset.dk/en/your-life-situation/custody-and-residence/>) · [familieretshuset.dk 5](<https://familieretshuset.dk/emner/foraeldreansvar/boernebidrag/hvis-du-vil-soege-om-uddannelsesbidrag-ikke-foraelder/>) · [familieretshuset.dk 6](<https://familieretshuset.dk/media/usjp11fm/vejledning-om-boernebidrag_2026.pdf#page=4>)
+
+<a id="country-ee"></a>
+
+#### Estonia
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Depends on regime · **Parenting** Joint or sole · **Support** 18
+
+Only adults may marry. A pre-existing marriage or registered partnership with another person is an impediment.
+
+The applicable property regime controls. Under joint property the usual starting point is equal shares. A court can terminate joint legal custody in the child’s interests. Specified study can extend support to 21 and adult need has separate rules.
+
+[Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/ee_en>) · [riigiteataja.ee](<https://www.riigiteataja.ee/en/akt/510052022004>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/ee_en>) · [riigiteataja.ee 2](<https://www.riigiteataja.ee/en/akt/509012018002?leiaKehtiv=>) · [riigiteataja.ee 3](<https://www.riigiteataja.ee/en/tolge/pdf/516052025002#page=2>)
+
+<a id="country-fi"></a>
+
+#### Finland
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Court · **Assets** Gains · **Parenting** Best interests · **Support** 18
+
+Divorce normally involves a reconsideration period. The marital right generally leads to equalization of covered net property, subject to exclusions and adjustment. The child’s best interests guide custody. Reasonable education costs can remain payable after 18.
+
+[suomi.fi](<https://www.suomi.fi/citizen/living-together-and-having-a-family/living-together/guide/conclusion-of-marriage/who-can-marry-each-other>) · [oikeus.fi](<https://www.oikeus.fi/teemat/perheasiat/avioero/>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/fi_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/fi_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/fi_en>) · [oikeus.fi 2](<https://www.oikeus.fi/en/themes/family-matters/divorce/>)
+
+<a id="country-fr"></a>
+
+#### France
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Joint pool · **Parenting** Joint authority · **Support** Independence
+
+A prosecutor can grant an exceptional dispensation for serious reasons. Parental consent is also relevant.
+
+Mutual consent is one route. Under the default regime, each keeps their own assets and normally receives half of net common property. Separation generally leaves parental authority joint. Residence is a separate decision. Financial dependence can extend support past majority.
+
+[service-public.gouv.fr](<https://www.service-public.gouv.fr/particuliers/vosdroits/F36504/0>) · [Spouse survey](#spouse-survey) · [service-public.gouv.fr 2](<https://www.service-public.gouv.fr/particuliers/vosdroits/F10567?lang=fr>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/fr_en?FRANCE=&member=1>) · [service-public.gouv.fr 3](<https://www.service-public.gouv.fr/particuliers/vosdroits/F36328?successfulShare=true>) · [service-public.gouv.fr 4](<https://www.service-public.gouv.fr/particuliers/vosdroits/F3133>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/fr_en>)
+
+<a id="country-de"></a>
+
+#### Germany
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Breakdown · **Assets** Gains · **Parenting** Joint authority · **Support** Independence
+
+Civil Code §§ 1303 and 1306 require full age and bar a subsisting marriage or partnership.
+
+Each spouse keeps title during marriage. The default equalization claim generally amounts to half the difference between their net gains. Joint parental custody normally survives separation, subject to a welfare-based court order. Need, education and ability to earn matter more than a fixed support birthday.
+
+[gesetze-im-internet.de](<https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.pdf#page=318>) · [gesetze-im-internet.de 2](<https://www.gesetze-im-internet.de/bgb/__1565.html>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/de_en>) · [gesetze-im-internet.de 3](<https://www.gesetze-im-internet.de/bgb/__1378.html>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/de_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/de_en>)
+
+<a id="country-ie"></a>
+
+#### Ireland
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Separation · **Assets** Fair division · **Parenting** Best interests · **Support** 18
+
+A subsisting marriage bars a further marriage. The former court exemption below 18 no longer applies.
+
+At least two years living apart in the previous three, with no reasonable prospect of reconciliation and proper provision required. The court can transfer or sell property and make custody and access orders. Support may run to 23 for full-time education or beyond for a qualifying disability.
+
+[procedures.courts.ie](<https://procedures.courts.ie/guides/can-i-get-divorced>) · [courts.ie](<https://www.courts.ie/guides/understanding-divorce>) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/ie_en>) · [courts.ie 2](<https://www.courts.ie/guides/who-can-apply-for-maintenance>) · [assets.gov.ie](<https://assets.gov.ie/static/documents/annual-report-of-the-registrar-general-for-2014.pdf#page=15>) · [revisedacts.lawreform.ie](<https://revisedacts.lawreform.ie/eli/2004/act/3/section/2/revised/en/html>)
+
+<a id="country-it"></a>
+
+#### Italy
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Separation · **Assets** Joint pool · **Parenting** Joint authority · **Support** Independence
+
+A court may authorize marriage from 16 on serious grounds after a maturity assessment.
+
+Legal separation is a common route to divorce. Purchases during marriage generally enter the common estate, with exclusions for personal assets. Shared parental responsibility is usual. Economically dependent adult children may still qualify for maintenance.
+
+[tribmin-campobasso.giustizia.it](<https://tribmin-campobasso.giustizia.it/it/matrimonio_minorenni.page>) · [Spouse survey](#spouse-survey) · [procura-napolinord.giustizia.it](<https://procura-napolinord.giustizia.it/resources/cms/documents/n._492026_Protocollo_dintesa_in_materia_di_negoziazione_assistita_familiare.pdf#page=4>) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/it_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/it_en?ITALY=&member=1>) · [giustizia.it](<https://www.giustizia.it/giustizia/page/it/mantenimento_dei_figli?tab=d>)
+
+<a id="country-nl"></a>
+
+#### Netherlands
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Breakdown · **Assets** Joint pool · **Parenting** Joint authority · **Support** 21
+
+A court grants divorce for irretrievable breakdown. Limited community generally applies to marriages from 1 January 2018. Earlier marriages may have a broader common estate. Joint parental responsibility usually continues without an automatic equal-time split. Ages 18–20 are covered for living and study costs.
+
+[government.nl](<https://www.government.nl/themes/family-health-and-care/marriage-cohabitation-agreement-civil-partnership/question-and-answer/what-do-i-need-to-take-into-account-if-i-decide-to-marry-or-enter-into-a-civil-partnership>) · [government.nl 2](<https://www.government.nl/themes/family-health-and-care/divorce-separation-and-ending-a-civil-partnership/arranging-a-divorce-legal-separation-or-ending-a-civil-partnership/applying-for-divorce>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/nl_en?NETHERLANDS=&member=1>) · [government.nl 3](<https://www.government.nl/themes/family-health-and-care/marriage-cohabitation-agreement-civil-partnership/question-and-answer/what-kind-of-property-arrangements-are-possible-in-marriage-and-civil-partnerships>) · [government.nl 4](<https://www.government.nl/documents/question-and-answer/responsibility-for-my-children-if-i-get-divorced>) · [government.nl 5](<https://www.government.nl/themes/family-health-and-care/divorce-separation-and-ending-a-civil-partnership/arrangements-concerning-the-children/what-is-child-maintenance>)
+
+<a id="country-pl"></a>
+
+#### Poland
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Breakdown · **Assets** Joint pool · **Parenting** Agreement or court · **Support** Independence
+
+A court may allow a woman aged 16 or 17 to marry under specified conditions.
+
+Divorce requires complete and lasting breakdown, subject to statutory safeguards. Shares of common property are normally equal. The court addresses parental authority and can take the parents’ agreement into account. Support turns on capacity for self-support, with exceptions for adult claims.
+
+[gov.pl](<https://www.gov.pl/web/mswia-en/get-married-in-a-civil-ceremony>) · [dziennikustaw.gov.pl](<https://dziennikustaw.gov.pl/D2026000023601.pdf#page=10>) · [isap.sejm.gov.pl](<https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20260000236/T/D20260236L.pdf#page=8>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/pl_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/pl_en>)
+
+<a id="country-pt"></a>
+
+#### Portugal
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Joint pool · **Parenting** Joint authority · **Support** 18
+
+Use the current civil registry guidance. Older sources describe marriage below 18.
+
+A spouse’s divorce share is capped by the community-of-acquisitions result. Important decisions are normally joint. Support set during minority generally continues to 25 during ongoing education unless training ends, is freely interrupted or continuation is unreasonable.
+
+[gov.pt](<https://www.gov.pt/servicos/iniciar-o-processo-de-casamento?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ykS0Rnoz1xrD_mvcPath=%2Fview.jsp>) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/pt_en>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/pt_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/pt_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/pt_en>) · [files.dre.pt](<https://files.dre.pt/gratuitos/acordaos/2015/32240.pdf#page=721>) · [dgpj.justica.gov.pt](<https://dgpj.justica.gov.pt/Portals/31/Edi%C3%A7%C3%B5es%20DGPJ/Guia%20Cidad%C3%A3os%20Novembro%202019.pdf?ver=6CqkK7FAtt-YUFqbFj-Znw%3D%3D#page=24>) · [justica.gov.pt](<https://justica.gov.pt/Servicos/Iniciar-processo-de-divorcio>)
+
+<a id="country-es"></a>
+
+#### Spain
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** No fault · **Assets** Regional · **Parenting** Joint or sole · **Support** Independence
+
+The ordinary age is 18. An emancipated minor can marry. Emancipation by parental grant requires age 16 and the minor’s consent.
+
+The state Civil Code’s community-of-gains system divides the net remainder equally. Regional civil laws can use separation of property. Courts assess the child’s welfare when deciding single or shared care. A dependent adult child living in the family home can still qualify for support.
+
+[Spouse survey](#spouse-survey) · [boe.es](<https://www.boe.es/biblioteca_juridica/pdf/PUB-PR-2025-117.pdf#page=39>) · [e-justice.europa.eu](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/es_en>) · [boe.es 2](<https://www.boe.es/eli/es/rd/1889/07/24/%281%29/con/20250103>) · [boe.es 3](<https://boe.es/buscar/act.php?id=BOE-A-1889-4763>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/es_en>)
+
+<a id="country-se"></a>
+
+#### Sweden
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Court · **Assets** Joint pool · **Parenting** Joint authority · **Support** 18
+
+A reconsideration period can apply. Net marital property generally divides equally. Joint custody normally continues on divorce unless changed. Schooling can extend parental maintenance until 21 at the latest. State maintenance support has different rules.
+
+[government.se](<https://www.government.se/government-policy/family-law/marriage/>) · [domstol.se](<https://www.domstol.se/notarienamnden/amnen/familj/skilsmassa-och-bodelning/att-skilja-sig/>) · [government.se 2](<https://www.government.se/contentassets/1e0263a0318e47b4b8515b535925941b/family-law.pdf#page=17>) · [government.se 3](<https://www.government.se/contentassets/1e0263a0318e47b4b8515b535925941b/family-law.pdf#page=19>) · [government.se 4](<https://government.se/government-policy/family-law/about-children/>) · [government.se 5](<https://www.government.se/government-policy/family-law/about-children/>)
+
+<a id="country-ch"></a>
+
+#### Switzerland
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Gains · **Parenting** Joint authority · **Support** 18
+
+Joint filing is possible. Under participation in acquisitions, each retains separate assets and the spouses share net acquisitions. Joint decision-making and alternating residence are separate issues. Maintenance can extend through appropriate initial training.
+
+[ch.ch](<https://www.ch.ch/en/family-and-partnership/marriage-living-together-as-an-unmarried-couple/getting-married/>) · [Spouse survey](#spouse-survey) · [ch.ch 2](<https://www.ch.ch/en/family-and-partnership/divorce/effects-of-divorce/>) · [ch.ch 3](<https://www.ch.ch/de/familie-und-partnerschaft/heirat--konkubinat--partenariat/wirtschaftliche-folgen-der-ehe-guterstand/>)
 
 <a id="country-gb"></a>
 
@@ -1549,97 +1835,67 @@ England and Wales require at least one year of marriage and permanent breakdown.
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
-### Partial comparisons in Europe (44)
+### Partial comparisons in Europe (28)
 
-| Term | [Albania](#country-al) | [Andorra](#country-ad) | [Austria](#country-at) | [Belarus](#country-by) | [Belgium](#country-be) |
+| Term | [Albania](#country-al) | [Andorra](#country-ad) | [Belarus](#country-by) | [Bosnia and Herzegovina](#country-ba) | [Bulgaria](#country-bg) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 | 18 ‡ | 18 |
-| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 | 1 ‡ | 1 |
-| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 | 1 ‡ | 1 |
-| [Divorce](#term-4) | ? | ? | Grounds ‡ | ? | Available ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Divorce](#term-4) | ? | ? | ? | ? | Agreement |
+| [Assets](#term-5) | ? | ? | ? | ? | Joint pool ‡ |
+| [Parenting](#term-6) | ? | ? | ? | ? | Agreement or court |
+| [Support](#term-7) | ? | ? | ? | ? | 18 |
 
-| Term | [Bosnia and Herzegovina](#country-ba) | [Bulgaria](#country-bg) | [Croatia](#country-hr) | [Czechia](#country-cz) | [Denmark](#country-dk) |
+| Term | [Croatia](#country-hr) | [Greece](#country-gr) | [Holy See (Vatican City)](#country-va) | [Hungary](#country-hu) | [Iceland](#country-is) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 |
-| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 |
-| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 |
-| [Divorce](#term-4) | ? | Agreement ‡ | Agreement ‡ | Agreement ‡ | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
-
-| Term | [Estonia](#country-ee) | [Finland](#country-fi) | [France](#country-fr) | [Germany](#country-de) | [Greece](#country-gr) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 | 18 | 18 | 18 ‡ |
-| [Wives](#term-2) | 1 ‡ | 1 | 1 | 1 | 1 ‡ |
-| [Husbands](#term-3) | 1 ‡ | 1 | 1 | 1 | 1 ‡ |
-| [Divorce](#term-4) | Agreement ‡ | Agreement ‡ | Agreement ‡ | Available ‡ | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
-
-| Term | [Holy See (Vatican City)](#country-va) | [Hungary](#country-hu) | [Iceland](#country-is) | [Ireland](#country-ie) | [Italy](#country-it) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 14 / 16∗ | 18 ‡ | 18 ‡ | 18 ‡ | 18 |
-| [Wives](#term-2) | 1 | 1 ‡ | 1 ‡ | 1 ‡ | 1 |
-| [Husbands](#term-3) | 1 | 1 ‡ | 1 ‡ | 1 ‡ | 1 |
-| [Divorce](#term-4) | Restricted | Agreement ‡ | Grounds ‡ | Grounds ‡ | Grounds ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 14 / 16∗ | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 | 1 ‡ | 1 ‡ |
+| [Divorce](#term-4) | Court | Breakdown | Restricted | Breakdown | Grounds ‡ |
+| [Assets](#term-5) | Joint pool | ? | ? | Joint pool ‡ | ? |
+| [Parenting](#term-6) | Agreement or court | Agreement or court ‡ | ? | Joint authority | ? |
+| [Support](#term-7) | 18∗ | ? | ? | 18 | ? |
 
 | Term | [Kosovo](#country-xk) | [Latvia](#country-lv) | [Liechtenstein](#country-li) | [Lithuania](#country-lt) | [Luxembourg](#country-lu) |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | [Age (F / M)](#term-1) | 18 | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
 | [Wives](#term-2) | ? | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
 | [Husbands](#term-3) | ? | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | ? | Agreement ‡ | ? | Agreement ‡ | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Divorce](#term-4) | ? | Court or notary | ? | Court | Court |
+| [Assets](#term-5) | ? | Joint pool ‡ | ? | ? | Joint pool ‡ |
+| [Parenting](#term-6) | ? | Joint authority | ? | ? | Joint authority |
+| [Support](#term-7) | ? | Independence | ? | 18 | ? |
 
-| Term | [Malta](#country-mt) | [Moldova](#country-md) | [Monaco](#country-mc) | [Montenegro](#country-me) | [Netherlands](#country-nl) |
+| Term | [Malta](#country-mt) | [Moldova](#country-md) | [Monaco](#country-mc) | [Montenegro](#country-me) | [North Macedonia](#country-mk) |
 | --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 | 18 ‡ | 18 |
-| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 |
-| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
 | [Divorce](#term-4) | Available ‡ | ? | ? | ? | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
+| [Assets](#term-5) | Joint pool ‡ | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Support](#term-7) | 18 | ? | ? | ? | ? |
 
-| Term | [North Macedonia](#country-mk) | [Norway](#country-no) | [Poland](#country-pl) | [Portugal](#country-pt) | [Romania](#country-ro) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 | 18 | 18 ‡ |
-| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 | 1 ‡ | 1 ‡ |
-| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | Agreement ‡ | Grounds ‡ | Grounds ‡ | Agreement ‡ | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
-
-| Term | [Russia](#country-ru) | [San Marino](#country-sm) | [Serbia](#country-rs) | [Slovakia](#country-sk) | [Slovenia](#country-si) |
+| Term | [Norway](#country-no) | [Romania](#country-ro) | [Russia](#country-ru) | [San Marino](#country-sm) | [Serbia](#country-rs) |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
 | [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
 | [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | Available ‡ | ? | ? | Available ‡ | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Divorce](#term-4) | Separation | Agreement | Available ‡ | ? | ? |
+| [Assets](#term-5) | Joint pool | ? | Joint pool | ? | ? |
+| [Parenting](#term-6) | ? | Joint authority | Agreement or court | ? | ? |
+| [Support](#term-7) | 18 | 18 | 18 | ? | ? |
 
-| Term | [Spain](#country-es) | [Sweden](#country-se) | [Switzerland](#country-ch) | [Ukraine](#country-ua) |
-| --- | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 | 18 | 18 ‡ |
-| [Wives](#term-2) | 1 | 1 | 1 | 1 ‡ |
-| [Husbands](#term-3) | 1 | 1 | 1 | 1 ‡ |
-| [Divorce](#term-4) | Agreement ‡ | Agreement ‡ | Agreement ‡ | ? |
-| [Assets](#term-5) | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? |
+| Term | [Slovakia](#country-sk) | [Slovenia](#country-si) | [Ukraine](#country-ua) |
+| --- | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ |
+| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ |
+| [Divorce](#term-4) | Court | Breakdown | ? |
+| [Assets](#term-5) | ? | Joint pool | Joint pool |
+| [Parenting](#term-6) | Agreement or court | Agreement or court | ? |
+| [Support](#term-7) | Independence | 18 | 18 |
 
 <a id="country-al"></a>
 
@@ -1647,7 +1903,7 @@ England and Wales require at least one year of marriage and permanent breakdown.
 
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
-The child-marriage index reports an exception without a stated age floor. Its conditions need local confirmation.
+The child-marriage index reports a judicial exception. Its age floor needs confirmation.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
@@ -1659,16 +1915,6 @@ The child-marriage index reports an exception without a stated age floor. Its co
 
 [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
-<a id="country-at"></a>
-
-#### Austria
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-Current guidance requires both prospective spouses to be adults.
-
-[oesterreich.gv.at](<https://www.oesterreich.gv.at/en/themen/familie_und_partnerschaft/partnerschaft-und-ehe/heirat/3/Seite.070100>) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
 <a id="country-by"></a>
 
 #### Belarus
@@ -1676,16 +1922,6 @@ Current guidance requires both prospective spouses to be adults.
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
-
-<a id="country-be"></a>
-
-#### Belgium
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Available ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-The family court can grant an age dispensation for serious reasons.
-
-[belgium.be](<https://www.belgium.be/fr/famille/couple/mariage/conditions>) · [Divorce survey](#divorce-survey)
 
 <a id="country-ba"></a>
 
@@ -1701,77 +1937,31 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 #### Bulgaria
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement · **Assets** Joint pool ‡ · **Parenting** Agreement or court · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+Mutual consent is possible. Confirm the property regime and any exceptions to equal shares. A mediated parenting arrangement needs court approval. A dependent student can qualify through secondary school up to 20 or higher studies up to 25 if the parent can pay without undue hardship.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/bg_en>) · [justice.government.bg](<https://www.justice.government.bg/home/normdoc/2135637484/>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/bg_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/bg_en?BULGARIA=&member=1>)
 
 <a id="country-hr"></a>
 
 #### Croatia
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Court · **Assets** Joint pool · **Parenting** Agreement or court · **Support** 18∗
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+Distinguish marital assets from individual property. Separated parents should make a joint parental care plan addressing residence and contact. Regular secondary, university or vocational studies can qualify up to 26 if the child meets the study requirements.
 
-<a id="country-cz"></a>
-
-#### Czechia
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
-<a id="country-dk"></a>
-
-#### Denmark
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[familieretshuset.dk](<https://familieretshuset.dk/familieretshuset/en/your-life-situation/international-marriages/you-are-both-eueea-citizens/marriage-conditions/>) · [Divorce survey](#divorce-survey)
-
-<a id="country-ee"></a>
-
-#### Estonia
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
-<a id="country-fi"></a>
-
-#### Finland
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[suomi.fi](<https://www.suomi.fi/citizen/living-together-and-having-a-family/living-together/guide/conclusion-of-marriage/who-can-marry-each-other>) · [Divorce survey](#divorce-survey)
-
-<a id="country-fr"></a>
-
-#### France
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-A prosecutor can grant an exceptional dispensation for serious reasons. Parental consent is also relevant.
-
-[service-public.gouv.fr](<https://www.service-public.gouv.fr/particuliers/vosdroits/F36504/0>) · [Spouse survey](#spouse-survey)
-
-<a id="country-de"></a>
-
-#### Germany
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Available ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-Civil Code §§ 1303 and 1306 require full age and bar a subsisting marriage or partnership.
-
-[gesetze-im-internet.de](<https://www.gesetze-im-internet.de/englisch_bgb/englisch_bgb.pdf#page=318>) · [Divorce survey](#divorce-survey)
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/hr_en>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/hr_en>) · [mrosp.gov.hr](<https://mrosp.gov.hr/highlights-7158/your-europe/social-policy/shared-parental-care-and-guardianship-for-minors/12150>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/hr_en>)
 
 <a id="country-gr"></a>
 
 #### Greece
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Breakdown · **Assets** ? · **Parenting** Agreement or court ‡ · **Support** ?
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+Two years of continuous separation establishes breakdown under the cited route. Check newer parental-responsibility reforms alongside the earlier court guidance.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/el_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/el_en>)
 
 <a id="country-va"></a>
 
@@ -1781,7 +1971,7 @@ Civil Code §§ 1303 and 1306 require full age and bar a subsisting marriage or 
 
 Latin canon law sets these thresholds for validity. Local bishops’ conferences may require a higher age for lawful celebration. Canons 1083, 1085 and 1141 govern age, prior bond and indissolubility. These are canonical rules.
 
-A ratified and consummated sacramental marriage is ordinarily indissoluble under canon 1141. A declaration of nullity asks whether a valid bond ever arose. Civil ancillary consequences are outside this canon-law entry.
+A ratified and consummated sacramental marriage is indissoluble by any human power under canon 1141. A declaration of nullity asks whether a valid bond ever arose. Civil ancillary consequences are outside this canon-law entry.
 
 [vatican.va](<https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html>)
 
@@ -1789,9 +1979,11 @@ A ratified and consummated sacramental marriage is ordinarily indissoluble under
 
 #### Hungary
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Breakdown · **Assets** Joint pool ‡ · **Parenting** Joint authority · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The court assesses whether the marriage has broken down. Verify the extent of common property before division. Separated parents normally retain joint custody absent agreement or order otherwise. Secondary study can extend presumed need to 20. Further education has a separate test.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/hu_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/hu_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/hu_en>)
 
 <a id="country-is"></a>
 
@@ -1800,24 +1992,6 @@ A ratified and consummated sacramental marriage is ordinarily indissoluble under
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
 [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
-<a id="country-ie"></a>
-
-#### Ireland
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
-<a id="country-it"></a>
-
-#### Italy
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-A court may authorize marriage from 16 on serious grounds after a maturity assessment.
-
-[tribmin-campobasso.giustizia.it](<https://tribmin-campobasso.giustizia.it/it/matrimonio_minorenni.page>) · [Spouse survey](#spouse-survey)
 
 <a id="country-xk"></a>
 
@@ -1833,9 +2007,11 @@ Court permission is possible from 16 if the statutory maturity conditions are me
 
 #### Latvia
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Court or notary · **Assets** Joint pool ‡ · **Parenting** Joint authority · **Support** Independence
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+A notarial route exists alongside court divorce. Identify joint and individual assets and debts. Joint custody continues when parents live apart. Both must provide within their means until the child can maintain themselves.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/lv_en>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/lv_en>) · [likumi.lv](<https://likumi.lv/ta/en/id/225418-the-civil-law>) · [likumi.lv 2](<https://likumi.lv/ta/en/en/id/225418-civil-law>)
 
 <a id="country-li"></a>
 
@@ -1849,25 +2025,31 @@ Court permission is possible from 16 if the statutory maturity conditions are me
 
 #### Lithuania
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Court · **Assets** ? · **Parenting** ? · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+Court divorce is available. For an adult child in qualifying education or training, parental means and need can extend the duty up to 24.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/lt_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/lt_en>)
 
 <a id="country-lu"></a>
 
 #### Luxembourg
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Court · **Assets** Joint pool ‡ · **Parenting** Joint authority · **Support** ?
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The family judge hears divorce applications. Check which assets belong to the marital community. Sole authority requires a child-interest justification.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/lu_en>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/lu_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/lu_en?action=pdf>)
 
 <a id="country-mt"></a>
 
 #### Malta
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Available ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Available ‡ · **Assets** Joint pool ‡ · **Parenting** ? · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+An applicable community of acquests is liquidated on separation. Qualifying education or training may extend support until under 23. Disability has separate provisions.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey) · [legislation.mt](<https://legislation.mt/eli/cap/16/eng/pdf#page=10>) · [gov.mt](<https://www.gov.mt/en/Government/DOI/Government%20Gazette/Court%20Notices/Pages/2025/12/CourtNotices2312.aspx>)
 
 <a id="country-md"></a>
 
@@ -1899,14 +2081,6 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
 
-<a id="country-nl"></a>
-
-#### Netherlands
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[government.nl](<https://www.government.nl/themes/family-health-and-care/marriage-cohabitation-agreement-civil-partnership/question-and-answer/what-do-i-need-to-take-into-account-if-i-decide-to-marry-or-enter-into-a-civil-partnership>) · [Divorce survey](#divorce-survey)
-
 <a id="country-mk"></a>
 
 #### North Macedonia
@@ -1921,49 +2095,35 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 #### Norway
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Separation · **Assets** Joint pool · **Parenting** ? · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The Marriage Act allows separation followed by divorce. Equal division is a general starting point for net divisible property, with exclusions. Ordinary schooling can justify continued support after majority.
 
-<a id="country-pl"></a>
-
-#### Poland
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-A court may allow a woman aged 16 or 17 to marry under specified conditions.
-
-[gov.pl](<https://www.gov.pl/web/mswia-en/get-married-in-a-civil-ceremony>) · [Divorce survey](#divorce-survey)
-
-<a id="country-pt"></a>
-
-#### Portugal
-
-**Age (F / M)** 18 · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-Use the current civil registry guidance. Older sources describe marriage below 18.
-
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [gov.pt](<https://www.gov.pt/servicos/iniciar-o-processo-de-casamento?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_ykS0Rnoz1xrD_mvcPath=%2Fview.jsp>) · [Divorce survey](#divorce-survey)
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [regjeringen.no](<https://www.regjeringen.no/globalassets/upload/bld/brosjyrer-sla/property-relations-between-spouses.pdf#page=12>) · [regjeringen.no 2](<https://www.regjeringen.no/globalassets/upload/bld/brosjyrer-sla/separation_and_divorce.pdf#page=5>) · [regjeringen.no 3](<https://www.regjeringen.no/en/documents/the-children-act/id448389/>)
 
 <a id="country-ro"></a>
 
 #### Romania
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement · **Assets** ? · **Parenting** Joint authority · **Support** 18
 
 Both age surveys list a possible exception at 16. Check the required consent or order.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+Joint parental authority is usual. A court can depart from it for good reasons in the child’s interests. Continued studies can extend support to their completion, at most to 26.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/ro_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/ro_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/ro_en?action=pdf>)
 
 <a id="country-ru"></a>
 
 #### Russia
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Available ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Available ‡ · **Assets** Joint pool · **Parenting** Agreement or court · **Support** 18
 
 Both age surveys list a possible exception at 16. Check the required consent or order.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The Family Code presumes equal shares of common property, subject to agreement or statutory departure. Disputed residence is decided in the child’s interests, taking their views into account. Support covers minors and can continue separately for needy adult children unable to work.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey) · [consultant.ru](<https://www.consultant.ru/document/cons_doc_LAW_8982/4c013b3361ecb92fd4726e329819b847e8378546/>) · [consultant.ru 2](<https://www.consultant.ru/document/cons_doc_LAW_8982/a0ad3eae55e66a972e69d952db4a21a40b10d22a/>) · [consultant.ru 3](<https://www.consultant.ru/document/cons_doc_LAW_8982/939297ca809b2aa9866a81dbe3759fe66c596075/>) · [consultant.ru 4](<https://www.consultant.ru/document/cons_doc_LAW_8982/0687caaf392bdfb257fde838c52ca4d4bd24a541/>)
 
 <a id="country-sm"></a>
 
@@ -1987,53 +2147,35 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 #### Slovakia
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Available ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Court · **Assets** ? · **Parenting** Agreement or court · **Support** Independence
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The court regulates parental rights or approves an agreement. The support duty continues until the child can support themselves.
+
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [slov-lex.sk](<https://www.slov-lex.sk/ezbierky-fe/pravne-predpisy/SK/ZZ/2005/36/20260901>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/sk_en>)
 
 <a id="country-si"></a>
 
 #### Slovenia
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Breakdown · **Assets** Joint pool · **Parenting** Agreement or court · **Support** 18
 
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+Court permission can be sought from age 15 in exceptional circumstances.
 
-<a id="country-es"></a>
+Either spouse can seek divorce when the marriage becomes intolerable. Equal shares in common property are presumed, subject to proof of different contributions. Parents may agree on joint or other care in the child’s interests. Qualifying regular education can extend support to 26, subject to study and employment conditions.
 
-#### Spain
-
-**Age (F / M)** 18 ‡ · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-A minor must be emancipated to marry. Check the requirements for emancipation from age 16.
-
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey) · [boe.es](<https://www.boe.es/biblioteca_juridica/pdf/PUB-PR-2025-117.pdf#page=39>)
-
-<a id="country-se"></a>
-
-#### Sweden
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[government.se](<https://www.government.se/government-policy/family-law/marriage/>) · [Divorce survey](#divorce-survey)
-
-<a id="country-ch"></a>
-
-#### Switzerland
-
-**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[ch.ch](<https://www.ch.ch/en/family-and-partnership/marriage-living-together-as-an-unmarried-couple/getting-married/>) · [Spouse survey](#spouse-survey)
+[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce](<https://e-justice.europa.eu/topics/family-matters-inheritance/divorce-and-legal-separation/si_en>) · [Property](<https://e-justice.europa.eu/topics/family-matters-inheritance/property-marriage-civil-partnerships/matrimonial-property-regimes/si_en>) · [Parenting](<https://e-justice.europa.eu/topics/family-matters-inheritance/parental-responsibility-child-custody-and-contact-rights/si_en>) · [Maintenance](<https://e-justice.europa.eu/topics/family-matters-inheritance/family-maintenance/si_en>) · [e-uprava.gov.si](<https://e-uprava.gov.si/.download/edem/datoteka?disposition=inline&file=365696&lang=si#page=83>)
 
 <a id="country-ua"></a>
 
 #### Ukraine
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** ? · **Assets** Joint pool · **Parenting** ? · **Support** 18
 
 Both age surveys list a possible exception at 16. Check the required consent or order.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey)
+Divorce alone does not partition jointly held property. Equal shares are the usual starting point. A student needing help can qualify until 23 if the parent can afford it.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [legalaid.gov.ua](<https://legalaid.gov.ua/publikatsiyi/styagnennya-alimentiv-na-utrymannya-dytyny-do-23-rokiv/>) · [legalaid.gov.ua 2](<https://legalaid.gov.ua/publikatsiyi/shlyub-majno-i-vidnosyny-de-mif-a-de-realnist/>)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
@@ -2069,11 +2211,11 @@ A year apart is one way to establish breakdown. Provincial or territorial law go
 
 **Age (F / M)** Varies · **Wives** 1 · **Husbands** 1 · **Divorce** No fault∗ · **Assets** Joint pool∗ · **Parenting** Joint or sole∗ · **Support** 18∗
 
-States set marriage ages and exceptions. Most use 18 without permission. The divorce example below covers California only.
+States set marriage ages and exceptions. Most use 18 without permission. The divorce, property, custody and support example covers California only.
 
 California example. Either spouse may seek no-fault divorce. Community assets and debts generally divide equally. Separate property ordinarily includes premarital assets and individual gifts and inheritances. Legal and physical custody may each be joint or sole. A dependent full-time high-school student can qualify until graduation or 19, whichever comes first. Other states set their own rules.
 
-[tahirih.org](<https://www.tahirih.org/wp-content/uploads/2016/11/2025-Statutory-Text-Compilation.pdf#page=1>) · [Spouse survey](#spouse-survey) · [sf.courts.ca.gov](<https://sf.courts.ca.gov/system/files/general/disso-z-faqsthings-consider-filing-your-case.pdf#page=1>) · [selfhelp.courts.ca.gov](<https://www.selfhelp.courts.ca.gov/pa/node/108>) · [selfhelp.courts.ca.gov 2](<https://selfhelp.courts.ca.gov/fa/node/184>) · [selfhelp.courts.ca.gov 3](<https://selfhelp.courts.ca.gov/pa/node/194>)
+[tahirih.org](<https://www.tahirih.org/wp-content/uploads/2016/11/2025-Statutory-Text-Compilation.pdf#page=1>) · [sf.courts.ca.gov](<https://sf.courts.ca.gov/system/files/general/disso-z-faqsthings-consider-filing-your-case.pdf#page=1>) · [selfhelp.courts.ca.gov](<https://www.selfhelp.courts.ca.gov/pa/node/108>) · [selfhelp.courts.ca.gov 2](<https://selfhelp.courts.ca.gov/fa/node/184>) · [selfhelp.courts.ca.gov 3](<https://selfhelp.courts.ca.gov/pa/node/194>) · [law.cornell.edu](<https://www.law.cornell.edu/wex/polygamy>)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
@@ -2104,10 +2246,10 @@ California example. Either spouse may seek no-fault divorce. Community assets an
 | [Age (F / M)](#term-1) | 18 ‡ | 15 / 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
 | [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
 | [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | Agreement ‡ | ? | Grounds ‡ | Grounds ‡ | Agreement ‡ |
-| [Assets](#term-5) | ? | ? | ? | ? | ? |
-| [Parenting](#term-6) | ? | ? | ? | ? | ? |
-| [Support](#term-7) | ? | ? | ? | ? | ? |
+| [Divorce](#term-4) | Agreement ‡ | ? | Grounds ‡ | Grounds ‡ | No fault |
+| [Assets](#term-5) | ? | ? | ? | ? | Regional ‡ |
+| [Parenting](#term-6) | ? | ? | ? | ? | Best interests |
+| [Support](#term-7) | ? | ? | ? | ? | Education ‡ |
 
 | Term | [Nicaragua](#country-ni) | [Panama](#country-pa) | [Saint Kitts and Nevis](#country-kn) | [Saint Lucia](#country-lc) | [Saint Vincent and the Grenadines](#country-vc) |
 | --- | :---: | :---: | :---: | :---: | :---: |
@@ -2257,9 +2399,11 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 #### Mexico
 
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
+**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** No fault · **Assets** Regional ‡ · **Parenting** Best interests · **Support** Education ‡
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
+The Supreme Court addresses divorce without proof of fault. The federal code illustrates community and separate regimes. Check state law and the marriage agreement. Custody turns on child welfare. A support claim can continue during appropriate study beyond majority, subject to need and local law.
+
+[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [scjn.gob.mx](<https://www.scjn.gob.mx/sites/default/files/listas/documento_dos/2022-02/AD-12-2021-01022022.pdf#page=11>) · [desc.scjn.gob.mx](<https://desc.scjn.gob.mx/sites/default/files/2021-09/M%C3%89X23-Sentencia.pdf#page=21>) · [ordenjuridico.gob.mx](<https://ordenjuridico.gob.mx/Publicaciones/pdf/L221.pdf#page=23>) · [sjf2.scjn.gob.mx](<https://sjf2.scjn.gob.mx/detalle/tesis/2012503>)
 
 <a id="country-ni"></a>
 
@@ -2317,17 +2461,29 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 ## South America
 
-### Covered comparisons in South America (1)
+### Covered comparisons in South America (5)
 
-| Term | [Brazil](#country-br) |
-| --- | :---: |
-| [Age (F / M)](#term-1) | 18 |
-| [Wives](#term-2) | 1 |
-| [Husbands](#term-3) | 1 |
-| [Divorce](#term-4) | No fault |
-| [Assets](#term-5) | Joint pool |
-| [Parenting](#term-6) | Shared care |
-| [Support](#term-7) | Court review |
+| Term | [Argentina](#country-ar) | [Brazil](#country-br) | [Chile](#country-cl) | [Colombia](#country-co) | [Peru](#country-pe) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 | 18 | 18 | 18 |
+| [Wives](#term-2) | 1 | 1 | 1 | 1 | 1 |
+| [Husbands](#term-3) | 1 | 1 | 1 | 1 | 1 |
+| [Divorce](#term-4) | Court | No fault | Separation | Unilateral | Agreement |
+| [Assets](#term-5) | Joint pool | Joint pool | Depends on regime | Joint pool | Joint pool |
+| [Parenting](#term-6) | Shared care | Shared care | Agreement or court | Shared care∗ | Shared care |
+| [Support](#term-7) | 21 | Court review | 21 | 18 | 18 |
+
+<a id="country-ar"></a>
+
+#### Argentina
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Court · **Assets** Joint pool · **Parenting** Shared care · **Support** 21
+
+From 16 a minor can marry with the required permission. The Civil and Commercial Code also provides for judicial dispensation. An undissolved prior marriage is an impediment.
+
+Either spouse can petition. Under the community regime, net gains generally split in halves. Separation of property is an option. Shared care with a main home is possible. Support generally lasts to 21 unless self-sufficient earlier. Study or training preventing self-support may extend it to 25.
+
+[argentina.gob.ar](<https://www.argentina.gob.ar/justicia/derechofacil/aplicalaley/nos-divorciamos>) · [argentina.gob.ar 2](<https://www.argentina.gob.ar/justicia/derechofacil/leysimple/matrimonio-los-bienes>) · [argentina.gob.ar 3](<https://www.argentina.gob.ar/sites/default/files/2023/03/guiadeinformacion_responsabilidadparental_2022_0.pdf#page=4>) · [argentina.gob.ar 4](<https://www.argentina.gob.ar/node/159546>) · [argentina.gob.ar 5](<https://www.argentina.gob.ar/justicia/derechofacil/aplicalaley/nos-queremos-casar>) · [argentina.gob.ar 6](<https://www.argentina.gob.ar/normativa/nacional/235975/texto>) · [argentina.gob.ar 7](<https://www.argentina.gob.ar/node/117789>)
 
 <a id="country-br"></a>
 
@@ -2339,53 +2495,67 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 Under partial community, common acquisitions generally split equally. Shared custody is the starting point for fit parents, subject to exceptions such as unwillingness or risk of domestic or family violence. Majority alone does not cancel a support order. The court must hear the parties before cancellation under STJ Súmula 358.
 
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [planalto.gov.br](<https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc66.htm?TSPD_101_R0=22ab927f2201b29%3E>) · [gov.br](<https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/livros-cvm/livro-top-planejamento-financeiro-pessoal/#page=252>) · [planalto.gov.br 2](<https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14713.htm>) · [scon.stj.jus.br](<https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&h=true&i=319&l=100&ordenacao=-%40NUM&p=false&tipo=SUMULA>) · [educa.ibge.gov.br](<https://educa.ibge.gov.br/criancas/voce-sabia/23095-casamentos.html>)
+[planalto.gov.br](<https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc66.htm?TSPD_101_R0=22ab927f2201b29%3E>) · [gov.br](<https://www.gov.br/investidor/pt-br/educacional/publicacoes-educacionais/livros-cvm/livro-top-planejamento-financeiro-pessoal/#page=252>) · [planalto.gov.br 2](<https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14713.htm>) · [scon.stj.jus.br](<https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&h=true&i=319&l=100&ordenacao=-%40NUM&p=false&tipo=SUMULA>) · [educa.ibge.gov.br](<https://educa.ibge.gov.br/criancas/voce-sabia/23095-casamentos.html>) · [tjba.jus.br](<https://www.tjba.jus.br/portal/wp-content/uploads/2020/09/C%C3%B3digo-Civil.pdf#page=132>)
+
+<a id="country-cl"></a>
+
+#### Chile
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Separation · **Assets** Depends on regime · **Parenting** Agreement or court · **Support** 21
+
+An undissolved marriage bars a further marriage.
+
+Separation-based divorce generally requires one year by agreement or three on a unilateral petition. In the marital society regime, the residue after deductions is divided in halves. Child welfare can justify judicial changes to care. Support can run to 28 for study and longer for qualifying incapacity or necessity.
+
+[bcn.cl](<https://www.bcn.cl/leychile/navegar?idNorma=225128&idParte=8650887&idVersion=2024-06-19>) · [bcn.cl 2](<https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=divorcio>) · [bcn.cl 3](<https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8719685&idVersion=2025-08-28>) · [bcn.cl 4](<https://www.bcn.cl/leychile/navegar?idNorma=172986&idVersion=2020-09-11>) · [bcn.cl 5](<https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8717776&idVersion=2024-06-14>) · [bcn.cl 6](<https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=pension-alimenticia-para-menores>) · [bcn.cl 7](<https://www.bcn.cl/leychile/navegar?idNorma=1187063&idParte=10391037>)
+
+<a id="country-co"></a>
+
+#### Colombia
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Unilateral · **Assets** Joint pool · **Parenting** Shared care∗ · **Support** 18
+
+Law 2447 of 2025 bars marriage below 18.
+
+Law 2442 allows a spouse to seek divorce on their own initiative. Net marital gains generally divide equally after debts. Shared care is possible where workable and consistent with the child’s rights. A dependent student can qualify to 25. Disability can also extend support.
+
+[funcionpublica.gov.co](<https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=258236>) · [funcionpublica.gov.co 2](<https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=257036>) · [minjusticia.gov.co](<https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Forms/DispForm.aspx?ID=155>) · [icbf.gov.co](<https://www.icbf.gov.co/sites/default/files/2026-05/Cartilla%20de%20Familia%20-%20Funciones%20de%20los%20defensores%20de%20familia.pdf#page=14>) · [icbf.gov.co 2](<https://www.icbf.gov.co/si-mi-hijo/cumplio-18-anos-y-es-una-persona-con-discapacidad-que-debo-hacer-para-que-el-padre/madre>) · [publicacionesprocesales.ramajudicial.gov.co](<https://publicacionesprocesales.ramajudicial.gov.co/c/document_library/get_file?groupId=6098902&uuid=762d7892-9e7d-d064-42f5-1959844eeb0b#page=5>)
+
+<a id="country-pe"></a>
+
+#### Peru
+
+**Age (F / M)** 18 · **Wives** 1 · **Husbands** 1 · **Divorce** Agreement · **Assets** Joint pool · **Parenting** Shared care · **Support** 18
+
+Law 31945 ended the prior exception for minors.
+
+The municipal route requires at least two years of marriage and other conditions. Under the gains regime each normally receives half the net remainder. Shared custody is the first option unless impossible or harmful. Successful studies can extend maintenance for an eligible unmarried child to 28.
+
+[api.congreso.gob.pe](<https://api.congreso.gob.pe/spley-portal-service/archivo/MTQ3Mjky/pdf#page=2>) · [gob.pe](<https://www.gob.pe/20687>) · [cdn.www.gob.pe](<https://cdn.www.gob.pe/uploads/document/file/3621140/C%C3%93DIGO%20CIVIL.pdf.pdf?v=1663014332#page=136>) · [leyes.congreso.gob.pe](<https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31590-TXM.pdf#page=1>) · [gob.pe 2](<https://www.gob.pe/institucion/minjus/noticias/1211231-consultorio-legal-hijos-mayores-de-edad-que-cursan-estudios-superiores-pueden-recibir-pension-alimenticia-si-cuentan-con-notas-favorables>) · [mimp.gob.pe](<https://www.mimp.gob.pe/files/direcciones/dgfc/diff/normatividad_nacional_general/2_Codigo_Civil.pdf#page=9>)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
-### Partial comparisons in South America (11)
+### Partial comparisons in South America (7)
 
-| Term | [Argentina](#country-ar) | [Bolivia](#country-bo) | [Chile](#country-cl) | [Colombia](#country-co) | [Ecuador](#country-ec) |
+| Term | [Bolivia](#country-bo) | [Ecuador](#country-ec) | [Guyana](#country-gy) | [Paraguay](#country-py) | [Suriname](#country-sr) |
 | --- | :---: | :---: | :---: | :---: | :---: |
 | [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ |
 | [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
 | [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | Court | Grounds ‡ | Grounds ‡ | Agreement ‡ | Agreement ‡ |
-| [Assets](#term-5) | Joint pool | ? | ? | ? | ? |
-| [Parenting](#term-6) | Shared care | ? | ? | ? | ? |
-| [Support](#term-7) | 21 | ? | ? | ? | ? |
-
-| Term | [Guyana](#country-gy) | [Paraguay](#country-py) | [Peru](#country-pe) | [Suriname](#country-sr) | [Uruguay](#country-uy) |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ | 18 ‡ | 18 ‡ | 18 ‡ | 18 |
-| [Wives](#term-2) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Husbands](#term-3) | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ | 1 ‡ |
-| [Divorce](#term-4) | Grounds ‡ | Grounds ‡ | Agreement ‡ | Grounds ‡ | Grounds ‡ |
+| [Divorce](#term-4) | Grounds ‡ | Agreement ‡ | Grounds ‡ | Grounds ‡ | Grounds ‡ |
 | [Assets](#term-5) | ? | ? | ? | ? | ? |
 | [Parenting](#term-6) | ? | ? | ? | ? | ? |
 | [Support](#term-7) | ? | ? | ? | ? | ? |
 
-| Term | [Venezuela](#country-ve) |
-| --- | :---: |
-| [Age (F / M)](#term-1) | 18 ‡ |
-| [Wives](#term-2) | 1 ‡ |
-| [Husbands](#term-3) | 1 ‡ |
-| [Divorce](#term-4) | Grounds ‡ |
-| [Assets](#term-5) | ? |
-| [Parenting](#term-6) | ? |
-| [Support](#term-7) | ? |
-
-<a id="country-ar"></a>
-
-#### Argentina
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Court · **Assets** Joint pool · **Parenting** Shared care · **Support** 21
-
-Ordinarily 18. Special permission can affect the minimum age.
-
-Either spouse can petition. Under the community regime, net gains generally split in halves. Separation of property is an option. Shared care with a main home is possible. Support generally lasts to 21 unless self-sufficient earlier. Study or training preventing self-support may extend it to 25.
-
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [argentina.gob.ar](<https://www.argentina.gob.ar/justicia/derechofacil/aplicalaley/nos-divorciamos>) · [argentina.gob.ar 2](<https://www.argentina.gob.ar/justicia/derechofacil/leysimple/matrimonio-los-bienes>) · [argentina.gob.ar 3](<https://www.argentina.gob.ar/sites/default/files/2023/03/guiadeinformacion_responsabilidadparental_2022_0.pdf#page=4>) · [argentina.gob.ar 4](<https://www.argentina.gob.ar/node/159546>)
+| Term | [Uruguay](#country-uy) | [Venezuela](#country-ve) |
+| --- | :---: | :---: |
+| [Age (F / M)](#term-1) | 18 | 18 ‡ |
+| [Wives](#term-2) | 1 ‡ | 1 ‡ |
+| [Husbands](#term-3) | 1 ‡ | 1 ‡ |
+| [Divorce](#term-4) | Grounds ‡ | Grounds ‡ |
+| [Assets](#term-5) | ? | ? |
+| [Parenting](#term-6) | ? | ? |
+| [Support](#term-7) | ? | ? |
 
 <a id="country-bo"></a>
 
@@ -2394,22 +2564,6 @@ Either spouse can petition. Under the community regime, net gains generally spli
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
 The sources differ on whether a former exception still applies.
-
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
-<a id="country-cl"></a>
-
-#### Chile
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
-<a id="country-co"></a>
-
-#### Colombia
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
@@ -2427,7 +2581,7 @@ The sources differ on whether a former exception still applies.
 
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-The child-marriage index reports an exception without a stated age floor. Its conditions need local confirmation.
+The surveys do not establish a consistent lower age for exceptions. Check the current local statute.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
@@ -2441,21 +2595,13 @@ Both age surveys list a possible exception at 16. Check the required consent or 
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
-<a id="country-pe"></a>
-
-#### Peru
-
-**Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Agreement ‡ · **Assets** ? · **Parenting** ? · **Support** ?
-
-[Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
-
 <a id="country-sr"></a>
 
 #### Suriname
 
 **Age (F / M)** 18 ‡ · **Wives** 1 ‡ · **Husbands** 1 ‡ · **Divorce** Grounds ‡ · **Assets** ? · **Parenting** ? · **Support** ?
 
-The child-marriage index reports an exception without a stated age floor. Its conditions need local confirmation.
+The surveys do not establish a consistent lower age for exceptions. Check the current local statute.
 
 [Age index](#age-index) · [Age table](#age-table) · [Spouse survey](#spouse-survey) · [Divorce survey](#divorce-survey)
 
@@ -2515,7 +2661,7 @@ A Family Court judge must consent for a 16- or 17-year-old.
 
 Ordinarily two years living apart. A qualifying final protection order provides an alternative. Relationship property normally splits equally, with exceptions including short relationships. Guardianship and day-to-day care are separate questions. An 18-year-old still at school can remain eligible under the child support scheme.
 
-[justice.govt.nz](<https://www.justice.govt.nz/family/get-consent-to-marry-if-you-are-16-or-17/>) · [Spouse survey](#spouse-survey) · [justice.govt.nz 2](<https://www.justice.govt.nz/family/separation-divorce/apply-for-a-divorce/>) · [justice.govt.nz 3](<https://www.justice.govt.nz/family/separation-divorce/divide-relationship-property/how-fc-divides-property/>) · [justice.govt.nz 4](<https://www.justice.govt.nz/family/care-of-children/guardianship/being-a-guardian/>) · [justice.govt.nz 5](<https://www.justice.govt.nz/family/care-of-children/parenting-arrangements/agree-on-parenting-arrangements/>) · [ird.govt.nz](<https://www.ird.govt.nz/topics/child-support/about-child-support>)
+[justice.govt.nz](<https://www.justice.govt.nz/family/get-consent-to-marry-if-you-are-16-or-17/>) · [justice.govt.nz 2](<https://www.justice.govt.nz/family/separation-divorce/apply-for-a-divorce/>) · [justice.govt.nz 3](<https://www.justice.govt.nz/family/separation-divorce/divide-relationship-property/how-fc-divides-property/>) · [justice.govt.nz 4](<https://www.justice.govt.nz/family/care-of-children/guardianship/being-a-guardian/>) · [justice.govt.nz 5](<https://www.justice.govt.nz/family/care-of-children/parenting-arrangements/agree-on-parenting-arrangements/>) · [ird.govt.nz](<https://www.ird.govt.nz/topics/child-support/about-child-support>) · [govt.nz](<https://www.govt.nz/browse/family-and-whanau/getting-married/get-a-marriage-licence/?source=rss>)
 
 [Back to regions](#coverage-by-continent) · [Back to totals](#term-totals)
 
